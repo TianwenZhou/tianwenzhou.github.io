@@ -1,35 +1,27 @@
 {
-  "generatedAt": "2026-11-29T13:14:12.008Z",
+  "generatedAt": "2026-11-29T22:38:32.721Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
       "temperature": -1,
       "weatherCode": 0,
-      "windSpeed": 2
+      "windSpeed": 4
     },
     "today": {
-      "date": "2026-11-29",
-      "weatherCode": 3,
-      "description": "阴天",
-      "max": 7,
-      "min": -2,
+      "date": "2026-11-30",
+      "weatherCode": 0,
+      "description": "晴朗",
+      "max": 15,
+      "min": -1,
       "precipitationProbability": 0
     },
     "forecast": [
-      {
-        "date": "2026-11-29",
-        "weatherCode": 3,
-        "description": "阴天",
-        "max": 7,
-        "min": -2,
-        "precipitationProbability": 0
-      },
       {
         "date": "2026-11-30",
         "weatherCode": 0,
         "description": "晴朗",
         "max": 15,
-        "min": -2,
+        "min": -1,
         "precipitationProbability": 0
       },
       {
@@ -44,43 +36,60 @@
         "date": "2026-12-02",
         "weatherCode": 3,
         "description": "阴天",
-        "max": 7,
+        "max": 8,
         "min": -2,
-        "precipitationProbability": 2
+        "precipitationProbability": 4
       },
       {
         "date": "2026-12-03",
-        "weatherCode": 0,
-        "description": "晴朗",
+        "weatherCode": 1,
+        "description": "基本晴",
         "max": 7,
         "min": 0,
-        "precipitationProbability": 2
+        "precipitationProbability": 3
+      },
+      {
+        "date": "2026-12-04",
+        "weatherCode": 3,
+        "description": "阴天",
+        "max": 6,
+        "min": -2,
+        "precipitationProbability": 0
       }
     ]
   },
   "classicQuote": {
-    "id": "taoteching-accumulate",
-    "text": "合抱之木，生于毫末；九层之台，起于累土。",
+    "id": "taoteching-self",
+    "text": "知人者智，自知者明；胜人者有力，自胜者强。",
     "source": "《道德经》",
     "author": "老子",
-    "note": "再大的目标，也要拆成今天能推进的一小步。"
+    "note": "比起和别人比较，更重要的是把自己的节奏稳住。"
   },
   "bookExcerpt": {
-    "id": "camel-xiangzi-sky",
-    "text": "天是越来越晴朗了，一轮火一样的太阳悬在空中，街上的一切都像在明晃晃地发着白光。",
-    "book": "《骆驼祥子》",
-    "author": "老舍"
+    "id": "norwegian-wood-rain",
+    "text": "雨还在下，细得像雾，落在草地和树叶上，世界像被一种安静的潮气轻轻包住。",
+    "book": "《挪威的森林》",
+    "author": "村上春树"
   },
   "featuredPlace": {
-    "id": "202611281600",
-    "title": "俯瞰挪威特罗姆瑟的索马若伊大桥",
+    "id": "202611291600",
+    "title": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "掠过海面",
-    "image": "https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E7%B4%A2%E9%A9%AC%E8%8B%A5%E4%BC%8A%E5%B2%9B+%E6%8C%AA%E5%A8%81&form=hpcapt&mkt=zh-cn"
+    "summary": "滑移中的斯凯岛",
+    "image": "https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E8%8B%8F%E6%A0%BC%E5%85%B0%E6%96%AF%E5%87%AF%E5%B2%9B%E7%89%B9%E7%BD%97%E7%89%B9%E5%B0%BC%E4%BB%80%E5%8D%8A%E5%B2%9B&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202611291600",
+      "title": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "滑移中的斯凯岛",
+      "image": "https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E8%8B%8F%E6%A0%BC%E5%85%B0%E6%96%AF%E5%87%AF%E5%B2%9B%E7%89%B9%E7%BD%97%E7%89%B9%E5%B0%BC%E4%BB%80%E5%8D%8A%E5%B2%9B&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202611281600",
       "title": "俯瞰挪威特罗姆瑟的索马若伊大桥",
@@ -143,119 +152,134 @@
       "summary": "自然中的几何之美",
       "image": "https://www.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E6%96%90%E6%B3%A2%E9%82%A3%E5%A5%91%E6%97%A5&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202611211600",
-      "title": "西班牙坎塔布里亚自治区的圣胡斯塔隐修院与小教堂",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "海浪间的庇护所",
-      "image": "https://www.bing.com/th?id=OHR.JustaHermitage_ZH-CN3751022621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E5%9C%A3%E8%83%A1%E6%96%AF%E5%A1%94%E5%B0%8F%E6%95%99%E5%A0%82&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2026-11-29",
-    "dateLabel": "11月29日",
+    "dateKey": "2026-11-30",
+    "dateLabel": "11月30日",
     "items": [
       {
-        "year": "2016",
-        "text": "巴西甲組足球聯賽球會查比高恩斯在玻利維亞乘坐客機前往哥倫比亞備戰2016年南美球會盃決賽首回合途中發生空難，造成最少71人死亡、6人受傷。",
-        "link": "https://zh.wikipedia.org/wiki/2016%E5%B9%B4"
+        "year": "2022",
+        "text": "前任中華人民共和國最高領導人江泽民在上海逝世。",
+        "link": "https://zh.wikipedia.org/wiki/2022%E5%B9%B4"
       },
       {
-        "year": "2014",
-        "text": "中國國民黨在2014年中華民國地方公職人員選舉中慘敗，僅贏得6個縣市長席次（但維持對17個縣市議會的控制權）。",
-        "link": "https://zh.wikipedia.org/wiki/2014%E5%B9%B4"
+        "year": "2021",
+        "text": "加勒比海島國巴貝多正式結束大英國協王國身份並成為共和國，現任總督桑德拉·梅森出任首任總統。",
+        "link": "https://zh.wikipedia.org/wiki/2021%E5%B9%B4"
       }
     ]
   },
   "news": {
     "chinaTop": [
       {
-        "title": "新一届云南省委领导班子选举产生 莫高义当选省委书记",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739751.shtml",
-        "summary": "中新网昆明11月29日电 (记者 陈静 缪超)中共云南省委十二届一次全会29日在昆明举行。会议选举莫高义为省委书记，刘奇凡、刘洪建为省委副书记。",
+        "title": "搭乘神舟二十三号载人飞船返回的3名航天员安全顺利出舱",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739801.shtml",
+        "summary": "中新网北京11月30日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月30日6时13分，搭乘神舟二十三号载人飞船返回东风着陆场的航天员张志远、黎家盈、穆罕默德·齐尚·阿里安全顺利出舱，健康状态良好。",
         "image": "",
-        "publishedAt": "2026-11-29T13:10:47.000Z",
+        "publishedAt": "2026-11-29T22:22:22.000Z",
         "source": "中新网"
       },
       {
-        "title": "从一粒稻米起，如何讲述万年前的浙江？",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739737.shtml",
-        "summary": "中新网金华11月29日电(董易鑫)时间回到约一万年前，浙江金华浦江的先民尝试种稻。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/200865d2-658b-474f-8d37-393309bb9111_zsite.jpeg",
-        "publishedAt": "2026-11-29T12:48:24.000Z",
+        "title": "航天员张志远、黎家盈、齐尚·阿里全部安全顺利出舱",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739800.shtml",
+        "summary": "新华社快讯：搭乘神舟二十三号载人飞船返回的3名航天员张志远、黎家盈、齐尚·阿里全部安全顺利出舱。",
+        "image": "",
+        "publishedAt": "2026-11-29T22:18:32.000Z",
         "source": "中新网"
       },
       {
-        "title": "迎接智能时代 中国青少年科技教育工作者协会发布首个五年规划",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739734.shtml",
-        "summary": "中新网北京11月29日电 (记者 孙自法)中国青少年科技教育工作者协会11月29日向媒体发布信息说，2026中国青少年科技教育工作者协会年会暨科技教育成果展览28日在深圳开幕，作为该协会首个五年规划，《中国青少年科技教育工作者协会“十五五”发展规划(2026—2030年)》在开幕式上发布，迎接智能时...",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/4e4b0b5b-6cf9-4535-8b2b-6b64f6d6c1cf_zsite.jpeg",
-        "publishedAt": "2026-11-29T12:34:15.000Z",
+        "title": "巴基斯坦航天员齐尚·阿里已经出舱",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739799.shtml",
+        "summary": "新华社快讯：巴基斯坦航天员齐尚·阿里已经出舱。",
+        "image": "",
+        "publishedAt": "2026-11-29T22:18:00.000Z",
         "source": "中新网"
       },
       {
-        "title": "罗文当选河北省委书记",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739731.shtml",
-        "summary": "11月29日下午，中国共产党河北省第十一届委员会在石家庄举行第一次全体会议。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/11/29/c4c1459e07d64507b1a0e054e127955c.jpg",
-        "publishedAt": "2026-11-29T12:28:01.000Z",
+        "title": "“天宫”的神秘礼物揭晓！",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739798.shtml",
+        "summary": "神舟二十三号载人飞船返回舱成功着陆。航天员张志远安全顺利出舱。",
+        "image": "",
+        "publishedAt": "2026-11-29T22:11:41.000Z",
         "source": "中新网"
       },
       {
-        "title": "聚焦文明互鉴，中外学者共探平等对话与共同发展之道",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739723.shtml",
-        "summary": "中新网北京11月29日电 (记者 曾玥)北京师范大学中国文化国际传播研究院第17届年会暨“文明的多元共生与互鉴发展”学术论坛近日在北京开幕。近百名来自中、美、法、德、意等国的专家学者齐聚一堂，围绕文化主体性、文明交流史等命题展开研讨，探讨不同文明在平等对话中相互理解、共同发展的路径。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/701dda3c-c6ce-4443-8d8f-532903f3a447_zsite.jpg",
-        "publishedAt": "2026-11-29T12:03:52.000Z",
+        "title": "来自香港的航天员黎家盈已经出舱",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739797.shtml",
+        "summary": "新华社快讯：来自香港的航天员黎家盈已经出舱。",
+        "image": "",
+        "publishedAt": "2026-11-29T22:09:47.000Z",
         "source": "中新网"
       }
     ],
     "chinaSociety": [
       {
-        "title": "中国计算机学会计算机博物馆在浙江东阳开馆",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739749.shtml",
-        "summary": "中新网金华11月29日电 (刘子琳)“孩子被这个体验展项‘硬控’住了。”11月29日，在浙江金华东阳中国计算机学会计算机博物馆(下称：“计算机博物馆”)，福州大学计算机专业教师印佳丽带着两岁半的孩子体验数据分析之旅展项时说。一个小球从入口落下，沿着管道缓缓滑动，小朋友目不转睛地盯着整个过程，一玩就是...",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/8e77a069-bfbb-4022-9c4a-e7e7af784c6f_zsite.jpg",
-        "publishedAt": "2026-11-29T13:02:05.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "美食文旅节目《寻味山海》在北京昌平觅燕山栗林好风味",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739748.shtml",
-        "summary": "中新网北京11月29日电 大型风物美食文旅节目《寻味山海》28日晚在总台综合频道播出，观众跟随主持人走进北京市昌平区，共赴燕山栗林下的风物之约。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/d4e5a5b7-0048-469f-a192-79efb485b6d4_zsite.jpg",
-        "publishedAt": "2026-11-29T12:57:22.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "（乡村行·看振兴）贵州水城：农民画讲述幸福故事",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739745.shtml",
-        "summary": "中新网贵阳11月29日电 (记者 张伟)在贵州省六盘水市水城农民画院内，一幅幅色彩浓烈、构图自由奔放的水城农民画依次陈列，苗族、彝族、布依族等各族农民绘制的画卷，向海内外讲述乌蒙山区民众的幸福故事，彰显乡村振兴的美好生活图景。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/008ae48f-09be-4483-93ad-51471a57149e_zsite.jpg",
-        "publishedAt": "2026-11-29T12:56:02.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "财经调查丨耗资数千万元村民仍挑水 惠民饮水工程成“纯摆设”",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739747.shtml",
-        "summary": "近期，总台《财经调查》接到部分地区的群众反映，部分村庄由财政资金建设的农村供水工程并没有发挥应有作用，有的长期闲置荒废，形同“摆设”。",
+        "title": "多地中小学探索推迟到校时间 取消早读让孩子多睡一会儿",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739795.shtml",
+        "summary": "多地中小学探索推迟到校时间",
         "image": "",
-        "publishedAt": "2026-11-29T12:55:06.000Z",
+        "publishedAt": "2026-11-29T22:07:57.000Z",
         "source": "中新网"
       },
       {
-        "title": "财经调查丨投资千万元饮水工程没通水！惠民饮水工程打水漂",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739744.shtml",
-        "summary": "根据群众反映的线索，总台《财经调查》记者来到河南省洛宁县进行走访调查。洛宁县东宋镇的一处取水点，聚集了不少拿着水桶等候取水的村民。",
+        "title": "明日起个税专项附加扣除开始确认！这些易错点要注意",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10739793.shtml",
+        "summary": "明日(12月1日)起，一年一度的个人所得税专项附加扣除信息确认开始啦！12月1日至12月31日，纳税人可通过个人所得税App确认2027年度专项附加扣除信息。如何确认？哪些信息需要修改？一起了解。",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/11/30/a367fad2bc95461e94e6452e7cf88b8e.jpg",
+        "publishedAt": "2026-11-29T21:58:50.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "奶粉罐里藏了120克黄金寄出去？警惕诈骗新套路！",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml",
+        "summary": "为了躲避监管，骗子不再只诱导线上转账，而是哄骗受害人购买黄金，并把黄金藏在奶粉罐里寄出。近日，湖北武汉一名女子就遭遇了这样的骗局。",
         "image": "",
-        "publishedAt": "2026-11-29T12:54:00.000Z",
+        "publishedAt": "2026-11-29T15:02:03.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "第四届“中医药前沿交叉技术”博士后学术交流活动在漳州开幕",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739764.shtml",
+        "summary": "中新网漳州11月29日电 (张金川 林昕蓉 杨婉真)11月29日，以“数智技术驱动中医药研究范式变革”为主题的第四届“中医药前沿交叉技术”博士后学术交流活动在福建漳州开幕。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/5601c636-4553-42d7-838f-c0fb4815de5b_zsite.jpg",
+        "publishedAt": "2026-11-29T13:55:30.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "“星润童心”慈善项目落地广州市天河区启慧学校",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-29/10739756.shtml",
+        "summary": "中新网广州11月29日电 (记者 孙秋霞)2026年广州市天河区启慧学校亲子融合趣味运动会暨普特融合嘉年华28日在广州举行。活动现场，由广东省星河湾慈善基金会、广州市教育基金会共同支持的“星润童心”慈善项目正式启动，落地天河区启慧学校。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/d00f160a-510e-4719-83eb-e74d4b95b7d6_zsite.jpg",
+        "publishedAt": "2026-11-29T13:23:04.000Z",
         "source": "中新网"
       }
     ],
     "chinaFinance": [
+      {
+        "title": "中俄经贸往来升温 专家建议延伸产业链合作",
+        "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739763.shtml",
+        "summary": "中新网广州11月29日电 (记者 程景伟)俄罗斯会展企业ITE集团首席执行官德米特里近日在广州表示，在他看来，真正值得中国企业关注的已不是俄罗斯“有没有市场”，而是在汽车、智能手机、工程机械、工业设备等主力品类中，中国供给已从俄罗斯的进口“备选”变为“默认选项”。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/e0ae9aa3-f75a-48a9-9a5b-c113c486401d_zsite.jpeg",
+        "publishedAt": "2026-11-29T13:52:13.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "四川阿坝县文旅推介走进广州 对接大湾区客源市场",
+        "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739762.shtml",
+        "summary": "中新网广州11月29日电 (记者 程景伟)以“四川有个阿坝县·跨粤山海来相见”为主题的推介活动29日在广州举行。此次阿坝县以独立城市文旅品牌形象系统对接粤港澳大湾区客源市场，加快推进“川甘青结合部生态文化旅游目的地”建设。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/ef44f2d9-ed86-4334-86b1-cf9d5d15393b_zsite.jpeg",
+        "publishedAt": "2026-11-29T13:50:17.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "“人工智能+” 战略：一道加法题，云南怎么做？",
+        "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739760.shtml",
+        "summary": "中新网昆明11月29日电 (记者 缪超 陈静)正在昆明召开的中国共产党云南省第十二次代表大会，把深入实施“人工智能+”战略写进未来五年“必须”做的规划中。观察这道题，云南拟从两端同时落笔：一端把绿电和矿产变成算力底座；另一端，让算力和智能体走进车间、飞向天空。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/835024c9-7480-4a3a-a6cf-4b5b65e429db_zsite.jpg",
+        "publishedAt": "2026-11-29T13:36:51.000Z",
+        "source": "中新网"
+      },
       {
         "title": "3小时演出撬动72小时消费，北京冬日演艺经济火了！",
         "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739725.shtml",
@@ -271,39 +295,31 @@
         "image": "",
         "publishedAt": "2026-11-29T11:52:21.000Z",
         "source": "中新网"
-      },
-      {
-        "title": "冬日北京演艺经济掀起消费热浪",
-        "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739674.shtml",
-        "summary": "中新社北京11月29日电 题：冬日北京演艺经济掀起消费热浪",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/c16b54f6-2cd3-456e-a104-9680034b10e9_zsite.jpg",
-        "publishedAt": "2026-11-29T11:39:06.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "广西南宁集中推介25幅地块 面向房企释放投资机遇",
-        "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739666.shtml",
-        "summary": "中新网南宁11月29日电 (俞靖)11月27日至28日，“聚力邕城沃土 共筑城市未来”——南宁市房地产招商引资暨土地出让推介会在广西南宁市举行，吸引来自广东、贵州、安徽等省份的近50家企业和机构参加，集中推介25幅地块，涉及26宗地、总面积约1762亩。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/6f9836bf-9917-449f-8fce-74a17bc111a2_zsite.jpg",
-        "publishedAt": "2026-11-29T11:37:20.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "新疆油田天然气日产量突破1700万立方米 创历史新高",
-        "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739656.shtml",
-        "summary": "中新网乌鲁木齐11月29日电 (胡嘉琛 张兆耕 白祺琪)记者29日从新疆油田获悉，近日，新疆油田天然气日产量突破1700万立方米，创下投产以来历史最高水平。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/d07d8f89-ac16-4437-8765-b06ec007b390_zsite.jpg",
-        "publishedAt": "2026-11-29T11:02:04.000Z",
-        "source": "中新网"
       }
     ],
     "worldTop": [
       {
-        "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+        "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+        "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+        "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
+        "publishedAt": "2026-11-29T17:36:28.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
         "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-        "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+        "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
-        "publishedAt": "2026-11-29T12:51:56.000Z",
+        "publishedAt": "2026-11-29T14:47:03.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Switzerland votes to ease strict arms export rules",
+        "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+        "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+        "publishedAt": "2026-11-29T14:09:46.000Z",
         "source": "BBC"
       },
       {
@@ -315,31 +331,23 @@
         "source": "CNN"
       },
       {
-        "title": "Spaniards vote in general election with PM Sanchez in tight race",
-        "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-        "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
-        "publishedAt": "2026-11-29T08:04:28.000Z",
-        "source": "BBC"
-      },
-      {
         "title": "How North Korea built the world’s best army of hackers",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd0VGVDV1LTJ2R1g1RW5UdnBPMGdObzhXc2lCd09nLWpaX0hyZWc4MlMwV05BUk1VLURqbjhaY3kyczZOWDB4UUlvaHRxU1JLSVZZMG54UHZMTWRaeV8tRjBQaU5KZWZEc1dGUzRlX3IzTUhoemZMc09pV3cwUnhCTmlCLUtkVWha?oc=5",
         "summary": "",
         "image": "",
         "publishedAt": "2026-11-29T05:00:15.000Z",
         "source": "CNN"
-      },
-      {
-        "title": "Google halts 'illegal construction' of Belgian AI data centre",
-        "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-        "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
-        "publishedAt": "2026-11-29T02:28:05.000Z",
-        "source": "BBC"
       }
     ],
     "worldBusiness": [
+      {
+        "title": "Will AI kill the stop-motion star? This director says it’s up to you",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTA4RlBuYUlPNEJkQUNsREZtb1BjUjdVZ05NWW1VNndodUNkU2Qwb09fZWY5dy16bENjSmNRZmRNS1VISjNCek1DdDBETW9SVTZRU2NycUp0bEhNM0JvOXl4bXJpMm95V1Vqa1gxNlJZcHpERkN3T2dpNjdMQjZsZjV5QUxSb1poM3locE1fSWVjUllV?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-11-29T10:00:15.000Z",
+        "source": "CNN"
+      },
       {
         "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
         "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
@@ -347,14 +355,6 @@
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
         "publishedAt": "2026-11-29T08:54:20.000Z",
         "source": "BBC"
-      },
-      {
-        "title": "Editors’ favorite Small Business Saturday deals",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWk5oZE5IUDV2d2dINTRkbUJCVXFLY2hSMWtoWVF5R2FGM3BRTHR5Sk1scnNqWnJYOHZJUWJPMGdvbzRvam5lR0M3cW8zYml5djNCVWljWHNpMkJydWhiN0ZRMXhWbjIzQ29MbzhONF9BY2JtMFQxSE5mZUNtLTJ5Q2VzWVh3d1B4NzFFSGdWSWhJX2pEUG1LajBZZnJSTjA?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-11-28T14:00:00.000Z",
-        "source": "CNN"
       },
       {
         "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
@@ -365,25 +365,25 @@
         "source": "CNN"
       },
       {
-        "title": "OpenAI countersues Apple in ongoing trade secrets fight",
+        "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+        "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+        "summary": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bf6/live/878d30a0-ea4b-11f1-b220-b9f21129b546.jpg",
+        "publishedAt": "2026-11-28T01:12:28.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "OpenAI countersues Apple in ongoing trade secrets fight | CNN Business",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XTW11Wi1QV2lsNzVvRlYyVklERHdsUkxKLXdRbjRjbDk2eC1UYmM1LXNZN2FPdEdhRC1lci1SYU56M3ZSOWMxM3p6OXB0c2h0dTFVVjBHSWNVSEZJSnNuSnBJMU5HZGd6STY3Sg?oc=5",
         "summary": "",
         "image": "",
-        "publishedAt": "2026-11-27T19:58:31.000Z",
-        "source": "CNN"
-      },
-      {
-        "title": "Oil prices are again rising – here’s why",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pWERQc1hkMjdnNVdlT2laUE80aXpVRV9GV3o5ZE9lb0lKbng3WFRTUGp0X3c2eG1hSmVkSkFSUUcwWEx3REFpUmdweERDY0ZITkR5cmFaS094dHB6SjFsLU5DbDUzM2JEVmFjX2habw?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-11-27T14:16:48.000Z",
+        "publishedAt": "2026-11-27T19:58:56.000Z",
         "source": "CNN"
       }
     ],
     "worldTech": [
       {
-        "title": "‘An impossible argument to win’: What it’s like to be told AI wrote your story",
+        "title": "What it’s like to be told AI wrote your story",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMW44WEF6azM4UzdZU0NrX1ZDQ2VWazJ6NTAtOFlEWGt1VkMycnBOaEExYU5aeHUwcjVsRkI4c1lHSjBlNEpqUGczLU5DTkJKS1pnUFd0Qjc4ajRUVUpQNHdQSTBvLXpQenRpMURVdlhadlhuOFZiY0dqSTZTeUYxWHNfdXlFU2tqZ19hV01rbGFXVUk?oc=5",
         "summary": "",
         "image": "",
@@ -425,53 +425,69 @@
     ],
     "domestic": [
       {
-        "title": "新一届云南省委领导班子选举产生 莫高义当选省委书记",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739751.shtml",
-        "summary": "中新网昆明11月29日电 (记者 陈静 缪超)中共云南省委十二届一次全会29日在昆明举行。会议选举莫高义为省委书记，刘奇凡、刘洪建为省委副书记。",
+        "title": "搭乘神舟二十三号载人飞船返回的3名航天员安全顺利出舱",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739801.shtml",
+        "summary": "中新网北京11月30日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月30日6时13分，搭乘神舟二十三号载人飞船返回东风着陆场的航天员张志远、黎家盈、穆罕默德·齐尚·阿里安全顺利出舱，健康状态良好。",
         "image": "",
-        "publishedAt": "2026-11-29T13:10:47.000Z",
+        "publishedAt": "2026-11-29T22:22:22.000Z",
         "source": "中新网"
       },
       {
-        "title": "从一粒稻米起，如何讲述万年前的浙江？",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739737.shtml",
-        "summary": "中新网金华11月29日电(董易鑫)时间回到约一万年前，浙江金华浦江的先民尝试种稻。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/200865d2-658b-474f-8d37-393309bb9111_zsite.jpeg",
-        "publishedAt": "2026-11-29T12:48:24.000Z",
+        "title": "航天员张志远、黎家盈、齐尚·阿里全部安全顺利出舱",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739800.shtml",
+        "summary": "新华社快讯：搭乘神舟二十三号载人飞船返回的3名航天员张志远、黎家盈、齐尚·阿里全部安全顺利出舱。",
+        "image": "",
+        "publishedAt": "2026-11-29T22:18:32.000Z",
         "source": "中新网"
       },
       {
-        "title": "迎接智能时代 中国青少年科技教育工作者协会发布首个五年规划",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739734.shtml",
-        "summary": "中新网北京11月29日电 (记者 孙自法)中国青少年科技教育工作者协会11月29日向媒体发布信息说，2026中国青少年科技教育工作者协会年会暨科技教育成果展览28日在深圳开幕，作为该协会首个五年规划，《中国青少年科技教育工作者协会“十五五”发展规划(2026—2030年)》在开幕式上发布，迎接智能时...",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/4e4b0b5b-6cf9-4535-8b2b-6b64f6d6c1cf_zsite.jpeg",
-        "publishedAt": "2026-11-29T12:34:15.000Z",
+        "title": "巴基斯坦航天员齐尚·阿里已经出舱",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739799.shtml",
+        "summary": "新华社快讯：巴基斯坦航天员齐尚·阿里已经出舱。",
+        "image": "",
+        "publishedAt": "2026-11-29T22:18:00.000Z",
         "source": "中新网"
       },
       {
-        "title": "罗文当选河北省委书记",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739731.shtml",
-        "summary": "11月29日下午，中国共产党河北省第十一届委员会在石家庄举行第一次全体会议。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/11/29/c4c1459e07d64507b1a0e054e127955c.jpg",
-        "publishedAt": "2026-11-29T12:28:01.000Z",
+        "title": "“天宫”的神秘礼物揭晓！",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739798.shtml",
+        "summary": "神舟二十三号载人飞船返回舱成功着陆。航天员张志远安全顺利出舱。",
+        "image": "",
+        "publishedAt": "2026-11-29T22:11:41.000Z",
         "source": "中新网"
       },
       {
-        "title": "聚焦文明互鉴，中外学者共探平等对话与共同发展之道",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739723.shtml",
-        "summary": "中新网北京11月29日电 (记者 曾玥)北京师范大学中国文化国际传播研究院第17届年会暨“文明的多元共生与互鉴发展”学术论坛近日在北京开幕。近百名来自中、美、法、德、意等国的专家学者齐聚一堂，围绕文化主体性、文明交流史等命题展开研讨，探讨不同文明在平等对话中相互理解、共同发展的路径。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261129/701dda3c-c6ce-4443-8d8f-532903f3a447_zsite.jpg",
-        "publishedAt": "2026-11-29T12:03:52.000Z",
+        "title": "来自香港的航天员黎家盈已经出舱",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739797.shtml",
+        "summary": "新华社快讯：来自香港的航天员黎家盈已经出舱。",
+        "image": "",
+        "publishedAt": "2026-11-29T22:09:47.000Z",
         "source": "中新网"
       }
     ],
     "international": [
       {
-        "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+        "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+        "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+        "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
+        "publishedAt": "2026-11-29T17:36:28.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
         "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-        "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+        "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
-        "publishedAt": "2026-11-29T12:51:56.000Z",
+        "publishedAt": "2026-11-29T14:47:03.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Switzerland votes to ease strict arms export rules",
+        "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+        "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
+        "publishedAt": "2026-11-29T14:09:46.000Z",
         "source": "BBC"
       },
       {
@@ -483,28 +499,12 @@
         "source": "CNN"
       },
       {
-        "title": "Spaniards vote in general election with PM Sanchez in tight race",
-        "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-        "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
-        "publishedAt": "2026-11-29T08:04:28.000Z",
-        "source": "BBC"
-      },
-      {
         "title": "How North Korea built the world’s best army of hackers",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd0VGVDV1LTJ2R1g1RW5UdnBPMGdObzhXc2lCd09nLWpaX0hyZWc4MlMwV05BUk1VLURqbjhaY3kyczZOWDB4UUlvaHRxU1JLSVZZMG54UHZMTWRaeV8tRjBQaU5KZWZEc1dGUzRlX3IzTUhoemZMc09pV3cwUnhCTmlCLUtkVWha?oc=5",
         "summary": "",
         "image": "",
         "publishedAt": "2026-11-29T05:00:15.000Z",
         "source": "CNN"
-      },
-      {
-        "title": "Google halts 'illegal construction' of Belgian AI data centre",
-        "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-        "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
-        "publishedAt": "2026-11-29T02:28:05.000Z",
-        "source": "BBC"
       }
     ],
     "nba": []
@@ -514,7 +514,7 @@
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2026-11-29",
+    "rotationLabel": "Curated Rotation · 2026-11-30",
     "sections": [
       {
         "id": "data-storage",
@@ -522,27 +522,6 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "data-storage-6",
-            "sectionId": "data-storage",
-            "title": "DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node",
-            "authors": [
-              "Neelesh Gupta",
-              "Leland Willard",
-              "Xiangyao Yu",
-              "Yuri N."
-            ],
-            "venue": "NeurIPS",
-            "year": 2019,
-            "quality": "高影响力",
-            "categories": [
-              "vector search",
-              "ANN"
-            ],
-            "link": "https://papers.nips.cc/paper_files/paper/2019/hash/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Abstract.html",
-            "summary": "大规模向量检索的代表性工作，兼顾磁盘索引、精度和吞吐，工程价值非常高。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "data-storage-1",
             "sectionId": "data-storage",
@@ -562,7 +541,7 @@
             ],
             "link": "https://www.cs.umb.edu/~poneil/lsmtree.pdf",
             "summary": "现代写优化存储引擎的源头之一，后来的 LevelDB、RocksDB 等系统都深受它影响。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "data-storage-2",
@@ -584,6 +563,27 @@
             "link": "https://research.google/pubs/pub27898/",
             "summary": "Google 的经典分布式存储系统论文，奠定了大规模结构化数据服务的工程范式。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "data-storage-3",
+            "sectionId": "data-storage",
+            "title": "Dynamo: Amazon's Highly Available Key-value Store",
+            "authors": [
+              "Giuseppe DeCandia",
+              "Deniz Hastorun",
+              "Madan Jampani",
+              "Gunavardhan Kakulapati"
+            ],
+            "venue": "SOSP",
+            "year": 2007,
+            "quality": "顶会",
+            "categories": [
+              "key-value",
+              "distributed systems"
+            ],
+            "link": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+            "summary": "高可用键值存储系统的代表作，对后来的 NoSQL 和云数据库设计影响极大。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -593,27 +593,6 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "computer-vision-1",
-            "sectionId": "computer-vision",
-            "title": "Deep Residual Learning for Image Recognition",
-            "authors": [
-              "Kaiming He",
-              "Xiangyu Zhang",
-              "Shaoqing Ren",
-              "Jian Sun"
-            ],
-            "venue": "CVPR",
-            "year": 2016,
-            "quality": "顶会",
-            "categories": [
-              "image recognition",
-              "backbone"
-            ],
-            "link": "https://arxiv.org/abs/1512.03385",
-            "summary": "ResNet 是现代视觉 backbone 的里程碑，理解它基本等于理解深层网络训练的拐点。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "computer-vision-2",
             "sectionId": "computer-vision",
@@ -633,7 +612,7 @@
             ],
             "link": "https://arxiv.org/abs/2005.12872",
             "summary": "DETR 把 Transformer 正式带入目标检测，后来一系列视觉 transformer 检测器都和它有关。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "computer-vision-3",
@@ -655,6 +634,27 @@
             "link": "https://arxiv.org/abs/2010.11929",
             "summary": "ViT 是视觉 Transformer 主线论文，后续大量视觉基础模型都建立在这条路线之上。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "computer-vision-4",
+            "sectionId": "computer-vision",
+            "title": "Learning Transferable Visual Models From Natural Language Supervision",
+            "authors": [
+              "Alec Radford",
+              "Jong Wook Kim",
+              "Chris Hallacy",
+              "Aditya Ramesh"
+            ],
+            "venue": "ICML",
+            "year": 2021,
+            "quality": "顶会",
+            "categories": [
+              "vision-language",
+              "foundation model"
+            ],
+            "link": "https://arxiv.org/abs/2103.00020",
+            "summary": "CLIP 是视觉语言预训练的经典代表，也是今天多模态大模型非常重要的前序工作。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -664,27 +664,6 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "llm-memory-2",
-            "sectionId": "llm-memory",
-            "title": "Memorizing Transformers",
-            "authors": [
-              "Yuhuai Wu",
-              "Markus N. Rabe",
-              "DeLesley Hutchins",
-              "Christian Szegedy"
-            ],
-            "venue": "ICLR",
-            "year": 2022,
-            "quality": "顶会",
-            "categories": [
-              "memory",
-              "long context"
-            ],
-            "link": "https://arxiv.org/abs/2203.08913",
-            "summary": "将外部记忆机制引入 Transformer，是长期记忆和可扩展上下文方向的重要代表作。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "llm-memory-3",
             "sectionId": "llm-memory",
@@ -704,7 +683,7 @@
             ],
             "link": "https://arxiv.org/abs/2112.04426",
             "summary": "把检索做成语言模型的一等公民，是大规模检索增强建模的重要路线。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "llm-memory-4",
@@ -726,6 +705,27 @@
             "link": "https://arxiv.org/abs/2310.11511",
             "summary": "近一代高质量 RAG 代表作，把检索、生成和反思机制串成一个统一流程。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "llm-memory-5",
+            "sectionId": "llm-memory",
+            "title": "LongMem: Scaling Language Model Context with Memory-Augmented Retrieval",
+            "authors": [
+              "Zeqiu Wu",
+              "Yizhong Wang",
+              "Jiacheng Liu",
+              "Yelong Shen"
+            ],
+            "venue": "ACL Findings",
+            "year": 2024,
+            "quality": "新近代表作",
+            "categories": [
+              "memory",
+              "long context"
+            ],
+            "link": "https://arxiv.org/abs/2306.07174",
+            "summary": "把长期记忆和检索结合起来，比较贴近真正可用的记忆库系统设计。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -735,27 +735,6 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "agents-3",
-            "sectionId": "agents",
-            "title": "Generative Agents: Interactive Simulacra of Human Behavior",
-            "authors": [
-              "Joon Sung Park",
-              "Joseph O'Brien",
-              "Carrie Cai",
-              "Meredith Ringel Morris"
-            ],
-            "venue": "UIST",
-            "year": 2023,
-            "quality": "顶会",
-            "categories": [
-              "agent society",
-              "memory"
-            ],
-            "link": "https://arxiv.org/abs/2304.03442",
-            "summary": "Agent 社会模拟的代表作，对长期记忆、规划和多主体交互都有直接启发。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "agents-4",
             "sectionId": "agents",
@@ -775,7 +754,7 @@
             ],
             "link": "https://arxiv.org/abs/2305.16291",
             "summary": "把自动课程学习、技能库和持续探索结合起来，是 embodied agent 的代表工作。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "agents-5",
@@ -796,6 +775,27 @@
             ],
             "link": "https://arxiv.org/abs/2308.08155",
             "summary": "多 Agent 协同框架的代表之一，实际工程里也被很多系统直接借鉴。",
+            "trackLabel": "轮换精选"
+          },
+          {
+            "id": "agents-6",
+            "sectionId": "agents",
+            "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+            "authors": [
+              "John Yang",
+              "Carlos E. Jimenez",
+              "Alexander Wettig",
+              "Karthik Narasimhan"
+            ],
+            "venue": "ICLR",
+            "year": 2025,
+            "quality": "新近代表作",
+            "categories": [
+              "software agent",
+              "benchmark"
+            ],
+            "link": "https://arxiv.org/abs/2405.15793",
+            "summary": "软件工程 Agent 的代表性论文之一，影响力和可落地性都很强。",
             "trackLabel": "轮换精选"
           }
         ]
