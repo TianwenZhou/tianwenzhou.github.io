@@ -1,34 +1,26 @@
 {
-  "generatedAt": "2026-11-30T07:59:36.506Z",
+  "generatedAt": "2026-11-30T21:17:06.834Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
-      "temperature": 13,
-      "weatherCode": 0,
-      "windSpeed": 17
+      "temperature": 1,
+      "weatherCode": 1,
+      "windSpeed": 5
     },
     "today": {
-      "date": "2026-11-30",
-      "weatherCode": 0,
-      "description": "晴朗",
-      "max": 15,
-      "min": -2,
+      "date": "2026-12-01",
+      "weatherCode": 3,
+      "description": "阴天",
+      "max": 8,
+      "min": 0,
       "precipitationProbability": 0
     },
     "forecast": [
       {
-        "date": "2026-11-30",
-        "weatherCode": 0,
-        "description": "晴朗",
-        "max": 15,
-        "min": -2,
-        "precipitationProbability": 0
-      },
-      {
         "date": "2026-12-01",
         "weatherCode": 3,
         "description": "阴天",
-        "max": 7,
+        "max": 8,
         "min": 0,
         "precipitationProbability": 0
       },
@@ -50,37 +42,54 @@
       },
       {
         "date": "2026-12-04",
-        "weatherCode": 2,
-        "description": "局部多云",
-        "max": 6,
-        "min": -2,
-        "precipitationProbability": 2
+        "weatherCode": 3,
+        "description": "阴天",
+        "max": 5,
+        "min": -3,
+        "precipitationProbability": 0
+      },
+      {
+        "date": "2026-12-05",
+        "weatherCode": 85,
+        "description": "天气更新中",
+        "max": 5,
+        "min": 1,
+        "precipitationProbability": 75
       }
     ]
   },
   "classicQuote": {
-    "id": "taoteching-self",
-    "text": "知人者智，自知者明；胜人者有力，自胜者强。",
+    "id": "taoteching-accumulate",
+    "text": "合抱之木，生于毫末；九层之台，起于累土。",
     "source": "《道德经》",
     "author": "老子",
-    "note": "比起和别人比较，更重要的是把自己的节奏稳住。"
+    "note": "再大的目标，也要拆成今天能推进的一小步。"
   },
   "bookExcerpt": {
-    "id": "norwegian-wood-rain",
-    "text": "雨还在下，细得像雾，落在草地和树叶上，世界像被一种安静的潮气轻轻包住。",
-    "book": "《挪威的森林》",
-    "author": "村上春树"
+    "id": "camel-xiangzi-sky",
+    "text": "天是越来越晴朗了，一轮火一样的太阳悬在空中，街上的一切都像在明晃晃地发着白光。",
+    "book": "《骆驼祥子》",
+    "author": "老舍"
   },
   "featuredPlace": {
-    "id": "202611291600",
-    "title": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰",
+    "id": "202611301600",
+    "title": "帝企鹅，毛德皇后地，南极洲",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "滑移中的斯凯岛",
-    "image": "https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E8%8B%8F%E6%A0%BC%E5%85%B0%E6%96%AF%E5%87%AF%E5%B2%9B%E7%89%B9%E7%BD%97%E7%89%B9%E5%B0%BC%E4%BB%80%E5%8D%8A%E5%B2%9B&form=hpcapt&mkt=zh-cn"
+    "summary": "帝企鹅的家园",
+    "image": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E5%8D%97%E6%9E%81%E6%B4%B2%E6%97%A5&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202611301600",
+      "title": "帝企鹅，毛德皇后地，南极洲",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "帝企鹅的家园",
+      "image": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E5%8D%97%E6%9E%81%E6%B4%B2%E6%97%A5&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202611291600",
       "title": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰",
@@ -143,260 +152,259 @@
       "summary": "秋日的保护色",
       "image": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E6%AC%A7%E4%BA%9A%E7%BA%A2%E6%9D%BE%E9%BC%A0&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202611221600",
-      "title": "蕨类植物的卷曲嫩叶",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "自然中的几何之美",
-      "image": "https://www.bing.com/th?id=OHR.FibonacciFern_ZH-CN3882237848_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E6%96%90%E6%B3%A2%E9%82%A3%E5%A5%91%E6%97%A5&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2026-11-30",
-    "dateLabel": "11月30日",
+    "dateKey": "2026-12-01",
+    "dateLabel": "12月1日",
     "items": [
       {
-        "year": "2022",
-        "text": "前任中華人民共和國最高領導人江泽民在上海逝世。",
-        "link": "https://zh.wikipedia.org/wiki/2022%E5%B9%B4"
+        "year": "2023",
+        "text": "美國眾議院表決通過開除共和黨籍議員喬治·桑托斯，為史上被開除的第六人。",
+        "link": "https://zh.wikipedia.org/wiki/2023%E5%B9%B4"
       },
       {
-        "year": "2021",
-        "text": "加勒比海島國巴貝多正式結束大英國協王國身份並成為共和國，現任總督桑德拉·梅森出任首任總統。",
-        "link": "https://zh.wikipedia.org/wiki/2021%E5%B9%B4"
+        "year": "2020",
+        "text": "首例香港進入全面數碼電視廣播年代。",
+        "link": "https://zh.wikipedia.org/wiki/2020%E5%B9%B4"
       }
     ]
   },
   "news": {
     "chinaTop": [
       {
-        "title": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740089.shtml",
-        "summary": "使互联网成为思想引领、道德培育、文化传承的重要阵地※",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/11/30/6a9672e3acf74e6ea1d44df9397ca4f0.jpg",
-        "publishedAt": "2026-11-30T07:57:59.000Z",
+        "title": "《江西法治发展报告（2026）》发布 展示全面依法治省成就",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740341.shtml",
+        "summary": "中新网南昌11月30日电 (记者 吴鹏泉)《江西法治发展报告(2026)》发布会30日在南昌举行。该书以2025年江西法治建设实践为蓝本，借助实证研究手段，系统记录、全面总结、集中展示2025年度江西推进全面依法治省进程中的重要成就和特色亮点。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261130/f8b29020-a5cf-40e9-b584-3f812e40a4fd_zsite.jpg",
+        "publishedAt": "2026-11-30T14:57:32.000Z",
         "source": "中新网"
       },
       {
-        "title": "联合国教科文组织第21届非遗大会开幕 外交部介绍情况",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740113.shtml",
-        "summary": "中新网北京11月30日电 (记者 黄钰钦 谢雁冰)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
-        "image": "",
-        "publishedAt": "2026-11-30T07:50:49.000Z",
+        "title": "四川首部蜀道保护省级法规出台 开创线性文化遗产法治保护新范式",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740337.shtml",
+        "summary": "中新网成都11月30日电 (单鹏)四川省人大常委会30日在成都举行新闻发布会，发布新制定的《四川省蜀道保护条例》。这是四川首次以省级地方性法规形式对蜀道进行系统性保护，形成线性文化遗产法治保护新范式。该条例将于2027年3月1日起施行。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261130/6eeac75e-5b6a-495b-a562-3364f0ad4fbc_zsite.jpeg",
+        "publishedAt": "2026-11-30T14:49:07.000Z",
         "source": "中新网"
       },
       {
-        "title": "朝鲜劳动党总书记、国务委员长金正恩将访华 中方介绍相关情况",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740105.shtml",
-        "summary": "中新网北京11月30日电 (记者 黄钰钦)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
-        "image": "",
-        "publishedAt": "2026-11-30T07:40:12.000Z",
+        "title": "四川立法保护三星堆—金沙遗址 强调“让文物活起来”",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740333.shtml",
+        "summary": "中新网成都11月30日电(单鹏)四川省人大常委会30日在成都举行新闻发布会，发布新制定的《四川省三星堆—金沙遗址保护条例》。此前，该条例于四川省第十四届人大常委会第三十次会议审议通过，并将于12月1日起施行。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261130/e4ca2104-7bb2-402c-af82-eacf98eab5e8_zsite.jpg",
+        "publishedAt": "2026-11-30T14:41:07.000Z",
         "source": "中新网"
       },
       {
-        "title": "外交部：台湾是中国的一个省，没有什么“总统选举”",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740108.shtml",
-        "summary": "中新网北京11月30日电 (记者 黄钰钦)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
+        "title": "中国官方：智能机器人研发应确保人类拥有必要干预和最终控制能力",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740323.shtml",
+        "summary": "中新网北京11月30日电 (记者 孙自法)中国科技部官网11月30日发布国家科技伦理委员会人工智能伦理分委员会研究编制的《智能机器人研发伦理指引》，强调智能机器人研发应确保人类对智能机器人自主决策与行为执行拥有必要干预和最终控制的能力。",
         "image": "",
-        "publishedAt": "2026-11-30T07:33:56.000Z",
+        "publishedAt": "2026-11-30T14:27:08.000Z",
         "source": "中新网"
       },
       {
-        "title": "外交部：所谓中国卫星同恐怖袭击相关的说法纯属捕风捉影",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740107.shtml",
-        "summary": "中新网北京11月30日电 (记者 黄钰钦 谢雁冰)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
+        "title": "欧洲核子研究中心与中国合作机构签约 双方机制性对话重启",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740319.shtml",
+        "summary": "中新社北京11月30日电 (记者 孙自法)记者11月30日从中国科学院高能物理研究所(高能所)获悉，欧洲核子研究中心(CERN)代表团一行近日到访中国科学院高能所，并在该所举行CERN和中国与CERN合作机构联盟(CCICC)合作备忘录续签仪式暨CERN—CCICC学术交流会。",
         "image": "",
-        "publishedAt": "2026-11-30T07:31:54.000Z",
+        "publishedAt": "2026-11-30T14:22:42.000Z",
         "source": "中新网"
       }
     ],
     "chinaSociety": [
       {
-        "title": "交通运输部：明年邮轮无目的地海上游有望实现常态化运营",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740078.shtml",
-        "summary": "11月30日，交通运输部举行11月例行新闻发布会，介绍1—10月交通运输经济运行情况，并回答记者提问。发布会上，交通运输部相关负责人介绍，今年以来，多地先后落地邮轮无目的地海上游试点。从试点结果来看，旅客对邮轮产品和服务评价良好。明年邮轮无目的地海上游有望实现常态化运营。",
+        "title": "“坏回暖”来了 最强厄尔尼诺如何影响今冬？",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740349.shtml",
+        "summary": "即将进入12月，按理说天气应该越来越冷，不过这两天，全国不少地区迎来气温大回暖。比如石家庄，今天15时，当地最高气温超过24℃，打破了当地11月下旬历史最高气温纪录。预计未来一周，我国大江南北的气温普遍处于较常年同期偏高的状态，而南方多地也将挑战12月最暖纪录。",
         "image": "",
-        "publishedAt": "2026-11-30T06:51:37.000Z",
+        "publishedAt": "2026-11-30T15:19:19.000Z",
         "source": "中新网"
       },
       {
-        "title": "行进的海岸线｜向海图强筑“蓝色粮仓” 钦州大蚝借平陆运河扬帆远航",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740032.shtml",
-        "summary": "央广网钦州11月28日消息(记者梁瑜琳)在广西南部，有一座依海而生的滨海小城——钦州，享有“中国大蚝之乡”的美誉。大蚝产业年产值突破40亿元，带动近10万人就业增收。这片蔚蓝牧场之上，小小的大蚝正乘着向海经济发展的东风，孕育出新的发展机遇。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/11/30/14993f878259450989fa99e048311851.png",
-        "publishedAt": "2026-11-30T06:28:46.000Z",
+        "title": "从“追着垃圾跑”到“管住垃圾生” 广西柳州全链条治理建筑垃圾“顽疾”",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740340.shtml",
+        "summary": "中新网柳州11月30日电 (林馨)“今年以来，我们实现了从‘追着垃圾跑’到‘管住垃圾生’，从‘人海巡查’到‘智慧监管’的变化，全链条治理建筑垃圾‘顽疾’。”广西柳州市柳北区综合行政执法局执法人员吴宗润日前表示。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261130/84777503-8e8b-40fe-bd96-1d6fb8d16d17_zsite.jpg",
+        "publishedAt": "2026-11-30T14:58:44.000Z",
         "source": "中新网"
       },
       {
-        "title": "新《城市轨道交通运营管理规定》明年3月1日起施行",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740068.shtml",
-        "summary": "交通运输部今天(30日)上午举行新闻发布会。会上，交通运输部相关负责人介绍，《城市轨道交通运营管理规定》已于近日修订印发，并将从2027年3月1日起施行。",
+        "title": "哈尔滨市南岗区：冰雪季打卡百年“黄房子” 看老建筑“活起来”",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740343.shtml",
+        "summary": "中新网哈尔滨11月30日电(记者 刘锡菊)“紧扣以文铸魂、以旅提质、以商赋能的思路，持续推动百年历史街区品质升级、人气升温、消费增效。”30日，在哈尔滨市人民政府新闻办公室主办的“约会哈尔滨 冰雪暖世界”2026—2027年哈尔滨冰雪季系列新闻发布会(第三场)上，哈尔滨市南岗区副区长宁飞飞表示，该区...",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261130/af63404f-e661-4420-a33c-e454d4ef56c0_zsite.jpg",
+        "publishedAt": "2026-11-30T14:58:08.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "第五届中国研究生“双碳”创新与创意大赛落幕",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740338.shtml",
+        "summary": "中新网西安11月30日电 (记者 阿琳娜)第五届中国研究生“双碳”创新与创意大赛全国总决赛27日至29日在西安举行。自启动以来，大赛得到全国高校及科研院所的广泛关注和积极响应，共吸引来自全国387家研究生培养单位的5628支队伍踊跃报名，提交有效作品5107件，参赛规模再创历史新高。经初赛严格评审，...",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261130/19306f56-b95c-432b-a354-f455f3ffca82_zsite.jpg",
+        "publishedAt": "2026-11-30T14:55:56.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "“纸质短剧”进校园 是玩具，还是非法出版物？",
+        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740345.shtml",
+        "summary": "一沓能折叠成手机大小、总共半米多长的硬卡纸，里面印着爆款AI短剧的核心剧情，一页一个反转，从头翻到尾就是一个完整的短剧故事。最近，这样的所谓“纸质短剧”在一些中小学校园流行。这些乍看很像小人书或口袋漫画的小册子，它们到底是玩具还是印刷出版物？审核把关又该如何明确边界？大多以“重生”“逆袭”“霸总”等...",
         "image": "",
-        "publishedAt": "2026-11-30T06:28:12.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "汕梅高速改扩建项目完成全线路面施工",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740052.shtml",
-        "summary": "中新网广州11月30日电 (记者 蔡敏婕)30日，在汕梅高速改扩建项目丰顺北斗路段，最后一车沥青拌合料完成摊铺、碾压。至此，项目全线路面施工全部完成，主体工程建设取得重要进展，向今年底通车目标迈出关键一步。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261130/ae8a83df-8fd2-46d2-8b9c-a133a3415e16_zsite.jpg",
-        "publishedAt": "2026-11-30T06:24:34.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "甘肃白银黄河畔亲人守候航天员张志远归来",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-30/10740053.shtml",
-        "summary": "中新网甘肃白银11月30日电 (戴文昌 田鹏鹤)30日6时13分，搭乘神舟二十三号载人飞船返回东风着陆场的航天员张志远、黎家盈、穆罕默德·齐尚·阿里安全顺利出舱，健康状态良好。千里之外的甘肃省白银市白银区水川镇张家庄村，张志远的父母与亲友齐聚家中，守在电视机前，见证他从太空“出差”平安归来。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261130/aeffd3a6-c92a-45f6-98f4-1703b50e87d9_zsite.jpg",
-        "publishedAt": "2026-11-30T06:20:28.000Z",
+        "publishedAt": "2026-11-30T14:53:11.000Z",
         "source": "中新网"
       }
     ],
     "chinaFinance": [
       {
-        "title": "“会运动”更要“吃对饭”，金龙鱼丰益堂以赛事场景探索大健康新表达",
-        "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740114.shtml",
-        "summary": "11月29日，2026虹口10公里精英赛在北外滩国客中心码头鸣枪开跑。本届赛事报名踊跃，共吸引来自18个国家和地区的跑者参与，5000名跑者沿“最上海10公里赛道”一路奔跑，途经北外滩来福士、中国证券博物馆、外白渡桥、上海大厦、四川北路、多伦路文化名人街等地标，最终抵达终点虹口足球场。",
-        "image": "https://www.chinanews.com/cr/2026/1130/1306995051.JPG",
-        "publishedAt": "2026-11-30T07:48:35.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "市场监管总局公布5起打击劣质低价典型案例",
-        "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740094.shtml",
-        "summary": "中新网11月30日电 据“市说新语”微信公众号消息，为深入整治“内卷式”竞争，规范价格竞争秩序，守牢产品质量安全底线，2026年，市场监管总局部署开展打击劣质低价专项行动。各级市场监管部门聚焦重点领域，坚决遏制劣质低价竞争，依法查处了一批典型案件。现选取部分典型案例予以公布。",
+        "title": "广西将高质量推进城市更新 推动闲置资产盘活利用",
+        "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740331.shtml",
+        "summary": "中新网南宁11月30日电 (黄诗谊 林浩)11月30日，广西壮族自治区住房和城乡建设厅介绍，近日，广西壮族自治区人民政府印发《广西城市更新“十五五”规划》(以下简称《规划》)，围绕培育新动能、营造高品质生活空间、绿色低碳转型、增强安全韧性、传承八桂文化、提升治理能力等六大领域系统部署重点任务。",
         "image": "",
-        "publishedAt": "2026-11-30T07:42:46.000Z",
+        "publishedAt": "2026-11-30T14:39:43.000Z",
         "source": "中新网"
       },
       {
-        "title": "A股连续大涨，成交额再破2万亿",
-        "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740112.shtml",
-        "summary": "11月30日，A股主要股指集体收涨。截至收盘，上证指数涨超1%；深证成指涨超3%；创业板指涨超4%；科创综指涨超6%。全市场超4900只个股上涨，超200只个股涨停，成交额继续破2万亿。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/11/30/4bfd81bfdc164e3fbb3b54cd37e89934.jpg",
-        "publishedAt": "2026-11-30T07:38:50.000Z",
+        "title": "银川推出40余项冬季文旅活动 邀游客乐享塞上暖冬",
+        "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740326.shtml",
+        "summary": "中新网银川11月30日电 (记者 李佩珊)11月30日，“冬日有约·畅游银川”2026-2027银川市冬季文旅活动媒体通气会在银川“城市之眼”人文会客厅举行。银川市文化旅游广电局携手银川文旅集团及多家核心景区集中对外推介冬季文旅大餐，围绕活动安排、惠民福利、服务保障等内容进行通报，诚邀各地游客走进银...",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261130/f89f1b4a-ede7-48ce-8746-3914636e2677_zsite.jpg",
+        "publishedAt": "2026-11-30T14:30:06.000Z",
         "source": "中新网"
       },
       {
-        "title": "“2026中国企业500强”发布 千亿级企业扩容",
-        "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740110.shtml",
-        "summary": "11月30日，中国企业联合会、中国企业家协会发布“2026中国企业500强”。其中，营业收入超千亿元企业275家，较上年增长8家。",
+        "title": "广西有色金属及关键金属产业绿色转型迈入快车道",
+        "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740321.shtml",
+        "summary": "中新网南宁11月30日电 (陈秋霞 蒋雪林 王伟臣)广西壮族自治区第十三次党代会近日在南宁举行。会议披露，广西创新设立并高标准建设南丹关键金属高质量发展综合试验区(简称南丹试验区)，有色金属及关键金属产业绿色转型迈入快车道。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261130/026ca726-6f53-4f2c-b846-1f442cd7f071_zsite.jpg",
+        "publishedAt": "2026-11-30T14:25:48.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "金饰克价涨破1100元！业内人士提醒→",
+        "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740316.shtml",
+        "summary": "11月30日，国内金饰价格重新站上1100元/克关口。国内主流品牌足金饰品价格较上个交易日普遍上调约10元/克，集中报价在1103元/克附近。金饰克价此前经历一轮大幅回调，从年初高点1700元/克以上一度跌至千元附近，本次反弹后较11月中旬低点有所修复。",
         "image": "",
-        "publishedAt": "2026-11-30T07:38:22.000Z",
+        "publishedAt": "2026-11-30T14:14:29.000Z",
         "source": "中新网"
       },
       {
-        "title": "中国贸促会：10月累计签发各类证书同比增长7.26%",
-        "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740093.shtml",
-        "summary": "中新网11月30日电 11月30日，中国贸促会召开新闻发布会，会上公布了2026年10月份全国贸促系统累计签发原产地证书、商事证明书等各类证书情况。",
-        "image": "",
-        "publishedAt": "2026-11-30T07:27:09.000Z",
+        "title": "民生调查局 | 警惕！你的关注、点赞和收藏正在被交易",
+        "link": "https://www.chinanews.com.cn/cj/2026/11-30/10740310.shtml",
+        "summary": "编者按： 这里是民生调查局，见人所未见，调查民生之变。关注你想关注的、你没关注的，调查你想看的、未看到的。 中新网11月30日电 (钟兴真)“10万粉丝，极品母婴号，实名解除，无任何违规。”在号商的黑话里，一个个拥有大量粉丝的账号，成了明码标价的商品。",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/11/30/7bf11782a6d14d8396ff8800c2683d08.jpg",
+        "publishedAt": "2026-11-30T13:55:12.000Z",
         "source": "中新网"
       }
     ],
     "worldTop": [
       {
-        "title": "Kim Jong Un to visit China, says state media",
-        "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-        "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
-        "publishedAt": "2026-11-30T06:37:43.000Z",
+        "title": "Cyber Monday is my favorite day to shop headphones. These 40 deals are truly worth it",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZmNLTHF5LVhGMy14c2d4M1Fld0ZsaWVzaURHOTE1OVc4VFBkVHc3aFNiMlZxYk5nN24tZU5kSE9BVzYxbnJacEJ1blpIcHlYbDB4a0RvdEJFbm5LY3JTSjlIX05qQXdlZWdjeEh4NXBubDB6a196UTE0Y3ctUTJVQzZpbU9QbUxaZUVFZU1xQW03UQ?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-11-30T20:11:00.000Z",
+        "source": "CNN"
+      },
+      {
+        "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+        "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+        "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+        "publishedAt": "2026-11-30T19:37:09.000Z",
         "source": "BBC"
       },
       {
-        "title": "Spain's far right eyeing role in power for first time in 51 years",
-        "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-        "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ef7/live/e898f4a0-ec90-11f1-99a1-253766e7ad8b.png",
-        "publishedAt": "2026-11-30T06:03:19.000Z",
+        "title": "What Spain's election means for Europe",
+        "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+        "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+        "publishedAt": "2026-11-30T19:23:04.000Z",
         "source": "BBC"
       },
       {
-        "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
-        "link": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
-        "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b4/live/98a1a5f0-ec77-11f1-99b6-a35a62fa4264.jpg",
-        "publishedAt": "2026-11-30T05:19:34.000Z",
+        "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+        "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg",
+        "publishedAt": "2026-11-30T18:41:40.000Z",
         "source": "BBC"
       },
       {
-        "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-        "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-        "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal...",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6120/live/2bd554a0-ec61-11f1-a094-5fdc692f3e33.jpg",
-        "publishedAt": "2026-11-30T02:00:50.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
-        "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-        "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
-        "publishedAt": "2026-11-29T23:19:35.000Z",
+        "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+        "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+        "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
+        "publishedAt": "2026-11-30T15:46:43.000Z",
         "source": "BBC"
       }
     ],
     "worldBusiness": [
       {
-        "title": "Chancellor to advise households to fix energy prices ahead of January increase",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-        "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
-        "publishedAt": "2026-11-30T07:22:31.000Z",
+        "title": "East Midlands Railway to enter public ownership in May",
+        "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+        "summary": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98ac/live/9160add0-c3e7-11f1-bc2e-018d645d8d21.jpg",
+        "publishedAt": "2026-11-30T18:28:22.000Z",
         "source": "BBC"
       },
       {
-        "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-        "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
-        "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbb6/live/95109980-ec83-11f1-b797-d5150bd7b577.jpg",
-        "publishedAt": "2026-11-30T06:07:45.000Z",
+        "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+        "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
+        "publishedAt": "2026-11-30T15:11:54.000Z",
         "source": "BBC"
       },
       {
         "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
         "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
         "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
-        "publishedAt": "2026-11-30T06:02:15.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
+        "publishedAt": "2026-11-30T10:17:10.000Z",
         "source": "BBC"
       },
       {
-        "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-        "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-        "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fb1/live/85706b60-ec1d-11f1-b11d-3991e70125bb.jpg",
-        "publishedAt": "2026-11-30T00:02:13.000Z",
+        "title": "Should I fix my energy bill? Four things to consider as prices soar",
+        "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+        "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg",
+        "publishedAt": "2026-11-30T10:13:20.000Z",
         "source": "BBC"
       },
       {
-        "title": "What's a tax code? And why you should check yours",
-        "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-        "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a274/live/2ad6c660-ea5e-11f1-89b9-f318b11567ea.jpg",
-        "publishedAt": "2026-11-30T00:01:31.000Z",
-        "source": "BBC"
+        "title": "The AI trade isn’t quite back, even though Jensen Huang is | CNN Business",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuOEVrMFRwU2FYTnl0WEhJNVVYdzhKUEVENTZ1alp3bXlZVkZJU2pBN2dZMm16TEtVcWpCUWtfSHR5V0FIV3dPbUc0czhzcExJcVhKa1RvRnhlT3pzWDN6UUxScXRmS2FscXc?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-11-30T10:00:16.000Z",
+        "source": "CNN"
       }
     ],
     "worldTech": [
       {
-        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-        "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-        "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
-        "publishedAt": "2026-11-30T06:02:15.000Z",
+        "title": "DWP cyber attack likely carried out using AI, says Burnham",
+        "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+        "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68df/live/2816d9b0-ece8-11f1-bea7-dbdff43ac2cf.jpg",
+        "publishedAt": "2026-11-30T18:23:03.000Z",
         "source": "BBC"
       },
       {
-        "title": "From automation to autonomy: Putting trust at the heart of industrial AI",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdjZqUmstZTViM1hzZjlic1BRbzV1dmpmV2M5QURVQXkxTUdFMEpXRFQxeHkzcWZnVjNCeDhZam5IbTh2ekFlVUZCbGJHN0toWmVzcFNhdWU5TlhrdXdlWUU5RGVmNThrMzllenNudWRHTVQ5cjdjQg?oc=5",
+        "title": "Fan hospitalized after fall at Harry Styles show",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV0E1ZGY1aVk1dlkzWDBPeDFVU2FfMFpzelVLMVlDeFNSU29tLU1QNHhyWXQzcWNXbEtyTmRWTGJtZ29CS2VWdVJKbzBjR29yWnFyMHplT1JjV2xfY3lZaTg3X21IRktYbGxfTkJYRVdwRnZRNFBKb2FFSi01UENwdFZpdTZ4MWFrRmVwWjBKRTZjVWpKZGYtaw?oc=5",
         "summary": "",
         "image": "",
-        "publishedAt": "2026-11-29T16:46:29.000Z",
+        "publishedAt": "2026-11-30T11:19:00.000Z",
         "source": "CNN"
+      },
+      {
+        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+        "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+        "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg",
+        "publishedAt": "2026-11-30T10:17:10.000Z",
+        "source": "BBC"
       },
       {
         "title": "What it’s like to be told AI wrote your story",
@@ -413,97 +421,89 @@
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8250/live/ce59c850-eb44-11f1-867f-2ba50c8646d5.jpg",
         "publishedAt": "2026-11-28T16:01:09.000Z",
         "source": "BBC"
-      },
-      {
-        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-        "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-        "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
-        "publishedAt": "2026-11-28T11:35:34.000Z",
-        "source": "BBC"
       }
     ],
     "domestic": [
       {
-        "title": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740089.shtml",
-        "summary": "使互联网成为思想引领、道德培育、文化传承的重要阵地※",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/11/30/6a9672e3acf74e6ea1d44df9397ca4f0.jpg",
-        "publishedAt": "2026-11-30T07:57:59.000Z",
+        "title": "《江西法治发展报告（2026）》发布 展示全面依法治省成就",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740341.shtml",
+        "summary": "中新网南昌11月30日电 (记者 吴鹏泉)《江西法治发展报告(2026)》发布会30日在南昌举行。该书以2025年江西法治建设实践为蓝本，借助实证研究手段，系统记录、全面总结、集中展示2025年度江西推进全面依法治省进程中的重要成就和特色亮点。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261130/f8b29020-a5cf-40e9-b584-3f812e40a4fd_zsite.jpg",
+        "publishedAt": "2026-11-30T14:57:32.000Z",
         "source": "中新网"
       },
       {
-        "title": "联合国教科文组织第21届非遗大会开幕 外交部介绍情况",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740113.shtml",
-        "summary": "中新网北京11月30日电 (记者 黄钰钦 谢雁冰)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
-        "image": "",
-        "publishedAt": "2026-11-30T07:50:49.000Z",
+        "title": "四川首部蜀道保护省级法规出台 开创线性文化遗产法治保护新范式",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740337.shtml",
+        "summary": "中新网成都11月30日电 (单鹏)四川省人大常委会30日在成都举行新闻发布会，发布新制定的《四川省蜀道保护条例》。这是四川首次以省级地方性法规形式对蜀道进行系统性保护，形成线性文化遗产法治保护新范式。该条例将于2027年3月1日起施行。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261130/6eeac75e-5b6a-495b-a562-3364f0ad4fbc_zsite.jpeg",
+        "publishedAt": "2026-11-30T14:49:07.000Z",
         "source": "中新网"
       },
       {
-        "title": "朝鲜劳动党总书记、国务委员长金正恩将访华 中方介绍相关情况",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740105.shtml",
-        "summary": "中新网北京11月30日电 (记者 黄钰钦)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
-        "image": "",
-        "publishedAt": "2026-11-30T07:40:12.000Z",
+        "title": "四川立法保护三星堆—金沙遗址 强调“让文物活起来”",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740333.shtml",
+        "summary": "中新网成都11月30日电(单鹏)四川省人大常委会30日在成都举行新闻发布会，发布新制定的《四川省三星堆—金沙遗址保护条例》。此前，该条例于四川省第十四届人大常委会第三十次会议审议通过，并将于12月1日起施行。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261130/e4ca2104-7bb2-402c-af82-eacf98eab5e8_zsite.jpg",
+        "publishedAt": "2026-11-30T14:41:07.000Z",
         "source": "中新网"
       },
       {
-        "title": "外交部：台湾是中国的一个省，没有什么“总统选举”",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740108.shtml",
-        "summary": "中新网北京11月30日电 (记者 黄钰钦)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
+        "title": "中国官方：智能机器人研发应确保人类拥有必要干预和最终控制能力",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740323.shtml",
+        "summary": "中新网北京11月30日电 (记者 孙自法)中国科技部官网11月30日发布国家科技伦理委员会人工智能伦理分委员会研究编制的《智能机器人研发伦理指引》，强调智能机器人研发应确保人类对智能机器人自主决策与行为执行拥有必要干预和最终控制的能力。",
         "image": "",
-        "publishedAt": "2026-11-30T07:33:56.000Z",
+        "publishedAt": "2026-11-30T14:27:08.000Z",
         "source": "中新网"
       },
       {
-        "title": "外交部：所谓中国卫星同恐怖袭击相关的说法纯属捕风捉影",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740107.shtml",
-        "summary": "中新网北京11月30日电 (记者 黄钰钦 谢雁冰)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
+        "title": "欧洲核子研究中心与中国合作机构签约 双方机制性对话重启",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10740319.shtml",
+        "summary": "中新社北京11月30日电 (记者 孙自法)记者11月30日从中国科学院高能物理研究所(高能所)获悉，欧洲核子研究中心(CERN)代表团一行近日到访中国科学院高能所，并在该所举行CERN和中国与CERN合作机构联盟(CCICC)合作备忘录续签仪式暨CERN—CCICC学术交流会。",
         "image": "",
-        "publishedAt": "2026-11-30T07:31:54.000Z",
+        "publishedAt": "2026-11-30T14:22:42.000Z",
         "source": "中新网"
       }
     ],
     "international": [
       {
-        "title": "Kim Jong Un to visit China, says state media",
-        "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-        "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
-        "publishedAt": "2026-11-30T06:37:43.000Z",
+        "title": "Cyber Monday is my favorite day to shop headphones. These 40 deals are truly worth it",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZmNLTHF5LVhGMy14c2d4M1Fld0ZsaWVzaURHOTE1OVc4VFBkVHc3aFNiMlZxYk5nN24tZU5kSE9BVzYxbnJacEJ1blpIcHlYbDB4a0RvdEJFbm5LY3JTSjlIX05qQXdlZWdjeEh4NXBubDB6a196UTE0Y3ctUTJVQzZpbU9QbUxaZUVFZU1xQW03UQ?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-11-30T20:11:00.000Z",
+        "source": "CNN"
+      },
+      {
+        "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+        "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+        "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+        "publishedAt": "2026-11-30T19:37:09.000Z",
         "source": "BBC"
       },
       {
-        "title": "Spain's far right eyeing role in power for first time in 51 years",
-        "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-        "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ef7/live/e898f4a0-ec90-11f1-99a1-253766e7ad8b.png",
-        "publishedAt": "2026-11-30T06:03:19.000Z",
+        "title": "What Spain's election means for Europe",
+        "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+        "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+        "publishedAt": "2026-11-30T19:23:04.000Z",
         "source": "BBC"
       },
       {
-        "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
-        "link": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
-        "summary": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b4/live/98a1a5f0-ec77-11f1-99b6-a35a62fa4264.jpg",
-        "publishedAt": "2026-11-30T05:19:34.000Z",
+        "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+        "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg",
+        "publishedAt": "2026-11-30T18:41:40.000Z",
         "source": "BBC"
       },
       {
-        "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-        "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-        "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal...",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6120/live/2bd554a0-ec61-11f1-a094-5fdc692f3e33.jpg",
-        "publishedAt": "2026-11-30T02:00:50.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
-        "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-        "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
-        "publishedAt": "2026-11-29T23:19:35.000Z",
+        "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+        "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+        "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
+        "publishedAt": "2026-11-30T15:46:43.000Z",
         "source": "BBC"
       }
     ],
@@ -514,7 +514,7 @@
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2026-11-30",
+    "rotationLabel": "Curated Rotation · 2026-12-01",
     "sections": [
       {
         "id": "data-storage",
@@ -522,6 +522,27 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
+          {
+            "id": "data-storage-6",
+            "sectionId": "data-storage",
+            "title": "DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node",
+            "authors": [
+              "Neelesh Gupta",
+              "Leland Willard",
+              "Xiangyao Yu",
+              "Yuri N."
+            ],
+            "venue": "NeurIPS",
+            "year": 2019,
+            "quality": "高影响力",
+            "categories": [
+              "vector search",
+              "ANN"
+            ],
+            "link": "https://papers.nips.cc/paper_files/paper/2019/hash/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Abstract.html",
+            "summary": "大规模向量检索的代表性工作，兼顾磁盘索引、精度和吞吐，工程价值非常高。",
+            "trackLabel": "今日主推"
+          },
           {
             "id": "data-storage-1",
             "sectionId": "data-storage",
@@ -541,7 +562,7 @@
             ],
             "link": "https://www.cs.umb.edu/~poneil/lsmtree.pdf",
             "summary": "现代写优化存储引擎的源头之一，后来的 LevelDB、RocksDB 等系统都深受它影响。",
-            "trackLabel": "今日主推"
+            "trackLabel": "轮换精选"
           },
           {
             "id": "data-storage-2",
@@ -563,27 +584,6 @@
             "link": "https://research.google/pubs/pub27898/",
             "summary": "Google 的经典分布式存储系统论文，奠定了大规模结构化数据服务的工程范式。",
             "trackLabel": "轮换精选"
-          },
-          {
-            "id": "data-storage-3",
-            "sectionId": "data-storage",
-            "title": "Dynamo: Amazon's Highly Available Key-value Store",
-            "authors": [
-              "Giuseppe DeCandia",
-              "Deniz Hastorun",
-              "Madan Jampani",
-              "Gunavardhan Kakulapati"
-            ],
-            "venue": "SOSP",
-            "year": 2007,
-            "quality": "顶会",
-            "categories": [
-              "key-value",
-              "distributed systems"
-            ],
-            "link": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
-            "summary": "高可用键值存储系统的代表作，对后来的 NoSQL 和云数据库设计影响极大。",
-            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -593,6 +593,27 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
+          {
+            "id": "computer-vision-1",
+            "sectionId": "computer-vision",
+            "title": "Deep Residual Learning for Image Recognition",
+            "authors": [
+              "Kaiming He",
+              "Xiangyu Zhang",
+              "Shaoqing Ren",
+              "Jian Sun"
+            ],
+            "venue": "CVPR",
+            "year": 2016,
+            "quality": "顶会",
+            "categories": [
+              "image recognition",
+              "backbone"
+            ],
+            "link": "https://arxiv.org/abs/1512.03385",
+            "summary": "ResNet 是现代视觉 backbone 的里程碑，理解它基本等于理解深层网络训练的拐点。",
+            "trackLabel": "今日主推"
+          },
           {
             "id": "computer-vision-2",
             "sectionId": "computer-vision",
@@ -612,7 +633,7 @@
             ],
             "link": "https://arxiv.org/abs/2005.12872",
             "summary": "DETR 把 Transformer 正式带入目标检测，后来一系列视觉 transformer 检测器都和它有关。",
-            "trackLabel": "今日主推"
+            "trackLabel": "轮换精选"
           },
           {
             "id": "computer-vision-3",
@@ -634,27 +655,6 @@
             "link": "https://arxiv.org/abs/2010.11929",
             "summary": "ViT 是视觉 Transformer 主线论文，后续大量视觉基础模型都建立在这条路线之上。",
             "trackLabel": "轮换精选"
-          },
-          {
-            "id": "computer-vision-4",
-            "sectionId": "computer-vision",
-            "title": "Learning Transferable Visual Models From Natural Language Supervision",
-            "authors": [
-              "Alec Radford",
-              "Jong Wook Kim",
-              "Chris Hallacy",
-              "Aditya Ramesh"
-            ],
-            "venue": "ICML",
-            "year": 2021,
-            "quality": "顶会",
-            "categories": [
-              "vision-language",
-              "foundation model"
-            ],
-            "link": "https://arxiv.org/abs/2103.00020",
-            "summary": "CLIP 是视觉语言预训练的经典代表，也是今天多模态大模型非常重要的前序工作。",
-            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -664,6 +664,27 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
+          {
+            "id": "llm-memory-2",
+            "sectionId": "llm-memory",
+            "title": "Memorizing Transformers",
+            "authors": [
+              "Yuhuai Wu",
+              "Markus N. Rabe",
+              "DeLesley Hutchins",
+              "Christian Szegedy"
+            ],
+            "venue": "ICLR",
+            "year": 2022,
+            "quality": "顶会",
+            "categories": [
+              "memory",
+              "long context"
+            ],
+            "link": "https://arxiv.org/abs/2203.08913",
+            "summary": "将外部记忆机制引入 Transformer，是长期记忆和可扩展上下文方向的重要代表作。",
+            "trackLabel": "今日主推"
+          },
           {
             "id": "llm-memory-3",
             "sectionId": "llm-memory",
@@ -683,7 +704,7 @@
             ],
             "link": "https://arxiv.org/abs/2112.04426",
             "summary": "把检索做成语言模型的一等公民，是大规模检索增强建模的重要路线。",
-            "trackLabel": "今日主推"
+            "trackLabel": "轮换精选"
           },
           {
             "id": "llm-memory-4",
@@ -705,27 +726,6 @@
             "link": "https://arxiv.org/abs/2310.11511",
             "summary": "近一代高质量 RAG 代表作，把检索、生成和反思机制串成一个统一流程。",
             "trackLabel": "轮换精选"
-          },
-          {
-            "id": "llm-memory-5",
-            "sectionId": "llm-memory",
-            "title": "LongMem: Scaling Language Model Context with Memory-Augmented Retrieval",
-            "authors": [
-              "Zeqiu Wu",
-              "Yizhong Wang",
-              "Jiacheng Liu",
-              "Yelong Shen"
-            ],
-            "venue": "ACL Findings",
-            "year": 2024,
-            "quality": "新近代表作",
-            "categories": [
-              "memory",
-              "long context"
-            ],
-            "link": "https://arxiv.org/abs/2306.07174",
-            "summary": "把长期记忆和检索结合起来，比较贴近真正可用的记忆库系统设计。",
-            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -735,6 +735,27 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
+          {
+            "id": "agents-3",
+            "sectionId": "agents",
+            "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+            "authors": [
+              "Joon Sung Park",
+              "Joseph O'Brien",
+              "Carrie Cai",
+              "Meredith Ringel Morris"
+            ],
+            "venue": "UIST",
+            "year": 2023,
+            "quality": "顶会",
+            "categories": [
+              "agent society",
+              "memory"
+            ],
+            "link": "https://arxiv.org/abs/2304.03442",
+            "summary": "Agent 社会模拟的代表作，对长期记忆、规划和多主体交互都有直接启发。",
+            "trackLabel": "今日主推"
+          },
           {
             "id": "agents-4",
             "sectionId": "agents",
@@ -754,7 +775,7 @@
             ],
             "link": "https://arxiv.org/abs/2305.16291",
             "summary": "把自动课程学习、技能库和持续探索结合起来，是 embodied agent 的代表工作。",
-            "trackLabel": "今日主推"
+            "trackLabel": "轮换精选"
           },
           {
             "id": "agents-5",
@@ -775,27 +796,6 @@
             ],
             "link": "https://arxiv.org/abs/2308.08155",
             "summary": "多 Agent 协同框架的代表之一，实际工程里也被很多系统直接借鉴。",
-            "trackLabel": "轮换精选"
-          },
-          {
-            "id": "agents-6",
-            "sectionId": "agents",
-            "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
-            "authors": [
-              "John Yang",
-              "Carlos E. Jimenez",
-              "Alexander Wettig",
-              "Karthik Narasimhan"
-            ],
-            "venue": "ICLR",
-            "year": 2025,
-            "quality": "新近代表作",
-            "categories": [
-              "software agent",
-              "benchmark"
-            ],
-            "link": "https://arxiv.org/abs/2405.15793",
-            "summary": "软件工程 Agent 的代表性论文之一，影响力和可落地性都很强。",
             "trackLabel": "轮换精选"
           }
         ]
