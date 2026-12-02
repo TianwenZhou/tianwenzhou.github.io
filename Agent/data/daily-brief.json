@@ -1,86 +1,95 @@
 {
-  "generatedAt": "2026-12-01T15:54:29.006Z",
+  "generatedAt": "2026-12-02T13:47:29.955Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
-      "temperature": 2,
-      "weatherCode": 3,
-      "windSpeed": 1
+      "temperature": 6,
+      "weatherCode": 0,
+      "windSpeed": 14
     },
     "today": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "weatherCode": 3,
       "description": "阴天",
       "max": 8,
-      "min": 0,
-      "precipitationProbability": 0
+      "min": -2,
+      "precipitationProbability": 4
     },
     "forecast": [
-      {
-        "date": "2026-12-01",
-        "weatherCode": 3,
-        "description": "阴天",
-        "max": 8,
-        "min": 0,
-        "precipitationProbability": 0
-      },
       {
         "date": "2026-12-02",
         "weatherCode": 3,
         "description": "阴天",
         "max": 8,
-        "min": -1,
-        "precipitationProbability": 2
+        "min": -2,
+        "precipitationProbability": 4
       },
       {
         "date": "2026-12-03",
-        "weatherCode": 2,
-        "description": "局部多云",
+        "weatherCode": 1,
+        "description": "基本晴",
         "max": 6,
-        "min": 0,
+        "min": -1,
         "precipitationProbability": 0
       },
       {
         "date": "2026-12-04",
-        "weatherCode": 2,
-        "description": "局部多云",
-        "max": 7,
+        "weatherCode": 3,
+        "description": "阴天",
+        "max": 8,
         "min": -2,
         "precipitationProbability": 0
       },
       {
         "date": "2026-12-05",
-        "weatherCode": 85,
-        "description": "天气更新中",
+        "weatherCode": 51,
+        "description": "毛毛雨",
         "max": 4,
-        "min": 1,
-        "precipitationProbability": 89
+        "min": 2,
+        "precipitationProbability": 61
+      },
+      {
+        "date": "2026-12-06",
+        "weatherCode": 73,
+        "description": "中雪",
+        "max": 3,
+        "min": 0,
+        "precipitationProbability": 80
       }
     ]
   },
   "classicQuote": {
-    "id": "taoteching-accumulate",
-    "text": "合抱之木，生于毫末；九层之台，起于累土。",
+    "id": "taoteching-self",
+    "text": "知人者智，自知者明；胜人者有力，自胜者强。",
     "source": "《道德经》",
     "author": "老子",
-    "note": "再大的目标，也要拆成今天能推进的一小步。"
+    "note": "比起和别人比较，更重要的是把自己的节奏稳住。"
   },
   "bookExcerpt": {
-    "id": "camel-xiangzi-sky",
-    "text": "天是越来越晴朗了，一轮火一样的太阳悬在空中，街上的一切都像在明晃晃地发着白光。",
-    "book": "《骆驼祥子》",
-    "author": "老舍"
+    "id": "norwegian-wood-rain",
+    "text": "雨还在下，细得像雾，落在草地和树叶上，世界像被一种安静的潮气轻轻包住。",
+    "book": "《挪威的森林》",
+    "author": "村上春树"
   },
   "featuredPlace": {
-    "id": "202611301600",
-    "title": "帝企鹅，毛德皇后地，南极洲",
+    "id": "202612011600",
+    "title": "瓦莱塔历史名城，马耳他",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "帝企鹅的家园",
-    "image": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E5%8D%97%E6%9E%81%E6%B4%B2%E6%97%A5&form=hpcapt&mkt=zh-cn"
+    "summary": "瓦莱塔的黎明",
+    "image": "https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E7%93%A6%E8%8E%B1%E5%A1%94+%E9%A9%AC%E8%80%B3%E4%BB%96&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202612011600",
+      "title": "瓦莱塔历史名城，马耳他",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "瓦莱塔的黎明",
+      "image": "https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E7%93%A6%E8%8E%B1%E5%A1%94+%E9%A9%AC%E8%80%B3%E4%BB%96&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202611301600",
       "title": "帝企鹅，毛德皇后地，南极洲",
@@ -143,378 +152,369 @@
       "summary": "美国西南部的一场雪",
       "image": "https://www.bing.com/th?id=OHR.SunsetPoint_ZH-CN5737034685_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E5%B8%83%E8%8E%B1%E6%96%AF%E5%B3%A1%E8%B0%B7%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202611231600",
-      "title": "红松鼠，凯恩戈姆斯国家公园，苏格兰高地",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "秋日的保护色",
-      "image": "https://www.bing.com/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E6%AC%A7%E4%BA%9A%E7%BA%A2%E6%9D%BE%E9%BC%A0&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2026-12-01",
-    "dateLabel": "12月1日",
+    "dateKey": "2026-12-02",
+    "dateLabel": "12月2日",
     "items": [
       {
-        "year": "2023",
-        "text": "美國眾議院表決通過開除共和黨籍議員喬治·桑托斯，為史上被開除的第六人。",
-        "link": "https://zh.wikipedia.org/wiki/2023%E5%B9%B4"
+        "year": "2022",
+        "text": "诺斯洛普·格鲁门公布新一代远程轰炸机B-21突襲者，为美军30年来首款轰炸机。",
+        "link": "https://zh.wikipedia.org/wiki/2022%E5%B9%B4"
       },
       {
-        "year": "2020",
-        "text": "首例香港進入全面數碼電視廣播年代。",
-        "link": "https://zh.wikipedia.org/wiki/2020%E5%B9%B4"
+        "year": "2019",
+        "text": "《聯合國氣候變化綱要公約》第25屆締約方會議召開。",
+        "link": "https://zh.wikipedia.org/wiki/2019%E5%B9%B4"
       }
     ]
   },
   "news": {
     "chinaTop": [
       {
-        "title": "当文化“新三样”驶入深水区 游戏出海的下半场拼什么？",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10741026.shtml",
-        "summary": "中新网杭州12月1日电(林波)当下，以网络文学、网络影视剧、网络游戏为代表的文化“新三样”正从规模扩张转入质量深耕。12月1日，在杭州启动的2026白马湖游戏科技创新大会暨游戏科创大赛上，《游戏科技创新发展报告(白马湖报告)》《游戏科技创新IP报告》同步发布。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261201/0044c6f1-668f-4ebf-bc25-6539288daf12_zsite.jpg",
-        "publishedAt": "2026-12-01T15:29:24.000Z",
+        "title": "迪迩六号、迪迩十一号空间试验器组合体成功发射",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741680.shtml",
+        "summary": "中新社北京12月2日电 (记者 马帅莎)记者从中国商业航天公司紫微科技获悉，北京时间12月2日19时56分，中国在酒泉卫星发射中心使用快舟十一号遥十运载火箭，成功将迪迩六号、迪迩十一号空间试验器组合体发射升空，组合体顺利进入预定轨道，发射任务取得圆满成功。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261202/9c065d6b-dd54-4903-92a6-72cbf273ff03_zsite.jpg",
+        "publishedAt": "2026-12-02T13:44:55.000Z",
         "source": "中新网"
       },
       {
-        "title": "2027全国征兵，今起报名！",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10741022.shtml",
-        "summary": "全国征兵(男兵)",
+        "title": "新华时评｜顺势而为加强交通安全治理",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741685.shtml",
+        "summary": "新华社北京12月2日电#8195;题：顺势而为加强交通安全治理",
         "image": "",
-        "publishedAt": "2026-12-01T15:21:41.000Z",
+        "publishedAt": "2026-12-02T13:40:27.000Z",
         "source": "中新网"
       },
       {
-        "title": "全国台企联换届 宋涛冀新一届理监事会继往开来、再接再厉",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740949.shtml",
-        "summary": "中新社北京12月1日电 (记者 刘大炜)全国台湾同胞投资企业联谊会(简称“台企联”)12月1日在北京召开第七届会员代表大会，选举产生新一届理监事会，韩萤焕当选会长，王尚卿当选监事长。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261201/d1b8c051-c40c-494f-ad07-7d8fefd9ce79_zsite.JPG",
-        "publishedAt": "2026-12-01T15:14:07.000Z",
+        "title": "学习新语｜让非物质文化遗产绽放出更加迷人的光彩",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741644.shtml",
+        "summary": "11月30日，习近平总书记向联合国教科文组织第21届非遗大会致贺信。总书记强调，保护好、传承好、利用好非物质文化遗产，推动不同文明在交流互鉴中和合共生、美美与共，努力让世界文明百花园更加生机盎然。",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/02/chinanews/MEIZI_YUNSHI/onair/EAD39BC9BE214238A16C1BD6EBB26E37.mp4",
+        "publishedAt": "2026-12-02T13:34:14.000Z",
         "source": "中新网"
       },
       {
-        "title": "习言道｜让中朝传统友好“百尺竿头更进一步”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740985.shtml",
-        "summary": "12月1日，中共中央总书记、国家主席习近平在北京人民大会堂同来华进行国事访问的朝鲜劳动党总书记、国务委员长金正恩举行会谈。习近平指出——",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/01/9b3c62e44ac24b63b610799e8b4e46f6.jpg",
-        "publishedAt": "2026-12-01T14:47:08.000Z",
+        "title": "【央视快评】读懂中国 关键要读懂中国共产党 读懂中国式现代化",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741646.shtml",
+        "summary": "2026年“读懂中国”国际会议12月2日在广州开幕。习近平主席在复信“读懂中国之友”中强调：“读懂中国，关键要读懂中国共产党，读懂中国式现代化。”",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/02/chinanews/MEIZI_YUNSHI/onair/6BE8F61AA19F4BE2AE0F9079C368372F.mp4",
+        "publishedAt": "2026-12-02T13:34:04.000Z",
         "source": "中新网"
       },
       {
-        "title": "中国规范地震预警信息第三方播发服务 公益播发不得收费和广告营销",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10741002.shtml",
-        "summary": "中新网北京12月1日电 (记者 孙自法)中国地震局12月1日发布《地震预警信息第三方播发服务管理办法(试行)》，旨在规范地震预警信息第三方播发服务行为，保障地震预警信息统一、准确、及时发布与传播，维护社会公共安全和公众合法权益。",
-        "image": "",
-        "publishedAt": "2026-12-01T14:45:24.000Z",
+        "title": "国际原子能机构副总干事：中国核技术产业链为全球提供协同范本",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741657.shtml",
+        "summary": "中新社广州12月2日电 (记者 孙秋霞)第三届核技术应用产业链共链行动大会2日在广州举行，国际原子能机构副总干事纳贾特·莫克塔在视频致辞中表示，中国完整的核技术产业链为全球提供协同范本，呼吁各方推动核技术和平利用，让原子科学造福世界各地。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261202/bd86d8ef-3a89-40fb-ba89-2ba7ff8db7d7_zsite.jpg",
+        "publishedAt": "2026-12-02T13:16:25.000Z",
         "source": "中新网"
       }
     ],
     "chinaSociety": [
       {
-        "title": "2026世界闽南语金曲颁奖盛典厦门举行",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-01/10741031.shtml",
-        "summary": "中新社厦门12月1日电 (吴冠标)2026世界闽南语金曲颁奖盛典暨海峡两岸闽南语音乐大奖赛(简称“世界闽南语金曲盛典”)金曲奖颁奖盛典12月1日晚在福建厦门举办。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261201/6b6a9064-488d-4e87-988a-234cf878018f_zsite.jpg",
-        "publishedAt": "2026-12-01T15:47:55.000Z",
+        "title": "12353全国殡葬服务热线将于12月3日零时在京落地启用",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741692.shtml",
+        "summary": "记者从北京市民政局获悉，12月3日零时，12353全国殡葬服务热线将在北京落地启用，向群众提供政策咨询、服务受理、投诉建议等殡葬领域服务，原96101殡葬服务专线与12353热线并行至明年6月30日。",
+        "image": "",
+        "publishedAt": "2026-12-02T13:46:01.000Z",
         "source": "中新网"
       },
       {
-        "title": "《长城保护条例》施行20周年——“我们与长城的故事”系列活动在河北秦皇岛举办",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-01/10741029.shtml",
-        "summary": "中新网秦皇岛12月1日电 (王夏菲)1日，《长城保护条例》施行20周年——“我们与长城的故事”系列活动在河北省秦皇岛市山海关中国长城博物馆举办。相关行业代表齐聚长城脚下，就秦皇岛服务长城国家文化公园建设、长城文化资源利用、如何讲好长城故事，展开交流。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261201/be4a19ac-e4e0-4515-badc-54f6c99aa46a_zsite.JPG",
-        "publishedAt": "2026-12-01T15:35:18.000Z",
+        "title": "侨界新生代探访杭州良渚古城 溯源五千多年中华文明根脉",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741682.shtml",
+        "summary": "中新网杭州12月2日电(陈文韬 曹丹)12月2日，2026侨界新生代新媒体交流营的20余位营员走进浙江杭州良渚古城遗址公园，在莫角山宫殿区、反山王陵间穿行，寻找中华五千多年文明的源头。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261202/dc7429e9-93f8-46c5-97bb-4f0c18ea66a9_zsite.jpeg",
+        "publishedAt": "2026-12-02T13:41:07.000Z",
         "source": "中新网"
       },
       {
-        "title": "\"读懂中国”会场关注AI：为中医药创新提供新路径",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-01/10741025.shtml",
-        "summary": "中新网广州12月1日电 (记者 王坚)“新质生产力与中医药创新论坛”于1日在2026年“读懂中国”国际会议(广州)召开期间举办。围绕“人工智能助力中医药创新发展”议题，与会专家学者就人工智能推动中医辨证走向客观化、个体化，人工智能重塑中医药基础研究范式，中药全链条的标准化、智能化等议题进行讨论。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261201/7b43aa01-5024-48d5-abf7-c58e97a8cbcc_zsite.jpeg",
-        "publishedAt": "2026-12-01T15:28:38.000Z",
+        "title": "湘港科创交流参访团赴湘考察 香港湖南青年会搭桥促合作见效",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741666.shtml",
+        "summary": "中新网长沙12月2日电 (刘曼 郭广壁)11月29日至12月2日，香港湖南青年会“纪念孙中山先生诞辰160周年——湘港科创交流参访团”活动举行，20余位科创企业家及社团骨干先后赴衡阳、长沙两地开展考察交流。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261202/ac6e2bca-61c3-47a4-b63b-376b79f5d4fa_zsite.jpg",
+        "publishedAt": "2026-12-02T13:25:54.000Z",
         "source": "中新网"
       },
       {
-        "title": "特写：“畲乡山花”，开在共富路上",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-01/10741023.shtml",
-        "summary": "中新网丽水12月1日电(傅飞扬)初冬时节，在浙江省丽水市景宁县大漈乡近千米海拔的高山上，连片茭白田褪去青绿，已完成采收工作。近日，在当地种了10多年茭白的农户梅见淼算出了今年的收成：十五亩茭白田，销售额大约12万元。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261201/afde18ea-2c45-4e22-ad67-99113d40edaf_zsite.jpg",
-        "publishedAt": "2026-12-01T15:27:26.000Z",
+        "title": "青海西宁五年民生累计投入超1500亿元",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741653.shtml",
+        "summary": "中新网西宁12月2日电 (祁增蓓)“‘十四五’这五年，西宁的财力并不宽裕，民生却始终排在优先位置不动摇，每年投入占财政支出的比重保持在80%以上，五年来累计投入1520.9亿元，民众的期盼在哪里，资金就投向哪里。”2日，中共西宁市委副书记、市长石建平说。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261202/d2e4c799-8e7f-4e6b-876c-c9de68eb259b_zsite.jpg",
+        "publishedAt": "2026-12-02T13:08:27.000Z",
         "source": "中新网"
       },
       {
-        "title": "全国首部反诈地方性法规施行一周年 浙江守护万家灯火",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-01/10741020.shtml",
-        "summary": "中新网杭州12月1日电 (钱晨菲 张范)电话里的提醒，上门后的劝说，街巷中的守望……近年来，反诈防线在浙江不断下沉，守在群众身边。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261201/5c2d5fdf-5374-423c-b327-c94a41601659_zsite.jpg",
-        "publishedAt": "2026-12-01T15:26:10.000Z",
+        "title": "甘肃规范涉企行政执法 减免罚金超4亿",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741649.shtml",
+        "summary": "中新网兰州12月2日电 (刘薛梅)当前涉企执法问题突出表现为违规异地执法、趋利性执法，以及乱收费、乱罚款、乱检查、乱查封。甘肃省司法厅行政执法协调监督处副处长邹哲2日说，“这些行为不纠正，企业没法安心经营，政府公信也会受损，我们做的，就是用监督的手段把涉企执法拉回制度轨道。”",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261202/fd65e8d5-a650-498c-ad89-2ca267b8d78f_zsite.jpg",
+        "publishedAt": "2026-12-02T13:01:38.000Z",
         "source": "中新网"
       }
     ],
     "chinaFinance": [
       {
-        "title": "首届超级智能体大赛（中国·广州）各奖项揭晓",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-01/10741028.shtml",
-        "summary": "中新网广州12月1日电 (记者 程景伟)“广新杯·首届超级智能体大赛(中国·广州)”产业对接大会12月1日在广州知识城国际会展中心举行。会上，大赛各奖项揭晓，“图纸译解者·行业智脑——AI+智能建造认知智能体项目”摘得冠军。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261201/771ec7c9-34af-4481-ae5b-678dfd6d8983_zsite.jpeg",
-        "publishedAt": "2026-12-01T15:36:10.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "AI内容生态大会：在浙江温州龙湾看见“人”的作用",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-01/10741027.shtml",
-        "summary": "中新网温州12月1日电(张益聪)年轻创作者、高校师生、城市主理人……1日，“智汇温州·创意出海”AI内容生态大会在浙江温州国际云软件谷启幕，四大赛事同步启动、两座城市主理人签约落地、SeeBay创作平台用户突破15万名，AIGC产业在此生根发芽。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261201/1002dc0c-90cf-49b8-9571-4930ae2deb79_zsite.jpg",
-        "publishedAt": "2026-12-01T15:30:16.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "全国首票进境保税维修直升机成品内销业务落地苏州",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-01/10741017.shtml",
-        "summary": "中新网苏州12月1日电(刘卫鑫 朱蕾 常慕城)全国首票进境保税维修直升机成品内销业务日前落地苏州高新区综合保税区。一架完成全套保税维修、取得适航证明的大型多用途运输直升机，获准直接销往国内市场，目前已进入打包交付阶段。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261201/cfe77f7a-e89e-48cb-a4e6-d8a089ea77be_zsite.jpg",
-        "publishedAt": "2026-12-01T15:23:24.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "盘活集体产业空间 北京丰台发布“三库一策双平台”招商服务体系",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-01/10741014.shtml",
-        "summary": "中新网北京12月1日电 “遇见丰台共创未来”——“京农招商”丰台区集体产业空间推介暨招商服务体系创新发布会1日在北京10号线“青创村”概念验证及展示中心举办。北京市丰台区对外发布“三库一策双平台”乡村集体资产招商服务体系，打通城乡要素双向流动通道，让村集体资产规范增值、让市场资本精准找空间，实现村集...",
+        "title": "线上会员自动续费藏“隐形扣款” 山西省消协发布消费警示",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741677.shtml",
+        "summary": "中新网太原12月2日电 (记者 杨杰英)当前，短视频、微短剧、网络漫画、有声读物、线上工具会员等数字服务日益普及，但部分小程序、App及第三方增值服务存在诱导付费、隐蔽设置自动续费等问题，易引发不知情持续扣款纠纷。山西省消费者协会2日发布消费警示，提醒广大消费者理性选择线上数字付费项目，防范隐形扣费...",
         "image": "",
-        "publishedAt": "2026-12-01T15:16:39.000Z",
+        "publishedAt": "2026-12-02T13:37:42.000Z",
         "source": "中新网"
       },
       {
-        "title": "917项文旅产品“定制”新年 上海启动2027文旅新春季",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-01/10741012.shtml",
-        "summary": "中新网上海12月1日电 (李佳佳 张亨伟)12月1日，以“在上海定制你的新年”为主题的2027上海文旅新春季正式启动，诚邀海内外游客“在沪过节、来沪过节”。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261201/5d742518-733c-4c7f-8c7c-a2bc97b8daea_zsite.jpg",
-        "publishedAt": "2026-12-01T15:14:23.000Z",
+        "title": "2026国际电子电路（深圳）展设九大展区 面积超9万平方米",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741673.shtml",
+        "summary": "中新网深圳12月2日电 (记者 王坚)作为全球最具影响力的PCB及电子组装行业年度展会——2026国际电子电路(深圳)展览会(HKPCA Show)2日在深圳开幕。本届展会展览面积超90000平方米，汇聚700多家展商、超过4400个展位，并以九大主题展区完整覆盖从原物料、设备、制造、组装等产业链各...",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261202/d44786ab-6902-429b-b522-69ee160b5dd8_zsite.jpeg",
+        "publishedAt": "2026-12-02T13:33:30.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "北京力争到2028年建成200个高精尖产业高质量数据集",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741675.shtml",
+        "summary": "中新社北京12月2日电 (记者 吕少威)2日发布的《北京市高精尖产业数据高质量发展行动计划(2026—2028年)》(下称：行动计划)提到，北京力争到2028年，建成200个高精尖产业高质量数据集，服务100个行业模型和智能体应用，落地100个数据赋能高精尖产业应用场景，建设10个“模数共振”空间，...",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261202/67997a55-ead5-4048-9f82-b158ea85b3cc_zsite.jpeg",
+        "publishedAt": "2026-12-02T13:33:24.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "破解丘陵山地农机落地难题 山西农机农艺融合赋能特优农业",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741671.shtml",
+        "summary": "中新网太原12月2日电 (记者 李庭耀)“山西是典型的黄土高原丘陵山区，丘陵山地占80%以上，特优产业种类繁多，如何保障农机装备‘下得地、用得好、见实效’，是我们面临的重大课题。”山西省农业农村厅党组成员、副厅长赵文志2日在太原表示，山西统筹推进“以地适机”与“以机适地”双向发力。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261202/a6374b32-365e-47b7-9805-2b098fd0c672_zsite.jpg",
+        "publishedAt": "2026-12-02T13:31:56.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "当前中国经济问答｜如何更好激活消费主引擎？",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-02/10741674.shtml",
+        "summary": "当前中国经济问答②｜如何更好激活消费主引擎？",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/02/d8a8cfadb55947d2b3476409c11d7772.jpg",
+        "publishedAt": "2026-12-02T13:30:56.000Z",
         "source": "中新网"
       }
     ],
     "worldTop": [
       {
-        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-        "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-        "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg",
-        "publishedAt": "2026-12-01T15:52:12.000Z",
+        "title": "China tested a new space-based weapon, Pentagon says",
+        "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+        "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg",
+        "publishedAt": "2026-12-02T11:10:28.000Z",
         "source": "BBC"
       },
       {
-        "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-        "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
-        "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea0a/live/8520bf40-ed92-11f1-a094-5fdc692f3e33.jpg",
-        "publishedAt": "2026-12-01T14:11:21.000Z",
+        "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+        "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg",
+        "publishedAt": "2026-12-02T10:18:44.000Z",
         "source": "BBC"
       },
       {
-        "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-        "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-        "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png",
-        "publishedAt": "2026-12-01T13:46:27.000Z",
+        "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+        "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+        "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9846/live/40ef9b60-ee38-11f1-99b6-a35a62fa4264.jpg",
+        "publishedAt": "2026-12-02T09:37:40.000Z",
         "source": "BBC"
       },
       {
-        "title": "Modi government's bills to expand parliament clear first hurdle",
-        "link": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
-        "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db1d/live/7a32e1e0-ed69-11f1-ae3c-8f16736f1535.jpg",
-        "publishedAt": "2026-12-01T13:35:54.000Z",
+        "title": "North Korea and China pledged closer ties in Kim's first state visit",
+        "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+        "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg",
+        "publishedAt": "2026-12-02T05:04:02.000Z",
         "source": "BBC"
       },
       {
-        "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-        "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-        "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c27d/live/aaed6370-ed8a-11f1-97fd-45a1fb62e199.jpg",
-        "publishedAt": "2026-12-01T12:57:05.000Z",
+        "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+        "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+        "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c4b/live/0c58a390-e8e0-11f1-a3b9-79c60ec9ab33.jpg",
+        "publishedAt": "2026-12-02T00:23:36.000Z",
         "source": "BBC"
       }
     ],
     "worldBusiness": [
       {
-        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-        "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-        "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg",
-        "publishedAt": "2026-12-01T15:52:12.000Z",
+        "title": "Where will Warren Buffett's billions go?",
+        "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+        "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c9/live/73300530-ee4f-11f1-b874-cd6f22e3a956.jpg",
+        "publishedAt": "2026-12-02T13:11:25.000Z",
         "source": "BBC"
       },
       {
-        "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-        "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-        "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e83/live/06286bc0-ed8d-11f1-97fd-45a1fb62e199.jpg",
-        "publishedAt": "2026-12-01T15:29:23.000Z",
+        "title": "Open second bank account in case of cyber shutdown, Britons told",
+        "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+        "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4563/live/6eaec1a0-ee35-11f1-a094-5fdc692f3e33.jpg",
+        "publishedAt": "2026-12-02T10:56:34.000Z",
         "source": "BBC"
       },
       {
-        "title": "Ford to end car production in Germany after more than 100 years",
-        "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-        "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
-        "publishedAt": "2026-12-01T13:54:09.000Z",
+        "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+        "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+        "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9846/live/40ef9b60-ee38-11f1-99b6-a35a62fa4264.jpg",
+        "publishedAt": "2026-12-02T09:37:40.000Z",
         "source": "BBC"
       },
       {
-        "title": "Thames Water's lenders submit last ditch rescue plan",
-        "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-        "summary": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7671/live/8aad8a00-ece9-11f1-bea7-dbdff43ac2cf.jpg",
-        "publishedAt": "2026-12-01T10:46:08.000Z",
+        "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+        "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+        "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2d8/live/c6c3f480-ee19-11f1-83d7-ad6ae28802fd.jpg",
+        "publishedAt": "2026-12-02T05:55:50.000Z",
         "source": "BBC"
       },
       {
-        "title": "How Nvidia became a money-making machine worth trillions",
-        "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-        "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular ris...",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png",
-        "publishedAt": "2026-12-01T10:22:28.000Z",
-        "source": "BBC"
+        "title": "Mark Cuban on the life and legacy of Warren Buffett",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcE1wdmhhY3ktSjhlWW5ybUFQaHhYZDlJUW1XcXlzdk9RU2c1SGd1R3RuRmZEY1NkRV9jMXhuSXhuOU50Zk54SVpleTZqNWQ4SjdyZ09HcWNLY1ZMT0tNWHhWU045WTNtdlUwcjVKWFhaVEJQOUVOc3Nqc3ZyeWNTdTVuRnYwYUJ6OFZBVEtkVEs?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-12-02T03:40:40.000Z",
+        "source": "CNN"
       }
     ],
     "worldTech": [
       {
-        "title": "Canada warns some public websites may go offline after AI cyber threats",
-        "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-        "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
-        "publishedAt": "2026-12-01T12:44:26.000Z",
+        "title": "Universal Credit back online six days after cyber attack hit DWP",
+        "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+        "summary": "Millions of people lost access to online services following the cyber attack.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1be0/live/10be76d0-ee53-11f1-99a1-253766e7ad8b.jpg",
+        "publishedAt": "2026-12-02T13:10:16.000Z",
         "source": "BBC"
       },
       {
-        "title": "How Nvidia became a money-making machine worth trillions",
-        "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-        "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular ris...",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png",
-        "publishedAt": "2026-12-01T10:22:28.000Z",
+        "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+        "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+        "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
+        "publishedAt": "2026-12-02T10:51:48.000Z",
         "source": "BBC"
       },
       {
-        "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-        "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-        "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdf8/live/2064c550-ed8e-11f1-99b6-a35a62fa4264.jpg",
-        "publishedAt": "2026-12-01T08:40:34.000Z",
+        "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+        "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+        "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg",
+        "publishedAt": "2026-12-02T07:15:18.000Z",
         "source": "BBC"
       },
       {
-        "title": "DWP cyber attack likely carried out using AI, says Burnham",
-        "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-        "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68df/live/2816d9b0-ece8-11f1-bea7-dbdff43ac2cf.jpg",
-        "publishedAt": "2026-11-30T18:23:03.000Z",
+        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+        "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+        "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
+        "publishedAt": "2026-12-02T04:40:45.000Z",
         "source": "BBC"
       },
       {
-        "title": "White House unveils holiday decor",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdU5YNTN5aUhyeFk1VWFMbEN4dVZGNlU5VHZVOE1tZHZzYWlDSDFabC01aDJWSmR0YjFNQVAzV1RCODZOa1ZqT29oU2t2bTlfYnVCQ2hmSzVpM0hYQVhnVWxsbG5iRWZ6T2dXQ1lWdnVCNjdkRVNObEJGR3plYVh1eldOMTJyd0tKNG52S2xFYw?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-11-30T15:43:18.000Z",
-        "source": "CNN"
+        "title": "Could hackers take control of your car?",
+        "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+        "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
+        "publishedAt": "2026-12-02T00:49:42.000Z",
+        "source": "BBC"
       }
     ],
     "domestic": [
       {
-        "title": "当文化“新三样”驶入深水区 游戏出海的下半场拼什么？",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10741026.shtml",
-        "summary": "中新网杭州12月1日电(林波)当下，以网络文学、网络影视剧、网络游戏为代表的文化“新三样”正从规模扩张转入质量深耕。12月1日，在杭州启动的2026白马湖游戏科技创新大会暨游戏科创大赛上，《游戏科技创新发展报告(白马湖报告)》《游戏科技创新IP报告》同步发布。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261201/0044c6f1-668f-4ebf-bc25-6539288daf12_zsite.jpg",
-        "publishedAt": "2026-12-01T15:29:24.000Z",
+        "title": "迪迩六号、迪迩十一号空间试验器组合体成功发射",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741680.shtml",
+        "summary": "中新社北京12月2日电 (记者 马帅莎)记者从中国商业航天公司紫微科技获悉，北京时间12月2日19时56分，中国在酒泉卫星发射中心使用快舟十一号遥十运载火箭，成功将迪迩六号、迪迩十一号空间试验器组合体发射升空，组合体顺利进入预定轨道，发射任务取得圆满成功。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261202/9c065d6b-dd54-4903-92a6-72cbf273ff03_zsite.jpg",
+        "publishedAt": "2026-12-02T13:44:55.000Z",
         "source": "中新网"
       },
       {
-        "title": "2027全国征兵，今起报名！",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10741022.shtml",
-        "summary": "全国征兵(男兵)",
+        "title": "新华时评｜顺势而为加强交通安全治理",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741685.shtml",
+        "summary": "新华社北京12月2日电#8195;题：顺势而为加强交通安全治理",
         "image": "",
-        "publishedAt": "2026-12-01T15:21:41.000Z",
+        "publishedAt": "2026-12-02T13:40:27.000Z",
         "source": "中新网"
       },
       {
-        "title": "全国台企联换届 宋涛冀新一届理监事会继往开来、再接再厉",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740949.shtml",
-        "summary": "中新社北京12月1日电 (记者 刘大炜)全国台湾同胞投资企业联谊会(简称“台企联”)12月1日在北京召开第七届会员代表大会，选举产生新一届理监事会，韩萤焕当选会长，王尚卿当选监事长。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261201/d1b8c051-c40c-494f-ad07-7d8fefd9ce79_zsite.JPG",
-        "publishedAt": "2026-12-01T15:14:07.000Z",
+        "title": "学习新语｜让非物质文化遗产绽放出更加迷人的光彩",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741644.shtml",
+        "summary": "11月30日，习近平总书记向联合国教科文组织第21届非遗大会致贺信。总书记强调，保护好、传承好、利用好非物质文化遗产，推动不同文明在交流互鉴中和合共生、美美与共，努力让世界文明百花园更加生机盎然。",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/02/chinanews/MEIZI_YUNSHI/onair/EAD39BC9BE214238A16C1BD6EBB26E37.mp4",
+        "publishedAt": "2026-12-02T13:34:14.000Z",
         "source": "中新网"
       },
       {
-        "title": "习言道｜让中朝传统友好“百尺竿头更进一步”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740985.shtml",
-        "summary": "12月1日，中共中央总书记、国家主席习近平在北京人民大会堂同来华进行国事访问的朝鲜劳动党总书记、国务委员长金正恩举行会谈。习近平指出——",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/01/9b3c62e44ac24b63b610799e8b4e46f6.jpg",
-        "publishedAt": "2026-12-01T14:47:08.000Z",
+        "title": "【央视快评】读懂中国 关键要读懂中国共产党 读懂中国式现代化",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741646.shtml",
+        "summary": "2026年“读懂中国”国际会议12月2日在广州开幕。习近平主席在复信“读懂中国之友”中强调：“读懂中国，关键要读懂中国共产党，读懂中国式现代化。”",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/02/chinanews/MEIZI_YUNSHI/onair/6BE8F61AA19F4BE2AE0F9079C368372F.mp4",
+        "publishedAt": "2026-12-02T13:34:04.000Z",
         "source": "中新网"
       },
       {
-        "title": "中国规范地震预警信息第三方播发服务 公益播发不得收费和广告营销",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10741002.shtml",
-        "summary": "中新网北京12月1日电 (记者 孙自法)中国地震局12月1日发布《地震预警信息第三方播发服务管理办法(试行)》，旨在规范地震预警信息第三方播发服务行为，保障地震预警信息统一、准确、及时发布与传播，维护社会公共安全和公众合法权益。",
-        "image": "",
-        "publishedAt": "2026-12-01T14:45:24.000Z",
+        "title": "国际原子能机构副总干事：中国核技术产业链为全球提供协同范本",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741657.shtml",
+        "summary": "中新社广州12月2日电 (记者 孙秋霞)第三届核技术应用产业链共链行动大会2日在广州举行，国际原子能机构副总干事纳贾特·莫克塔在视频致辞中表示，中国完整的核技术产业链为全球提供协同范本，呼吁各方推动核技术和平利用，让原子科学造福世界各地。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261202/bd86d8ef-3a89-40fb-ba89-2ba7ff8db7d7_zsite.jpg",
+        "publishedAt": "2026-12-02T13:16:25.000Z",
         "source": "中新网"
       }
     ],
     "international": [
       {
-        "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-        "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-        "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg",
-        "publishedAt": "2026-12-01T15:52:12.000Z",
+        "title": "China tested a new space-based weapon, Pentagon says",
+        "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+        "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg",
+        "publishedAt": "2026-12-02T11:10:28.000Z",
         "source": "BBC"
       },
       {
-        "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-        "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
-        "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea0a/live/8520bf40-ed92-11f1-a094-5fdc692f3e33.jpg",
-        "publishedAt": "2026-12-01T14:11:21.000Z",
+        "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+        "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg",
+        "publishedAt": "2026-12-02T10:18:44.000Z",
         "source": "BBC"
       },
       {
-        "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-        "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-        "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png",
-        "publishedAt": "2026-12-01T13:46:27.000Z",
+        "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+        "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+        "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9846/live/40ef9b60-ee38-11f1-99b6-a35a62fa4264.jpg",
+        "publishedAt": "2026-12-02T09:37:40.000Z",
         "source": "BBC"
       },
       {
-        "title": "Modi government's bills to expand parliament clear first hurdle",
-        "link": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
-        "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db1d/live/7a32e1e0-ed69-11f1-ae3c-8f16736f1535.jpg",
-        "publishedAt": "2026-12-01T13:35:54.000Z",
+        "title": "North Korea and China pledged closer ties in Kim's first state visit",
+        "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+        "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg",
+        "publishedAt": "2026-12-02T05:04:02.000Z",
         "source": "BBC"
       },
       {
-        "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-        "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-        "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c27d/live/aaed6370-ed8a-11f1-97fd-45a1fb62e199.jpg",
-        "publishedAt": "2026-12-01T12:57:05.000Z",
+        "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+        "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+        "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c4b/live/0c58a390-e8e0-11f1-a3b9-79c60ec9ab33.jpg",
+        "publishedAt": "2026-12-02T00:23:36.000Z",
         "source": "BBC"
       }
     ],
     "nba": []
   },
   "nbaScoreboard": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2026-12-01",
+    "rotationLabel": "Curated Rotation · 2026-12-02",
     "sections": [
       {
         "id": "data-storage",
@@ -522,27 +522,6 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "data-storage-6",
-            "sectionId": "data-storage",
-            "title": "DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node",
-            "authors": [
-              "Neelesh Gupta",
-              "Leland Willard",
-              "Xiangyao Yu",
-              "Yuri N."
-            ],
-            "venue": "NeurIPS",
-            "year": 2019,
-            "quality": "高影响力",
-            "categories": [
-              "vector search",
-              "ANN"
-            ],
-            "link": "https://papers.nips.cc/paper_files/paper/2019/hash/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Abstract.html",
-            "summary": "大规模向量检索的代表性工作，兼顾磁盘索引、精度和吞吐，工程价值非常高。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "data-storage-1",
             "sectionId": "data-storage",
@@ -562,7 +541,7 @@
             ],
             "link": "https://www.cs.umb.edu/~poneil/lsmtree.pdf",
             "summary": "现代写优化存储引擎的源头之一，后来的 LevelDB、RocksDB 等系统都深受它影响。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "data-storage-2",
@@ -584,6 +563,27 @@
             "link": "https://research.google/pubs/pub27898/",
             "summary": "Google 的经典分布式存储系统论文，奠定了大规模结构化数据服务的工程范式。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "data-storage-3",
+            "sectionId": "data-storage",
+            "title": "Dynamo: Amazon's Highly Available Key-value Store",
+            "authors": [
+              "Giuseppe DeCandia",
+              "Deniz Hastorun",
+              "Madan Jampani",
+              "Gunavardhan Kakulapati"
+            ],
+            "venue": "SOSP",
+            "year": 2007,
+            "quality": "顶会",
+            "categories": [
+              "key-value",
+              "distributed systems"
+            ],
+            "link": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+            "summary": "高可用键值存储系统的代表作，对后来的 NoSQL 和云数据库设计影响极大。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -593,27 +593,6 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "computer-vision-1",
-            "sectionId": "computer-vision",
-            "title": "Deep Residual Learning for Image Recognition",
-            "authors": [
-              "Kaiming He",
-              "Xiangyu Zhang",
-              "Shaoqing Ren",
-              "Jian Sun"
-            ],
-            "venue": "CVPR",
-            "year": 2016,
-            "quality": "顶会",
-            "categories": [
-              "image recognition",
-              "backbone"
-            ],
-            "link": "https://arxiv.org/abs/1512.03385",
-            "summary": "ResNet 是现代视觉 backbone 的里程碑，理解它基本等于理解深层网络训练的拐点。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "computer-vision-2",
             "sectionId": "computer-vision",
@@ -633,7 +612,7 @@
             ],
             "link": "https://arxiv.org/abs/2005.12872",
             "summary": "DETR 把 Transformer 正式带入目标检测，后来一系列视觉 transformer 检测器都和它有关。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "computer-vision-3",
@@ -655,6 +634,27 @@
             "link": "https://arxiv.org/abs/2010.11929",
             "summary": "ViT 是视觉 Transformer 主线论文，后续大量视觉基础模型都建立在这条路线之上。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "computer-vision-4",
+            "sectionId": "computer-vision",
+            "title": "Learning Transferable Visual Models From Natural Language Supervision",
+            "authors": [
+              "Alec Radford",
+              "Jong Wook Kim",
+              "Chris Hallacy",
+              "Aditya Ramesh"
+            ],
+            "venue": "ICML",
+            "year": 2021,
+            "quality": "顶会",
+            "categories": [
+              "vision-language",
+              "foundation model"
+            ],
+            "link": "https://arxiv.org/abs/2103.00020",
+            "summary": "CLIP 是视觉语言预训练的经典代表，也是今天多模态大模型非常重要的前序工作。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -664,27 +664,6 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "llm-memory-2",
-            "sectionId": "llm-memory",
-            "title": "Memorizing Transformers",
-            "authors": [
-              "Yuhuai Wu",
-              "Markus N. Rabe",
-              "DeLesley Hutchins",
-              "Christian Szegedy"
-            ],
-            "venue": "ICLR",
-            "year": 2022,
-            "quality": "顶会",
-            "categories": [
-              "memory",
-              "long context"
-            ],
-            "link": "https://arxiv.org/abs/2203.08913",
-            "summary": "将外部记忆机制引入 Transformer，是长期记忆和可扩展上下文方向的重要代表作。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "llm-memory-3",
             "sectionId": "llm-memory",
@@ -704,7 +683,7 @@
             ],
             "link": "https://arxiv.org/abs/2112.04426",
             "summary": "把检索做成语言模型的一等公民，是大规模检索增强建模的重要路线。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "llm-memory-4",
@@ -726,6 +705,27 @@
             "link": "https://arxiv.org/abs/2310.11511",
             "summary": "近一代高质量 RAG 代表作，把检索、生成和反思机制串成一个统一流程。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "llm-memory-5",
+            "sectionId": "llm-memory",
+            "title": "LongMem: Scaling Language Model Context with Memory-Augmented Retrieval",
+            "authors": [
+              "Zeqiu Wu",
+              "Yizhong Wang",
+              "Jiacheng Liu",
+              "Yelong Shen"
+            ],
+            "venue": "ACL Findings",
+            "year": 2024,
+            "quality": "新近代表作",
+            "categories": [
+              "memory",
+              "long context"
+            ],
+            "link": "https://arxiv.org/abs/2306.07174",
+            "summary": "把长期记忆和检索结合起来，比较贴近真正可用的记忆库系统设计。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -735,27 +735,6 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "agents-3",
-            "sectionId": "agents",
-            "title": "Generative Agents: Interactive Simulacra of Human Behavior",
-            "authors": [
-              "Joon Sung Park",
-              "Joseph O'Brien",
-              "Carrie Cai",
-              "Meredith Ringel Morris"
-            ],
-            "venue": "UIST",
-            "year": 2023,
-            "quality": "顶会",
-            "categories": [
-              "agent society",
-              "memory"
-            ],
-            "link": "https://arxiv.org/abs/2304.03442",
-            "summary": "Agent 社会模拟的代表作，对长期记忆、规划和多主体交互都有直接启发。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "agents-4",
             "sectionId": "agents",
@@ -775,7 +754,7 @@
             ],
             "link": "https://arxiv.org/abs/2305.16291",
             "summary": "把自动课程学习、技能库和持续探索结合起来，是 embodied agent 的代表工作。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "agents-5",
@@ -796,6 +775,27 @@
             ],
             "link": "https://arxiv.org/abs/2308.08155",
             "summary": "多 Agent 协同框架的代表之一，实际工程里也被很多系统直接借鉴。",
+            "trackLabel": "轮换精选"
+          },
+          {
+            "id": "agents-6",
+            "sectionId": "agents",
+            "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+            "authors": [
+              "John Yang",
+              "Carlos E. Jimenez",
+              "Alexander Wettig",
+              "Karthik Narasimhan"
+            ],
+            "venue": "ICLR",
+            "year": 2025,
+            "quality": "新近代表作",
+            "categories": [
+              "software agent",
+              "benchmark"
+            ],
+            "link": "https://arxiv.org/abs/2405.15793",
+            "summary": "软件工程 Agent 的代表性论文之一，影响力和可落地性都很强。",
             "trackLabel": "轮换精选"
           }
         ]
