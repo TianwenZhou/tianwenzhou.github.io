@@ -1,35 +1,27 @@
 {
-  "generatedAt": "2026-12-07T07:53:39.254Z",
+  "generatedAt": "2026-12-07T21:46:19.312Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
-      "temperature": 0,
+      "temperature": -6,
       "weatherCode": 3,
-      "windSpeed": 4
+      "windSpeed": 6
     },
     "today": {
-      "date": "2026-12-07",
-      "weatherCode": 73,
-      "description": "中雪",
-      "max": 0,
-      "min": -5,
-      "precipitationProbability": 100
+      "date": "2026-12-08",
+      "weatherCode": 3,
+      "description": "阴天",
+      "max": -2,
+      "min": -7,
+      "precipitationProbability": 0
     },
     "forecast": [
-      {
-        "date": "2026-12-07",
-        "weatherCode": 73,
-        "description": "中雪",
-        "max": 0,
-        "min": -5,
-        "precipitationProbability": 100
-      },
       {
         "date": "2026-12-08",
         "weatherCode": 3,
         "description": "阴天",
         "max": -2,
-        "min": -6,
+        "min": -7,
         "precipitationProbability": 0
       },
       {
@@ -44,9 +36,9 @@
         "date": "2026-12-10",
         "weatherCode": 71,
         "description": "小雪",
-        "max": -4,
+        "max": -3,
         "min": -10,
-        "precipitationProbability": 26
+        "precipitationProbability": 24
       },
       {
         "date": "2026-12-11",
@@ -55,32 +47,49 @@
         "max": -5,
         "min": -13,
         "precipitationProbability": 0
+      },
+      {
+        "date": "2026-12-12",
+        "weatherCode": 3,
+        "description": "阴天",
+        "max": -4,
+        "min": -13,
+        "precipitationProbability": 0
       }
     ]
   },
   "classicQuote": {
-    "id": "chuci-seek",
-    "text": "路漫漫其修远兮，吾将上下而求索。",
-    "source": "《离骚》",
-    "author": "屈原",
-    "note": "长期主义最难，但也最值得。"
+    "id": "analects-learning",
+    "text": "学而不思则罔，思而不学则殆。",
+    "source": "《论语》",
+    "author": "孔子",
+    "note": "提醒自己既要输入，也要沉淀，不要只忙不想。"
   },
   "bookExcerpt": {
-    "id": "border-town-river",
-    "text": "月光如银子，无处不可照及，山上篁竹在月光下变成了一片黑色，身边草丛中虫声繁密如落雨。",
-    "book": "《边城》",
-    "author": "沈从文"
+    "id": "fortress-besieged-night",
+    "text": "夜仿佛纸浸了油，变成半透明体；它给太阳拥抱住了，分不出身来，也许是给太阳溶了，所以夕照晚霞隐褪后的夜色也带着酡红。",
+    "book": "《围城》",
+    "author": "钱钟书"
   },
   "featuredPlace": {
-    "id": "202612061600",
-    "title": "喀纳斯冬日雪景，新疆，中国",
+    "id": "202612071600",
+    "title": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "冬日的静谧雪境",
-    "image": "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94&form=hpcapt&mkt=zh-cn"
+    "summary": "北极光之舞",
+    "image": "https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202612071600",
+      "title": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "北极光之舞",
+      "image": "https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202612061600",
       "title": "喀纳斯冬日雪景，新疆，中国",
@@ -143,250 +152,257 @@
       "summary": "帝企鹅的家园",
       "image": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E5%8D%97%E6%9E%81%E6%B4%B2%E6%97%A5&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202611291600",
-      "title": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "滑移中的斯凯岛",
-      "image": "https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E8%8B%8F%E6%A0%BC%E5%85%B0%E6%96%AF%E5%87%AF%E5%B2%9B%E7%89%B9%E7%BD%97%E7%89%B9%E5%B0%BC%E4%BB%80%E5%8D%8A%E5%B2%9B&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2026-12-07",
-    "dateLabel": "12月7日",
+    "dateKey": "2026-12-08",
+    "dateLabel": "12月8日",
     "items": [
       {
         "year": "2024",
-        "text": "敘利亞反對派武裝勢力攻陷大馬士革，敘利亞阿拉伯共和國政府倒台。",
+        "text": "经过五年重建，在2019年大火中被烧毁的巴黎圣母院重新开放。",
         "link": "https://zh.wikipedia.org/wiki/2024%E5%B9%B4"
       },
       {
-        "year": "2022",
-        "text": "由極右翼和退伍軍人組成的團伙因策劃在德國發動政變，冀望恢復德意志帝國未遂而被捕。",
-        "link": "https://zh.wikipedia.org/wiki/2022%E5%B9%B4"
+        "year": "2024",
+        "text": "敘利亞反對派攻陷首都大馬士革，總統巴夏爾·阿塞德流亡俄羅斯莫斯科，其政權正式垮臺。",
+        "link": "https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%95%98%E5%88%A9%E4%BA%9E%E5%8F%8D%E5%B0%8D%E6%B4%BE%E6%94%BB%E5%8B%A2"
       }
     ]
   },
   "news": {
     "chinaTop": [
       {
-        "title": "中方：坚定支持古巴维护国家主权和民族尊严",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744281.shtml",
-        "summary": "中新网北京12月7日电 (记者 黄钰钦)中国外交部发言人毛宁7日主持例行记者会。",
+        "title": "中俄将举行第二十一轮战略安全磋商、执法安全合作机制第十一次会议",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744586.shtml",
+        "summary": "中新社北京12月7日电 中国外交部发言人7日宣布：俄罗斯联邦安全会议秘书绍伊古于12月7日晚抵京，将出席中俄有关机制性会议。中共中央政治局委员、中央外办主任王毅将同绍伊古举行中俄第二十一轮战略安全磋商。中共中央政治局委员、中央政法委书记陈文清将在北京同绍伊古举行中俄执法安全合作机制第十一次会议。(完...",
         "image": "",
-        "publishedAt": "2026-12-07T07:44:49.000Z",
+        "publishedAt": "2026-12-07T16:20:48.000Z",
         "source": "中新网"
       },
       {
-        "title": "巴基斯坦一矿产项目遭恐怖袭击 中方对遇难者表示深切哀悼",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744277.shtml",
-        "summary": "中新网北京12月7日电 (记者 黄钰钦 谢雁冰)中国外交部发言人毛宁7日主持例行记者会。",
+        "title": "中俄蒙将举行三国安全事务高级代表会晤",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744585.shtml",
+        "summary": "中新社北京12月7日电 中国外交部发言人7日宣布：中共中央政治局委员、中央外办主任王毅将在北京同俄罗斯联邦安全会议秘书绍伊古、蒙古国家安全委员会秘书宾巴扎尔格勒共同举行中俄蒙三国安全事务高级代表会晤。(完)",
         "image": "",
-        "publishedAt": "2026-12-07T07:41:07.000Z",
+        "publishedAt": "2026-12-07T16:20:20.000Z",
         "source": "中新网"
       },
       {
-        "title": "外媒称英伟达正重新评估在中国台湾地区的部分产品出货 外交部回应",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744276.shtml",
-        "summary": "中新网北京12月7日电 (记者 黄钰钦)中国外交部发言人毛宁7日主持例行记者会。",
+        "title": "中俄蒙将举行三国安全事务高级代表会晤",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744577.shtml",
+        "summary": "外交部发言人宣布：",
         "image": "",
-        "publishedAt": "2026-12-07T07:40:53.000Z",
+        "publishedAt": "2026-12-07T15:02:55.000Z",
         "source": "中新网"
       },
       {
-        "title": "外交部：中国没有所谓的“仇日教育”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744272.shtml",
-        "summary": "中新网北京12月7日电 (记者 黄钰钦 谢雁冰)中国外交部发言人毛宁7日主持例行记者会。",
+        "title": "中俄将举行执法安全合作机制第十一次会议",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744576.shtml",
+        "summary": "外交部发言人宣布：",
         "image": "",
-        "publishedAt": "2026-12-07T07:37:31.000Z",
+        "publishedAt": "2026-12-07T15:01:37.000Z",
         "source": "中新网"
       },
       {
-        "title": "中方：菲方应当立即停止挑衅滋扰、恶意炒作",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744270.shtml",
-        "summary": "中新网北京12月7日电 (记者 黄钰钦)中国外交部发言人毛宁7日主持例行记者会。",
+        "title": "中俄将举行第二十一轮战略安全磋商",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744575.shtml",
+        "summary": "外交部发言人宣布：",
         "image": "",
-        "publishedAt": "2026-12-07T07:36:07.000Z",
+        "publishedAt": "2026-12-07T15:00:19.000Z",
         "source": "中新网"
       }
     ],
     "chinaSociety": [
       {
-        "title": "各地加大关爱探访力度做实做细救助工作 保障困难群众温暖过冬",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744246.shtml",
-        "summary": "央视网消息：入冬以来，各地加大关爱探访力度，做实做细各项救助工作。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/07/ecf5ee2c392c4ecc8fd7087cf8f19420.png",
-        "publishedAt": "2026-12-07T07:49:33.000Z",
+        "title": "浙江12月最高气温纪录连续三天改写",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744561.shtml",
+        "summary": "中新网杭州12月7日电(记者 王逸飞)7日是大雪节气，浙江的气温却依然延续了冲高势头。该省有43地打破当地12月最高气温纪录，其中台州仙居达33.7℃，该省12月最高气温纪录连续三天被刷新。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261207/001ca14f-c31e-4f66-828b-6e7abc553722_zsite.jpg",
+        "publishedAt": "2026-12-07T14:07:22.000Z",
         "source": "中新网"
       },
       {
-        "title": "（乡村行·看振兴）从“牛脸识别”到全链溯源：大数据助力吉林畜牧业发展",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744279.shtml",
-        "summary": "中新网吉林12月7日电 (记者 苍雁 石洪宇)近日，在吉林省桦甸市的肉牛养殖场，保险查勘员打开手机APP，对准一头黄牛的面部扫了一下。几秒后，这头牛的生物特征被调出，完成系统比对，即可开展承保或理赔标的核验。过去依靠耳标和人工核验的环节，正被“牛脸”数据替代。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261207/c129c200-4f83-4658-af5e-191ca72a57e1_zsite.jpg",
-        "publishedAt": "2026-12-07T07:47:35.000Z",
+        "title": "“万千气象看四川·产业向新 民生向暖”主题采访活动在四川眉山启动",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744527.shtml",
+        "summary": "中新网眉山12月7日电 (轩瑾婉)7日，“万千气象看四川·产业向新 民生向暖”主题采访活动启动仪式在四川眉山举行。本次活动组织媒体记者深入四川多地，聚焦产业发展、文旅融合、教育医疗等领域，实地记录四川高质量发展新成效和民生改善新变化。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261207/6f10ff64-ffbd-4e15-b0ac-8e04e6fdbd0b_zsite.jpg",
+        "publishedAt": "2026-12-07T13:27:16.000Z",
         "source": "中新网"
       },
       {
-        "title": "宁夏社会救助核对系统实现自动化新升级",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744258.shtml",
-        "summary": "中新网银川12月7日电 (记者 杨迪)记者7日从宁夏民政厅获悉，近日，宁夏社会救助家庭经济状况核对系统联网自动化核查项目完成升级改造、调试验收并投入运行，标志着宁夏社会救助家庭经济状况核对工作从“基础系统联通”迈向“全域数据智联”。",
+        "title": "抗寒潮、迎降雪、保供暖 黑龙江用电负荷创历史同期新高",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744526.shtml",
+        "summary": "中新网哈尔滨12月7日电 (解琳琳 于庆泉)国网黑龙江省电力有限公司(以下简称“国网黑龙江电力”)12月7日发布消息，黑龙江电网当日最大用电负荷达1824.6万千瓦，较去年同期的1737.3万千瓦增长87.3万千瓦，增幅达到5%，创历史同期新高。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261207/51aa1f80-184d-4b17-89c3-77e44915adc0_zsite.jpg",
+        "publishedAt": "2026-12-07T13:27:14.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "（走进中国乡村）浙江八百年古村“逆生长” 青春业态入驻古民居",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744513.shtml",
+        "summary": "中新社浙江金华12月7日电 题：浙江八百年古村“逆生长” 青春业态入驻古民居",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261207/a726347d-9676-4389-8b93-de35a82494dc_zsite.jpeg",
+        "publishedAt": "2026-12-07T13:16:51.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "“大雪”迎小雨 济南“天下第一泉”浅尝甘霖",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744508.shtml",
+        "summary": "中新社济南12月7日电 (记者 孙婷婷)12月7日适逢中国二十四节气中的“大雪”，久盼甘霖的济南泉群，在“天欲雪”的阴云中，迎来小雨天气。虽逢甘霖，但雨量微弱，对泉水补给有限，泉群水位“原地踏步”。",
         "image": "",
-        "publishedAt": "2026-12-07T07:41:17.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "大雪节气普遍降温 黑龙江雪能“站住了”",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744256.shtml",
-        "summary": "中新网哈尔滨12月7日电(记者 王妮娜)12月7日是大雪节气，是仲冬正式开始的标志。进入大雪节气，黑龙江省平均气温普遍跌至-10℃以下，北部大兴安岭、黑河、伊春一带更是降至-20℃以下。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261207/3f1f140f-5df1-45b5-859e-ec4e75d4ac9a_zsite.jpeg",
-        "publishedAt": "2026-12-07T07:38:35.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "千万收益骗局！AI包装的虚假理财平台如何给老年人步步设局？",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744263.shtml",
-        "summary": "如果有一天，家里的老人突然告诉你，自己在网上赚了上千万元，还要拿这笔钱给你买房，你会相信吗？前不久，浙江杭州的小吴就遇到了这样的事。奶奶在网上听了一段时间的课，账户里竟然多出了1017万元，还让孙子帮忙提现。无独有偶，湖北襄阳的周奶奶也说，自己靠刷短视频赚了600多万元，正盘算着用这笔钱给女儿买套房...",
-        "image": "",
-        "publishedAt": "2026-12-07T07:32:18.000Z",
+        "publishedAt": "2026-12-07T13:11:07.000Z",
         "source": "中新网"
       }
     ],
     "chinaFinance": [
       {
-        "title": "一线调研丨一场航展如何带动一条产业链",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744172.shtml",
-        "summary": "一场只有几天的展会，能给一座城市带来多长久的发展机遇？今年，中国航展迎来30周年。新一届航展开幕前，记者在珠海看到，一次次蓝天之约，正沉淀为扎根于此的航空产业链。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/07/88888789a99249aab80681352400a16a.jpeg",
-        "publishedAt": "2026-12-07T07:51:18.000Z",
+        "title": "美股延长交易时间，亚洲市场如何应对？",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744569.shtml",
+        "summary": "全球股民怕是要睡不好觉了？",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/07/13fcbac9711841c5bdeefbcf364ea8c6.jpg",
+        "publishedAt": "2026-12-07T14:19:23.000Z",
         "source": "中新网"
       },
       {
-        "title": "陕西前10月工业投资增长4.6% 投资结构持续优化",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744286.shtml",
-        "summary": "中新网西安12月7日电 (杨英琦 刘星)记者7日从陕西省人民政府新闻办公室举行的新闻发布会上获悉，陕西省前十个月工业投资增长4.6%，航空、航天器及设备制造业投资增长77.9%，创新类新型基础设施投资增长62.4%，投资结构持续优化。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261207/126356d4-0e79-40d5-89d3-72bfce65c891_zsite.jpg",
-        "publishedAt": "2026-12-07T07:50:19.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "天然橡胶价格创近九年新高 专家称供需走向紧平衡",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744253.shtml",
-        "summary": "中新网海口12月7日电 (记者 王晓斌)天然橡胶价格自2011年触及历史高点每吨约4万元后，经历了漫长的低谷期。今年9月底至10月中旬，国内天然橡胶期货价格一度突破每吨2万元，创下近九年新高。当前价格在19000元/吨附近运行，较年初仍有明显涨幅。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261207/43cb2237-ccf1-4350-9fd9-96264ff59644_zsite.jpg",
-        "publishedAt": "2026-12-07T07:37:11.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "12月7日“农产品批发价格200指数”比上周五上升0.17个点",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744225.shtml",
-        "summary": "中新网12月7日电 据农业农村部网站消息，据农业农村部监测，12月7日“农产品批发价格200指数”为113.86，比上周五上升0.17个点，“菜篮子”产品批发价格指数为113.90，比上周五上升0.20个点。",
+        "title": "广东省首笔茶产业数据知识产权质押融资落地河源",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744544.shtml",
+        "summary": "中新网河源12月7日电 (记者 郭军)记者7日从广东股权交易中心获悉，近日，在广东省市场监督管理局(知识产权局)、中国人民银行广东省分行及广东省知识产权保护中心指导下，广东股权交易中心联合中国工商银行河源分行，成功推动广东黄花现代农业发展有限公司以持有的数据知识产权出质，获得520万元质押融资支持。...",
         "image": "",
-        "publishedAt": "2026-12-07T07:36:13.000Z",
+        "publishedAt": "2026-12-07T13:58:23.000Z",
         "source": "中新网"
       },
       {
-        "title": "A股收评：超3800只个股飘绿，三大指数集体收跌",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744269.shtml",
-        "summary": "A股收评：超3800只个股飘绿，三大指数集体收跌；酒类、零售、贵金属上涨；通信设备、半导体、传媒下跌；光刻机、CPO走低",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/07/54afda5fa1464b1ba4488afe990d9f45.jpg",
-        "publishedAt": "2026-12-07T07:34:55.000Z",
+        "title": "全国电商质标委年会在杭州召开 加码布局AI电商标准化",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744525.shtml",
+        "summary": "中新网杭州12月7日电(奚金燕)12月7日，全国电子商务质量管理标准化技术委员会2026年度工作会议在杭州召开。会议现场发布《生成式AI在电子商务领域的应用与标准化研究》《电子商务平台检测报告真实性评价与溯源标准化体系研究》2项成果。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261207/cabb35cb-e6f3-440d-98c3-dd01d9c1d220_zsite.jpeg",
+        "publishedAt": "2026-12-07T13:27:12.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "专家学者聚贵州论纺织非遗：设计创新对接市场 科技赋能传承",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744532.shtml",
+        "summary": "中新网贵阳12月7日电 (记者 周燕玲)“要以设计创新对接市场需求，非遗生命力在于使用，精湛技艺须转化为符合当代审美和生活功能需求的产品，才能进入消费市场。”中国纺织工业联合会副会长杨兆华7日在贵州省贵阳市举行的2026纺织非遗产业链合作对接会上说，要推动从面料到款式的系统性设计转化，使产品兼具文化...",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261207/2ec3b37c-859f-40cd-9324-d3f6571ddbb4_zsite.jpg",
+        "publishedAt": "2026-12-07T13:25:54.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "珠海高新区展团亮相中国航展 集中展示低空经济全产业链",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744524.shtml",
+        "summary": "中新网珠海12月7日电 (记者 邓媛雯)为期七天的第十六届中国国际航空航天博览会7日在珠海拉开帷幕。当日，珠海高新区展区启动仪式在11号馆举行。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261207/90252f3b-38fb-4639-87f8-f2a16ed8fb50_zsite.jpg",
+        "publishedAt": "2026-12-07T13:24:30.000Z",
         "source": "中新网"
       }
     ],
     "worldTop": [
       {
-        "title": "Zelensky warns UK that Russia 'hates you'",
-        "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-        "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7ba/live/7405ab90-f1fb-11f1-b9ff-8defe6d40c34.jpg",
-        "publishedAt": "2026-12-07T07:41:57.000Z",
+        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+        "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+        "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+        "publishedAt": "2026-12-07T21:16:30.000Z",
         "source": "BBC"
       },
       {
-        "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-        "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-        "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
-        "publishedAt": "2026-12-07T04:25:00.000Z",
+        "title": "What we know about New York subway killing of chef Liang Jie Cai",
+        "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+        "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg",
+        "publishedAt": "2026-12-07T20:04:54.000Z",
         "source": "BBC"
       },
       {
-        "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-        "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-        "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
-        "publishedAt": "2026-12-07T01:32:32.000Z",
+        "title": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hUTk1rcGdDeF9IT2kycEJRcUxReGZTQl9zbVNEdHpOcUU1dnVuMFkxbENOYVVTOW44Z0NzdVJ6d094dTJ1cTZrYnk3MV8wUUs3dm5SZWNydkFCeWJYYzRvOHpVLXRLOWNOOEtJVDdoLVJPQ3lhczBsLXFmSEpjYg?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-12-07T19:34:34.000Z",
+        "source": "CNN"
+      },
+      {
+        "title": "Belgian murderer swaps clothes with daughter to escape prison",
+        "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+        "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2528/live/f7916510-f25c-11f1-a094-5fdc692f3e33.png",
+        "publishedAt": "2026-12-07T17:08:23.000Z",
         "source": "BBC"
       },
       {
-        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-        "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-        "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
-        "publishedAt": "2026-12-07T00:45:21.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-        "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-        "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
-        "publishedAt": "2026-12-06T16:45:33.000Z",
+        "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+        "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+        "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
+        "publishedAt": "2026-12-07T15:21:07.000Z",
         "source": "BBC"
       }
     ],
     "worldBusiness": [
       {
-        "title": "'You do you' - three ways to stop overspending in December",
-        "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-        "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c044/live/59b54cc0-ee34-11f1-9d3a-1beaa81e5006.jpg",
-        "publishedAt": "2026-12-07T07:51:33.000Z",
+        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+        "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+        "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+        "publishedAt": "2026-12-07T21:16:30.000Z",
         "source": "BBC"
       },
       {
-        "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+        "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+        "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+        "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg",
+        "publishedAt": "2026-12-07T14:50:45.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "How femtech is trying to fill the menopause-care gap",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yMlNxZ1FDZTlVZE9OU0RXMFFQbGsyVEFwM1BzMmxEQzB6LTN2RnltbVk5TkJmZHR0ajVKUl85aVZKQkhDQWRIUzBOWV9pUDd3LXZ1VHp0U1NhNkhmOUtaQzNFRkI5cVh5djdfekdUWmJqU0px?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-12-07T13:40:20.000Z",
+        "source": "CNN"
+      },
+      {
+        "title": "New 23-hour-a-day Wall Street trading kicks off",
         "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
         "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
-        "publishedAt": "2026-12-07T04:25:00.000Z",
+        "publishedAt": "2026-12-07T11:56:44.000Z",
         "source": "BBC"
       },
       {
-        "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-        "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-        "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
-        "publishedAt": "2026-12-07T00:05:38.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Business secretary warns against laws to slow AI development",
-        "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-        "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
-        "publishedAt": "2026-12-06T14:43:37.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Elon Musk’s robot army would be his most ambitious plan yet. And maybe his biggest mistake",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rbURtNE1fQVNjWFl6YV9jYlo2eUljMnJlcXM0QlVyTGt6bW51dENva3ZFWHpfSlUzQzkxWGpubkVBalFvQ2doanlvdFdwdlZmMmkzb2FYNi10YTh5YW5pNnZZa3RkZTBiR0FFRlJ1anZYRC0wQ21QTXpJMzY?oc=5",
+        "title": "Our online secrets will become public. We can only hope no one will care",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWWpSRG5ldS01bE1KdjJrVTdpanNHd2w3OUUwSGdvUmxra29OeXQ0a2tWaXMwc0FyZW5Vby1HbVBkU1BDU0JlekxCcFE3alBkREh4U3ZYYUNLblVYQ0tVczZiNWFtVUx0eGlGQjJFSHlRYTRWUnFYbW4yNVd1WHJUZU9fSQ?oc=5",
         "summary": "",
         "image": "",
-        "publishedAt": "2026-12-06T11:00:16.000Z",
+        "publishedAt": "2026-12-07T10:00:16.000Z",
         "source": "CNN"
       }
     ],
     "worldTech": [
       {
+        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+        "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+        "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+        "publishedAt": "2026-12-07T21:16:30.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+        "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+        "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg",
+        "publishedAt": "2026-12-07T10:47:52.000Z",
+        "source": "BBC"
+      },
+      {
         "title": "India wants to be a chip powerhouse. What's standing in its way?",
         "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
         "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e351/live/c86a5390-f221-11f1-99a1-253766e7ad8b.jpg",
         "publishedAt": "2026-12-07T00:28:13.000Z",
         "source": "BBC"
       },
@@ -399,111 +415,95 @@
         "source": "BBC"
       },
       {
-        "title": "Vance is staking his political future to an increasingly unpopular Big Tech",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kR3VjMWdpTW1oWHBtcmFPMzRXWHU5T1lDTExHa0FTNTd3LWZCajhURkZ5OUFVWjNRTG51NGJ5RTY1aTM3T0QwbkFUWjZSRnFFd2hCRzZDcG5RQ2NUakxfZDgtbTZSVDVBV1k0RzlMeDVtWm5FcFYtOUNuYl9GQQ?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-06T10:00:15.000Z",
-        "source": "CNN"
-      },
-      {
         "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
         "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
         "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
         "publishedAt": "2026-12-05T20:56:26.000Z",
         "source": "BBC"
-      },
-      {
-        "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-        "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-        "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-        "publishedAt": "2026-12-05T10:59:40.000Z",
-        "source": "BBC"
       }
     ],
     "domestic": [
       {
-        "title": "中方：坚定支持古巴维护国家主权和民族尊严",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744281.shtml",
-        "summary": "中新网北京12月7日电 (记者 黄钰钦)中国外交部发言人毛宁7日主持例行记者会。",
+        "title": "中俄将举行第二十一轮战略安全磋商、执法安全合作机制第十一次会议",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744586.shtml",
+        "summary": "中新社北京12月7日电 中国外交部发言人7日宣布：俄罗斯联邦安全会议秘书绍伊古于12月7日晚抵京，将出席中俄有关机制性会议。中共中央政治局委员、中央外办主任王毅将同绍伊古举行中俄第二十一轮战略安全磋商。中共中央政治局委员、中央政法委书记陈文清将在北京同绍伊古举行中俄执法安全合作机制第十一次会议。(完...",
         "image": "",
-        "publishedAt": "2026-12-07T07:44:49.000Z",
+        "publishedAt": "2026-12-07T16:20:48.000Z",
         "source": "中新网"
       },
       {
-        "title": "巴基斯坦一矿产项目遭恐怖袭击 中方对遇难者表示深切哀悼",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744277.shtml",
-        "summary": "中新网北京12月7日电 (记者 黄钰钦 谢雁冰)中国外交部发言人毛宁7日主持例行记者会。",
+        "title": "中俄蒙将举行三国安全事务高级代表会晤",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744585.shtml",
+        "summary": "中新社北京12月7日电 中国外交部发言人7日宣布：中共中央政治局委员、中央外办主任王毅将在北京同俄罗斯联邦安全会议秘书绍伊古、蒙古国家安全委员会秘书宾巴扎尔格勒共同举行中俄蒙三国安全事务高级代表会晤。(完)",
         "image": "",
-        "publishedAt": "2026-12-07T07:41:07.000Z",
+        "publishedAt": "2026-12-07T16:20:20.000Z",
         "source": "中新网"
       },
       {
-        "title": "外媒称英伟达正重新评估在中国台湾地区的部分产品出货 外交部回应",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744276.shtml",
-        "summary": "中新网北京12月7日电 (记者 黄钰钦)中国外交部发言人毛宁7日主持例行记者会。",
+        "title": "中俄蒙将举行三国安全事务高级代表会晤",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744577.shtml",
+        "summary": "外交部发言人宣布：",
         "image": "",
-        "publishedAt": "2026-12-07T07:40:53.000Z",
+        "publishedAt": "2026-12-07T15:02:55.000Z",
         "source": "中新网"
       },
       {
-        "title": "外交部：中国没有所谓的“仇日教育”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744272.shtml",
-        "summary": "中新网北京12月7日电 (记者 黄钰钦 谢雁冰)中国外交部发言人毛宁7日主持例行记者会。",
+        "title": "中俄将举行执法安全合作机制第十一次会议",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744576.shtml",
+        "summary": "外交部发言人宣布：",
         "image": "",
-        "publishedAt": "2026-12-07T07:37:31.000Z",
+        "publishedAt": "2026-12-07T15:01:37.000Z",
         "source": "中新网"
       },
       {
-        "title": "中方：菲方应当立即停止挑衅滋扰、恶意炒作",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744270.shtml",
-        "summary": "中新网北京12月7日电 (记者 黄钰钦)中国外交部发言人毛宁7日主持例行记者会。",
+        "title": "中俄将举行第二十一轮战略安全磋商",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744575.shtml",
+        "summary": "外交部发言人宣布：",
         "image": "",
-        "publishedAt": "2026-12-07T07:36:07.000Z",
+        "publishedAt": "2026-12-07T15:00:19.000Z",
         "source": "中新网"
       }
     ],
     "international": [
       {
-        "title": "Zelensky warns UK that Russia 'hates you'",
-        "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-        "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7ba/live/7405ab90-f1fb-11f1-b9ff-8defe6d40c34.jpg",
-        "publishedAt": "2026-12-07T07:41:57.000Z",
+        "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+        "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+        "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+        "publishedAt": "2026-12-07T21:16:30.000Z",
         "source": "BBC"
       },
       {
-        "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-        "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-        "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
-        "publishedAt": "2026-12-07T04:25:00.000Z",
+        "title": "What we know about New York subway killing of chef Liang Jie Cai",
+        "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+        "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg",
+        "publishedAt": "2026-12-07T20:04:54.000Z",
         "source": "BBC"
       },
       {
-        "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-        "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-        "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
-        "publishedAt": "2026-12-07T01:32:32.000Z",
+        "title": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hUTk1rcGdDeF9IT2kycEJRcUxReGZTQl9zbVNEdHpOcUU1dnVuMFkxbENOYVVTOW44Z0NzdVJ6d094dTJ1cTZrYnk3MV8wUUs3dm5SZWNydkFCeWJYYzRvOHpVLXRLOWNOOEtJVDdoLVJPQ3lhczBsLXFmSEpjYg?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-12-07T19:34:34.000Z",
+        "source": "CNN"
+      },
+      {
+        "title": "Belgian murderer swaps clothes with daughter to escape prison",
+        "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+        "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2528/live/f7916510-f25c-11f1-a094-5fdc692f3e33.png",
+        "publishedAt": "2026-12-07T17:08:23.000Z",
         "source": "BBC"
       },
       {
-        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-        "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-        "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
-        "publishedAt": "2026-12-07T00:45:21.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-        "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-        "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
-        "publishedAt": "2026-12-06T16:45:33.000Z",
+        "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+        "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+        "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
+        "publishedAt": "2026-12-07T15:21:07.000Z",
         "source": "BBC"
       }
     ],
@@ -514,7 +514,7 @@
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2026-12-07",
+    "rotationLabel": "Curated Rotation · 2026-12-08",
     "sections": [
       {
         "id": "data-storage",
@@ -522,27 +522,6 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "data-storage-6",
-            "sectionId": "data-storage",
-            "title": "DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node",
-            "authors": [
-              "Neelesh Gupta",
-              "Leland Willard",
-              "Xiangyao Yu",
-              "Yuri N."
-            ],
-            "venue": "NeurIPS",
-            "year": 2019,
-            "quality": "高影响力",
-            "categories": [
-              "vector search",
-              "ANN"
-            ],
-            "link": "https://papers.nips.cc/paper_files/paper/2019/hash/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Abstract.html",
-            "summary": "大规模向量检索的代表性工作，兼顾磁盘索引、精度和吞吐，工程价值非常高。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "data-storage-1",
             "sectionId": "data-storage",
@@ -562,7 +541,7 @@
             ],
             "link": "https://www.cs.umb.edu/~poneil/lsmtree.pdf",
             "summary": "现代写优化存储引擎的源头之一，后来的 LevelDB、RocksDB 等系统都深受它影响。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "data-storage-2",
@@ -584,6 +563,27 @@
             "link": "https://research.google/pubs/pub27898/",
             "summary": "Google 的经典分布式存储系统论文，奠定了大规模结构化数据服务的工程范式。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "data-storage-3",
+            "sectionId": "data-storage",
+            "title": "Dynamo: Amazon's Highly Available Key-value Store",
+            "authors": [
+              "Giuseppe DeCandia",
+              "Deniz Hastorun",
+              "Madan Jampani",
+              "Gunavardhan Kakulapati"
+            ],
+            "venue": "SOSP",
+            "year": 2007,
+            "quality": "顶会",
+            "categories": [
+              "key-value",
+              "distributed systems"
+            ],
+            "link": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+            "summary": "高可用键值存储系统的代表作，对后来的 NoSQL 和云数据库设计影响极大。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -593,27 +593,6 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "computer-vision-1",
-            "sectionId": "computer-vision",
-            "title": "Deep Residual Learning for Image Recognition",
-            "authors": [
-              "Kaiming He",
-              "Xiangyu Zhang",
-              "Shaoqing Ren",
-              "Jian Sun"
-            ],
-            "venue": "CVPR",
-            "year": 2016,
-            "quality": "顶会",
-            "categories": [
-              "image recognition",
-              "backbone"
-            ],
-            "link": "https://arxiv.org/abs/1512.03385",
-            "summary": "ResNet 是现代视觉 backbone 的里程碑，理解它基本等于理解深层网络训练的拐点。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "computer-vision-2",
             "sectionId": "computer-vision",
@@ -633,7 +612,7 @@
             ],
             "link": "https://arxiv.org/abs/2005.12872",
             "summary": "DETR 把 Transformer 正式带入目标检测，后来一系列视觉 transformer 检测器都和它有关。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "computer-vision-3",
@@ -655,6 +634,27 @@
             "link": "https://arxiv.org/abs/2010.11929",
             "summary": "ViT 是视觉 Transformer 主线论文，后续大量视觉基础模型都建立在这条路线之上。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "computer-vision-4",
+            "sectionId": "computer-vision",
+            "title": "Learning Transferable Visual Models From Natural Language Supervision",
+            "authors": [
+              "Alec Radford",
+              "Jong Wook Kim",
+              "Chris Hallacy",
+              "Aditya Ramesh"
+            ],
+            "venue": "ICML",
+            "year": 2021,
+            "quality": "顶会",
+            "categories": [
+              "vision-language",
+              "foundation model"
+            ],
+            "link": "https://arxiv.org/abs/2103.00020",
+            "summary": "CLIP 是视觉语言预训练的经典代表，也是今天多模态大模型非常重要的前序工作。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -664,27 +664,6 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "llm-memory-2",
-            "sectionId": "llm-memory",
-            "title": "Memorizing Transformers",
-            "authors": [
-              "Yuhuai Wu",
-              "Markus N. Rabe",
-              "DeLesley Hutchins",
-              "Christian Szegedy"
-            ],
-            "venue": "ICLR",
-            "year": 2022,
-            "quality": "顶会",
-            "categories": [
-              "memory",
-              "long context"
-            ],
-            "link": "https://arxiv.org/abs/2203.08913",
-            "summary": "将外部记忆机制引入 Transformer，是长期记忆和可扩展上下文方向的重要代表作。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "llm-memory-3",
             "sectionId": "llm-memory",
@@ -704,7 +683,7 @@
             ],
             "link": "https://arxiv.org/abs/2112.04426",
             "summary": "把检索做成语言模型的一等公民，是大规模检索增强建模的重要路线。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "llm-memory-4",
@@ -726,6 +705,27 @@
             "link": "https://arxiv.org/abs/2310.11511",
             "summary": "近一代高质量 RAG 代表作，把检索、生成和反思机制串成一个统一流程。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "llm-memory-5",
+            "sectionId": "llm-memory",
+            "title": "LongMem: Scaling Language Model Context with Memory-Augmented Retrieval",
+            "authors": [
+              "Zeqiu Wu",
+              "Yizhong Wang",
+              "Jiacheng Liu",
+              "Yelong Shen"
+            ],
+            "venue": "ACL Findings",
+            "year": 2024,
+            "quality": "新近代表作",
+            "categories": [
+              "memory",
+              "long context"
+            ],
+            "link": "https://arxiv.org/abs/2306.07174",
+            "summary": "把长期记忆和检索结合起来，比较贴近真正可用的记忆库系统设计。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -735,27 +735,6 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "agents-3",
-            "sectionId": "agents",
-            "title": "Generative Agents: Interactive Simulacra of Human Behavior",
-            "authors": [
-              "Joon Sung Park",
-              "Joseph O'Brien",
-              "Carrie Cai",
-              "Meredith Ringel Morris"
-            ],
-            "venue": "UIST",
-            "year": 2023,
-            "quality": "顶会",
-            "categories": [
-              "agent society",
-              "memory"
-            ],
-            "link": "https://arxiv.org/abs/2304.03442",
-            "summary": "Agent 社会模拟的代表作，对长期记忆、规划和多主体交互都有直接启发。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "agents-4",
             "sectionId": "agents",
@@ -775,7 +754,7 @@
             ],
             "link": "https://arxiv.org/abs/2305.16291",
             "summary": "把自动课程学习、技能库和持续探索结合起来，是 embodied agent 的代表工作。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "agents-5",
@@ -796,6 +775,27 @@
             ],
             "link": "https://arxiv.org/abs/2308.08155",
             "summary": "多 Agent 协同框架的代表之一，实际工程里也被很多系统直接借鉴。",
+            "trackLabel": "轮换精选"
+          },
+          {
+            "id": "agents-6",
+            "sectionId": "agents",
+            "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+            "authors": [
+              "John Yang",
+              "Carlos E. Jimenez",
+              "Alexander Wettig",
+              "Karthik Narasimhan"
+            ],
+            "venue": "ICLR",
+            "year": 2025,
+            "quality": "新近代表作",
+            "categories": [
+              "software agent",
+              "benchmark"
+            ],
+            "link": "https://arxiv.org/abs/2405.15793",
+            "summary": "软件工程 Agent 的代表性论文之一，影响力和可落地性都很强。",
             "trackLabel": "轮换精选"
           }
         ]
