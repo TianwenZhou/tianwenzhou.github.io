@@ -1,35 +1,27 @@
 {
-  "generatedAt": "2026-12-11T10:07:43.593Z",
+  "generatedAt": "2026-12-12T05:45:38.365Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
-      "temperature": -6,
-      "weatherCode": 0,
-      "windSpeed": 1
+      "temperature": -2,
+      "weatherCode": 3,
+      "windSpeed": 4
     },
     "today": {
-      "date": "2026-12-11",
-      "weatherCode": 2,
-      "description": "局部多云",
-      "max": -4,
-      "min": -12,
+      "date": "2026-12-12",
+      "weatherCode": 3,
+      "description": "阴天",
+      "max": -2,
+      "min": -10,
       "precipitationProbability": 0
     },
     "forecast": [
-      {
-        "date": "2026-12-11",
-        "weatherCode": 2,
-        "description": "局部多云",
-        "max": -4,
-        "min": -12,
-        "precipitationProbability": 0
-      },
       {
         "date": "2026-12-12",
         "weatherCode": 3,
         "description": "阴天",
         "max": -2,
-        "min": -11,
+        "min": -10,
         "precipitationProbability": 0
       },
       {
@@ -42,9 +34,9 @@
       },
       {
         "date": "2026-12-14",
-        "weatherCode": 3,
-        "description": "阴天",
-        "max": -3,
+        "weatherCode": 2,
+        "description": "局部多云",
+        "max": -2,
         "min": -12,
         "precipitationProbability": 0
       },
@@ -52,35 +44,52 @@
         "date": "2026-12-15",
         "weatherCode": 3,
         "description": "阴天",
-        "max": -2,
+        "max": -3,
         "min": -13,
+        "precipitationProbability": 0
+      },
+      {
+        "date": "2026-12-16",
+        "weatherCode": 3,
+        "description": "阴天",
+        "max": -1,
+        "min": -9,
         "precipitationProbability": 0
       }
     ]
   },
   "classicQuote": {
-    "id": "zhuangzi-time",
-    "text": "人生天地之间，若白驹之过隙，忽然而已。",
-    "source": "《庄子》",
-    "author": "庄周",
-    "note": "事情很多的时候，更值得把注意力放在真正重要的事上。"
+    "id": "dream-red-mansions",
+    "text": "世事洞明皆学问，人情练达即文章。",
+    "source": "《红楼梦》",
+    "author": "曹雪芹",
+    "note": "技术之外，理解人和场景，往往更能拉开差距。"
   },
   "bookExcerpt": {
-    "id": "one-hundred-years-yellow",
-    "text": "许多年以后，面对行刑队，奥雷里亚诺·布恩迪亚上校将会想起父亲带他去见识冰块的那个遥远的下午。",
-    "book": "《百年孤独》",
-    "author": "加西亚·马尔克斯"
+    "id": "floating-life-lotus",
+    "text": "芸坐其侧，素手烹茶，窗外新荷微香，连晚风也像带着水意，从竹帘间一寸寸地漫进来。",
+    "book": "《浮生六记》",
+    "author": "沈复"
   },
   "featuredPlace": {
-    "id": "202612101600",
-    "title": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度",
+    "id": "202612111600",
+    "title": "一品红植株",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "礼赞大自然的巨人",
-    "image": "https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E5%9B%BD%E9%99%85%E5%B1%B1%E5%B2%B3%E6%97%A5&form=hpcapt&mkt=zh-cn"
+    "summary": "礼赞节日宠儿",
+    "image": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E4%B8%80%E5%93%81%E7%BA%A2%E6%A4%8D%E6%A0%AA&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202612111600",
+      "title": "一品红植株",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "礼赞节日宠儿",
+      "image": "https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E4%B8%80%E5%93%81%E7%BA%A2%E6%A4%8D%E6%A0%AA&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202612101600",
       "title": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度",
@@ -143,378 +152,418 @@
       "summary": "水岸边的生命",
       "image": "https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E9%B2%8D%E6%9B%BC%E6%B5%B7%E6%BB%A9%E7%BA%A2%E6%A0%91%E6%9E%97%E8%BF%90%E6%B2%B3+%E8%90%A8%E5%B0%BC%E8%B4%9D%E5%B0%94%E5%B2%9B+%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%B7%9E&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202612031600",
-      "title": "雌猎豹与幼崽，桑布鲁地区，肯尼亚",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "让野外的斑点身影长存",
-      "image": "https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E5%9B%BD%E9%99%85%E7%8C%8E%E8%B1%B9%E6%97%A5&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2026-12-11",
-    "dateLabel": "12月11日",
+    "dateKey": "2026-12-12",
+    "dateLabel": "12月12日",
     "items": [
       {
-        "year": "2022",
-        "text": "將軍澳－藍田隧道及將軍澳跨灣連接路正式通車。",
-        "link": "https://zh.wikipedia.org/wiki/2022%E5%B9%B4"
+        "year": "2021",
+        "text": "在季末的阿布達比大獎賽中，馬克斯·維斯塔潘在最後一圈超越路易斯·漢米爾頓成為世界車手冠軍。",
+        "link": "https://zh.wikipedia.org/wiki/2021%E5%B9%B4"
       },
       {
-        "year": "2008",
-        "text": "美国证券经纪人伯纳德·马多夫以证券诈欺的罪名遭到逮捕，并且以让投资者损失500亿美元以上的纪录成为历史上最大规模的庞氏骗局案例。",
-        "link": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4"
+        "year": "2020",
+        "text": "被中华民国国家通讯传播委员会裁定不获換照的中天新闻台正式停播，结束26年的电视广播历史。",
+        "link": "https://zh.wikipedia.org/wiki/2020%E5%B9%B4"
       }
     ]
   },
   "news": {
     "chinaTop": [
       {
-        "title": "看不见海的水兵，守着军舰的“心脏”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-11/10747023.shtml",
-        "summary": "“如果把军舰比作一个人，我所在的部门就是‘心脏’。”中国海军乌鲁木齐舰蒙古族士兵何健向记者形容，“我就是‘心脏 ’里的血。”",
-        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/10/chinanews/MEIZI_YUNSHI/onair/AC8D52DEF9924E76BB9078F79D757C3E.mp4",
-        "publishedAt": "2026-12-11T09:54:12.000Z",
+        "title": "武汉科研团队发现植物新种粉花石莲",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747386.shtml",
+        "summary": "中新网武汉12月12日电 (马芙蓉 江慧)记者12日从中国科学院武汉植物园获悉，该园科研团队发现景天科石莲属新种，并根据其花色，将其命名为粉花石莲。相关成果于近日发表于国际期刊《植物分类》(Phytotaxa)。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261212/26862ef1-bd22-410a-9320-7f6725ad724a_zsite.jpg",
+        "publishedAt": "2026-12-12T05:31:58.000Z",
         "source": "中新网"
       },
       {
-        "title": "中国水利代表团出席2026年联合国水大会",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-11/10747020.shtml",
-        "summary": "2026年联合国水大会开幕式现场。孟京摄 中新网北京12月11日电 (记者 陈溯)记者11日从中国水利部获悉，2026年联合国水大会于12月8日至10日在阿联酋首都阿布扎比举行，主要活动包括6场全体会议、6场互动对话会、200多场边会等，来自全球190多个国家和国际组织的约2万名代表参会。中国水利部...",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/11/540cd58326a041bcbe5d71ec02b29afb.jpg",
-        "publishedAt": "2026-12-11T09:53:52.000Z",
+        "title": "专访赖冠霖：从“前偶像”到“准导演”，重新认识生活",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747357.shtml",
+        "summary": "中新社北京12月12日电 题：专访赖冠霖：从“前偶像”到“准导演”，重新认识生活",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261212/03e9e9eb-5b27-4739-8dd1-952ff7c44e8b_zsite.jpg",
+        "publishedAt": "2026-12-12T04:52:22.000Z",
         "source": "中新网"
       },
       {
-        "title": "《无名航迹》致敬空军试飞员英雄群体",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-11/10747011.shtml",
-        "summary": "在中国航展创办30周年之际，空军重磅推出试飞员英雄群体形象宣传片《无名航迹》。该片聚焦空军试飞员英雄群体，以真实试飞历程为脉络，既展现空军试飞员敢闯禁区、勇挑极限的硬核担当，也藏着家人同担风雨、默默守候的柔软温度。",
-        "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261210085558.jpg",
-        "publishedAt": "2026-12-11T09:34:33.000Z",
+        "title": "宋强太：5年来，铁路文艺百花竞放、硕果累累",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747340.shtml",
+        "summary": "中新网北京12月12日电 纪录片《中老铁路纪行》在全球107个国家和地区播出，记录铁路职工成长梦想的纪录片《认识你很温暖》获香港紫荆花国际电影节最佳纪录短片奖，讲述抗美援朝铁路英模事迹的评书《挑“滑车”》荣获中国曲艺牡丹奖……",
+        "image": "",
+        "publishedAt": "2026-12-12T03:56:45.000Z",
         "source": "中新网"
       },
       {
-        "title": "中美举行第二十次国防部工作会晤",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746989.shtml",
-        "summary": "中新社北京12月11日电 据中国国防部网站消息，12月10日至11日，第二十次中美国防部工作会晤在北京举行。中央军委国际军事合作办公室领导与美国防部助理国防部长帮办共同主持此次会晤。双方就落实两国元首重要共识、保持中美两军关系稳定发展、下阶段两军交往及共同关心的问题深入交换意见。(完)",
-        "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261210085558.jpg",
-        "publishedAt": "2026-12-11T09:15:18.000Z",
+        "title": "国际人士表示中国经济展现强劲韧性 为全球经济注入新动能",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747335.shtml",
+        "summary": "国际人士表示，“十五五”开局之年，中国经济展现出强劲韧性。期待中国以自身发展的稳定性和持续推进高水平对外开放，为全球经济注入新动能、增添新活力。",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/12/chinanews/MEIZI_YUNSHI/onair/C40D7F786CCC404B813DE9FDBD8DDE92.mp4",
+        "publishedAt": "2026-12-12T03:37:20.000Z",
         "source": "中新网"
       },
       {
-        "title": "中英两军举行防务战略磋商",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746987.shtml",
-        "summary": "中新社北京12月11日电 据中国国防部网站消息，12月11日，中英两军在华举行防务战略磋商，双方围绕两国两军关系、国际和地区安全形势及其他共同关心的问题深入交换意见，一致同意继续在防务领域加强战略沟通、增进了解互信、拓展交流合作。(完)",
-        "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261210085558.jpg",
-        "publishedAt": "2026-12-11T09:14:26.000Z",
+        "title": "【央视快评】不断续写“两大奇迹”新篇章",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747315.shtml",
+        "summary": "中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。总书记的重要讲话，为我们把握新情况、争取主动权，扎实做好明年经济工作指明了前进方向、提供了重要遵循。",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/12/chinanews/MEIZI_YUNSHI/onair/76677012860742079EB934BB24C9A4D3.mp4",
+        "publishedAt": "2026-12-12T03:32:58.000Z",
         "source": "中新网"
       }
     ],
     "chinaSociety": [
       {
-        "title": "雪线跨过长江，河南湖北等地局地将迎大暴雪",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-11/10747030.shtml",
-        "summary": "中国天气网讯 明天(12月12日)起，中东部将迎来持续性低温雨雪冰冻天气，周末两天正是多地降雪铺展、气温下探的时段。雪会下在哪里？哪里降温最猛？一起来看↓↓",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/11/7230224cdf634f3ca7dbd55c494ac5cb.jpg",
-        "publishedAt": "2026-12-11T10:04:46.000Z",
+        "title": "六重胜境赏琼花 “雾凇之都”吉林市升级赏凇体验迎客",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747379.shtml",
+        "summary": "中新网吉林12月12日电 (记者 苍雁 石洪宇)12日，吉林市政府新闻办公室召开新闻发布会介绍，新雪季吉林市将全面推动六大升级，持续擦亮“雾凇之都”金字招牌，全方位提升游客游览体验。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261212/d7f1997c-a188-4c2d-bfec-3a8314f48303_zsite.jpg",
+        "publishedAt": "2026-12-12T05:13:21.000Z",
         "source": "中新网"
       },
       {
-        "title": "四问超强厄尔尼诺：预计冬季气温整体偏高 为何寒潮还会频繁出现？",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-11/10747024.shtml",
-        "summary": "中国天气网讯 进入12月，中东部气温上演“过山车”模式，多地经历从破纪录暖热到断崖式降温的剧烈变化，之后冷空气频繁来袭，南北方气温大跳水，进入较常年同期偏低状态。气温大起大落和超强厄尔尼诺存在怎样的联系？在厄尔尼诺年份往往冬季气温整体偏高，为什么最近感觉这么冷？厄尔尼诺还将如何影响冬季天气？中国天气...",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/11/8abbed44439d4d68a1e62d3aa80f4396.jpg",
-        "publishedAt": "2026-12-11T09:57:04.000Z",
+        "title": "天津铁路运输法院发布白皮书 实质化解环保行政争议",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747378.shtml",
+        "summary": "中新网天津12月12日电 (记者 江莹)天津铁路运输法院11日召开新闻发布会，发布《天津铁路运输法院实质化解环保行政争议工作情况(2021-2026)》白皮书，通报该院集中管辖环保行政案件以来，以司法手段推动生态环境行政争议实质化解的工作成效。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261212/94b16526-afc5-41e2-9962-15a373eeca06_zsite.jpg",
+        "publishedAt": "2026-12-12T05:13:13.000Z",
         "source": "中新网"
       },
       {
-        "title": "图灵奖得主共建！不靠人类演示，北京这家“幼儿园”让机器人从零开始“试错成长”",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-11/10747022.shtml",
-        "summary": "位于北京市石景山区首钢园的机器人幼儿园(简称“幼儿园”)内，十余台形态大小各异的机器人正在自主玩耍中学习抓取物体、使用玩具等技能，即使偶尔摔倒、失败，也没有人类在旁边手把手教。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/11/047023aa3cc9440e95c246c31d35102c.jpg",
-        "publishedAt": "2026-12-11T09:49:56.000Z",
+        "title": "冀鄂两省公安侦破4起涉敏感化学品案件 嫌疑人向境外销售兴奋剂",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747374.shtml",
+        "summary": "中新社北京12月12日电 (记者 郭超凯)记者12日从中国公安部获悉，近日，公安部指挥河北、湖北两省公安机关侦破4起涉敏感化学品案件，抓获犯罪嫌疑人26名，涉案金额450万元(人民币，下同)，依法严厉打击非法经营、违规销售敏感化学品等违法犯罪。",
+        "image": "",
+        "publishedAt": "2026-12-12T05:10:47.000Z",
         "source": "中新网"
       },
       {
-        "title": "探访南京大屠杀幸存者｜刘民生：再也没有人敢来欺负我们中国人",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-11/10747017.shtml",
-        "summary": "刘民生，1934年7月21日生，在南京大屠杀期间年仅3岁半，随家人逃入难民区后，父亲刘宣成被日军抓走失踪，其本人因哭泣被日本兵用刺刀刺穿右腿，留下永久性伤疤。如今虚岁93的他独立生活、爱好种花，谈起1937年，他的证言字句如铁，掷地有声。不敢忘、不能忘，他说，再也没有人敢来欺负我们中国人。",
-        "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261210085558.jpg",
-        "publishedAt": "2026-12-11T09:40:09.000Z",
+        "title": "安徽创新“产业链+涉外法律服务”模式 为皖企出海护航",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747361.shtml",
+        "summary": "中新网合肥12月12日电 (记者 赵强)新能源汽车、高端装备制造等产业加速出海，法律服务如何跟上产业脚步？安徽的答案是：把法律服务嵌进产业链。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261212/e86d0d6b-dbc7-4a11-8952-1679d712cf2b_zsite.jpg",
+        "publishedAt": "2026-12-12T04:55:14.000Z",
         "source": "中新网"
       },
       {
-        "title": "（走进中国乡村）广西融安香杉撑起百亿产业 产品加速出海",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-11/10746995.shtml",
-        "summary": "中新社广西柳州12月11日电 题：广西融安香杉撑起百亿产业 产品加速出海",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261211/bc976ff3-4f7d-4661-bf7f-d5c04564844a_zsite.JPG",
-        "publishedAt": "2026-12-11T09:22:48.000Z",
+        "title": "哈尔滨通报“企业宰销濒死猪肉”：已控制相关责任人",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747353.shtml",
+        "summary": "中新网12月12日电 据哈尔滨市人民政府网站12日消息，哈尔滨市联合调查组发布情况通报。通报称，12月11日，媒体报道了哈尔滨市有关企业宰销濒死猪肉问题后，哈尔滨市高度重视，立即召开专题会议，成立联合调查组，连夜开展调查取证，现已控制了相关责任人，查封了有关现场，案件正在深入调查中，将根据调查结果依...",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/12/34373c1b9bb946a2a505ca243a86b347.png",
+        "publishedAt": "2026-12-12T04:53:26.000Z",
         "source": "中新网"
       }
     ],
     "chinaFinance": [
       {
-        "title": "定调2027！这些新提法与你有关→",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-11/10747028.shtml",
-        "summary": "12月9日至10日，中央经济工作会议在北京举行，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。这次会议上出现多个新提法、新变化，释放重要信号。",
-        "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261210085558.jpg",
-        "publishedAt": "2026-12-11T10:01:34.000Z",
+        "title": "海口让数据“活”起来 数字产业“链”起来",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747363.shtml",
+        "summary": "中新网海口12月12日电 (记者 张茜翼)公交出行数据也能“变现”？在海口，海口交投集团率先完成公交智慧出行和移动支付服务数据资产入表，落地海南首单数据资产质押授信2000万元。数据，正从“沉睡”的资源变成产业发展的新要素。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261212/d1fcb62a-8d5d-442e-80f8-bde98927fef4_zsite.jpg",
+        "publishedAt": "2026-12-12T04:56:42.000Z",
         "source": "中新网"
       },
       {
-        "title": "内地-澳门跨境支付通14日上线",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-11/10747027.shtml",
-        "summary": "记者今天(12月11日)从中国人民银行了解到，内地-澳门跨境支付通将于2026年12月14日上线。",
-        "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261210085558.jpg",
-        "publishedAt": "2026-12-11T10:01:24.000Z",
+        "title": "广西培育入境消费新增长点 离境退税网点突破千家",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747338.shtml",
+        "summary": "中新网南宁12月12日电 (林浩 陈秋霞)12月11日，广西壮族自治区商务厅介绍，为进一步激活入境消费潜力，今年以来，广西不断完善离境退税服务体系，当前，退税商店网点数量已突破1000家，较2025年底增加逾7倍，覆盖14个设区市，涵盖广西老字号、桂字号、非遗、特产、文创、纪念品、礼品、国际名品、国...",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261212/d6b944e6-9a31-43db-9e0c-0e77099b681e_zsite.JPG",
+        "publishedAt": "2026-12-12T03:57:13.000Z",
         "source": "中新网"
       },
       {
-        "title": "查明实际打赏人 细化未成年人退款规则",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-11/10747014.shtml",
-        "summary": "近日，网络直播法律治理调研座谈会在北京举行。会上，北京师范大学法学院教授吴沈括围绕未成年人打赏与监护人退款问题发言。吴沈括表示，未成年人打赏看似只是打赏款项是否退还的简单问题，实则涉及未成年人实施交易的能力、交易过程中的平台保护义务以及家庭监护责任如何落实等多重问题。这不仅是司法问题，也提出了一个新...",
-        "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261210085558.jpg",
-        "publishedAt": "2026-12-11T09:39:41.000Z",
+        "title": "两岸交流门户厦门翔安国际机场将于2027年1月投用",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747337.shtml",
+        "summary": "中新社福建厦门12月12日电 (吴冠标)厦门翔业集团有限公司12月12日发布公告，厦门翔安国际机场已具备投用条件，目前正有序推进转场工作，计划于2027年1月21日零时起投入运营。届时，厦门高崎国际机场将同步关闭。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261212/598f3531-9ab4-4af2-892a-95fc67f86013_zsite.JPG",
+        "publishedAt": "2026-12-12T03:45:24.000Z",
         "source": "中新网"
       },
       {
-        "title": "视频丨中央经济工作会议给楼市划了哪些重点？",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-11/10747015.shtml",
-        "summary": "明年楼市风向怎么走？中央经济工作会议用100多字定了调，那么其中到底传递了哪些信息？听听老杨房怎么说！",
-        "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261210085558.jpg",
-        "publishedAt": "2026-12-11T09:39:17.000Z",
+        "title": "2026年豫非经贸合作洽谈会在北京举办",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747325.shtml",
+        "summary": "中新网北京12月12日电 (记者 徐婧)2026年豫非经贸合作洽谈会11日在北京开幕。洽谈会以“豫见非洲·共赢未来”为主题，聚焦基础设施与矿产资源开发、农业现代化与粮食安全、装备制造与贸易合作等领域，通过深入洽谈实现双向赋能。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261212/09ac2aac-e88a-4485-b459-11d9e949d83e_zsite.jpg",
+        "publishedAt": "2026-12-12T02:30:22.000Z",
         "source": "中新网"
       },
       {
-        "title": "《世界和中国能源展望2060（2027年版）》在京发布",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-11/10747012.shtml",
-        "summary": "12月10日，由中国石化集团经济技术研究院有限公司主办的“能源展望2060系列报告发布会暨2027能源化工产业发展论坛”在北京举行。论坛以“安全筑基变革赋能”为主题，发布《世界和中国能源展望2060(2027年版)》《2027中国能源化工产业发展报告》等系列研究成果。这是中国石化连续第9年举办能源化...",
-        "image": "https://www.chinanews.com/cr/2026/1211/4264695000.JPG",
-        "publishedAt": "2026-12-11T09:38:39.000Z",
+        "title": "从“首单”到“回头客”：海南自贸港飞机维修的境外生意经",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747309.shtml",
+        "summary": "中新社海口12月12日电 (记者 黄欣欣)境外航司选择飞机维修地点时，过去往往会考虑新加坡、法兰克福等老牌航空维修枢纽。如今，越来越多的境外航司把目光投向海南海口。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261212/cd1d1e5b-9d84-4e2e-b1d7-a1435f47b670_zsite.jpg",
+        "publishedAt": "2026-12-12T01:48:14.000Z",
         "source": "中新网"
       }
     ],
     "worldTop": [
       {
-        "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-        "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-        "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
-        "publishedAt": "2026-12-11T09:53:07.000Z",
+        "title": "Senate passes funding bill to avert US government shutdown",
+        "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+        "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+        "publishedAt": "2026-12-12T03:54:14.000Z",
         "source": "BBC"
       },
       {
-        "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-        "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-        "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
-        "publishedAt": "2026-12-11T04:17:38.000Z",
+        "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+        "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+        "publishedAt": "2026-12-12T01:25:30.000Z",
         "source": "BBC"
       },
       {
-        "title": "Uzbekistan’s Sindarov beats India’s Gukesh to become chess world champion",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUTRhNW02eXRXS2h1MXFjR19mbHMtNlRwMjlGaUZIMlBvVlRuWExhVHhOWTdlaFdrX2dJZ2F4Y014dWR4MDdfNzVkZnFKd0JFVzVQYmp5Wk1oUmtOQk45RHlJaXpKVUV6bEE5Tlc2Wlo4NVlUaU1TdGFpTENhWTRwa3kzdG12VzMzUWxBYzQtbkRNNE12?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-11T01:17:00.000Z",
-        "source": "CNN"
-      },
-      {
-        "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-        "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-        "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
-        "publishedAt": "2026-12-11T00:42:04.000Z",
+        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+        "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+        "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
+        "publishedAt": "2026-12-11T22:21:56.000Z",
         "source": "BBC"
       },
       {
-        "title": "How black sesame became the flavor of the month",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Jd1RhOXVjd1ItWDVJZTJ2ZE0yck1JeFdUTDFRY0xCV0NNeDQ5LV8zU3BfYm9SSTBaeHVZMnNKSTAyV19Fb3E5V19hM3laSjcyRi1lbmVZOEs2NUpVdVZyNWlLb2RVblRpWkhQVXZLNGFHbDQ?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-11T00:38:00.000Z",
-        "source": "CNN"
+        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+        "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+        "publishedAt": "2026-12-11T22:08:16.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+        "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+        "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of pas...",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+        "publishedAt": "2026-12-11T20:56:01.000Z",
+        "source": "BBC"
       }
     ],
     "worldBusiness": [
       {
-        "title": "UK economy stalls in October but overall growth robust",
-        "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-        "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg",
-        "publishedAt": "2026-12-11T09:00:30.000Z",
+        "title": "Ryanair reports data breach, affecting half a million passengers",
+        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+        "publishedAt": "2026-12-12T00:28:04.000Z",
         "source": "BBC"
+      },
+      {
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+        "publishedAt": "2026-12-11T21:49:15.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Being hunted by zombies in central London",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMXRRU3dFVGd3dTYtMzBuLXFoSXBaZWFWTk9mcTZqaUxlU3AtRUdnY1JfYlRxa2k0N1hzV1k5YWRuclBsUG1IbG9SUkNaOWJsOFRWbzlCV1dpbUZhZUZUdjJDZUdGZlNLUkFfZ0dBMjljb1ZJeXJ3dlRqRTAwU1pLM05GU2hEaDhQU1U0SDVPN3FHcFg3eGtlUWFxUlE2SnZfazJjWW9OaHF2U3RPeDZBcUE5WmI3Zw?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-12-11T13:47:39.000Z",
+        "source": "CNN"
       },
       {
         "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
         "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
         "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9598/live/bd17bb50-f4f5-11f1-8ada-9d5f32ac7284.jpg",
-        "publishedAt": "2026-12-11T08:45:53.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/082c/live/c0151830-f576-11f1-a177-cdd300155b36.jpg",
+        "publishedAt": "2026-12-11T13:47:05.000Z",
         "source": "BBC"
       },
       {
-        "title": "What GWR renationalisation means for passengers",
-        "link": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
-        "summary": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e47/live/8a20ce30-f49b-11f1-95e4-7551c3b45a6e.jpg",
-        "publishedAt": "2026-12-11T06:20:05.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Business owners worry new hemp ban is ‘extinction level event’ for their industry",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeTVzZ3dtN2JlSGtORGhmU01Wek5ndmZCaHg1d0c2MURuaWlDbWhLbHFPenZ2Rnl4YUJVT2lYd3IzUTZjdFNBc3JkOGVQNGNJb2lUWUd0aTJoYm95aWh4NlRDcEV5ZDBNdE1yOUFkZnhLQTlJT0N5SjZYTFlpa0I2Y2ttUE1YMHdfSmRWSEp6dllZZHg5RzhCWFpuc3dlcy1RTmlLdVRndF9qcFlmVmhsRTQzWHRsTlZmS29nOGxjWlpVVjc0X2RDQzd6anBYNDNGV3YzcnY3RQ?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-11T00:07:49.000Z",
-        "source": "CNN"
-      },
-      {
-        "title": "Should you always go to work socials?",
-        "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-        "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide...",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4e3/live/16008720-f4b4-11f1-adce-d13ac0b54061.jpg",
-        "publishedAt": "2026-12-11T00:01:36.000Z",
+        "title": "UK economy stalls in October but overall growth robust",
+        "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+        "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
+        "publishedAt": "2026-12-11T10:07:51.000Z",
         "source": "BBC"
       }
     ],
     "worldTech": [
       {
+        "title": "Ryanair reports data breach, affecting half a million passengers",
+        "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+        "publishedAt": "2026-12-12T00:28:04.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+        "publishedAt": "2026-12-11T21:49:15.000Z",
+        "source": "BBC"
+      },
+      {
         "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
         "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
         "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of pas...",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7806/live/0f8f7050-f530-11f1-a177-cdd300155b36.jpg",
-        "publishedAt": "2026-12-11T09:38:04.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+        "publishedAt": "2026-12-11T20:56:01.000Z",
         "source": "BBC"
       },
       {
-        "title": "Who is Time Person of The Year Dario Amodei?",
-        "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-        "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg",
-        "publishedAt": "2026-12-11T04:44:15.000Z",
+        "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+        "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+        "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d18/live/83573150-f57e-11f1-9aeb-93c1e64a38f2.png",
+        "publishedAt": "2026-12-11T16:21:44.000Z",
         "source": "BBC"
       },
       {
-        "title": "Why packaging is becoming collectable",
-        "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-        "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a81c/live/84c90310-c234-11f1-bc2e-018d645d8d21.jpg",
-        "publishedAt": "2026-12-11T00:02:31.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-        "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-        "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0ef/live/5d6d3eb0-f3a5-11f1-b64c-832f19e17473.jpg",
-        "publishedAt": "2026-12-10T19:28:58.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "ChatGPT spots man is having stroke in chat about tech support",
-        "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-        "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42b9/live/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg",
-        "publishedAt": "2026-12-10T16:09:02.000Z",
+        "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+        "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+        "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3db4/live/37c74ee0-f57a-11f1-bfbb-f7af3aca34ba.png",
+        "publishedAt": "2026-12-11T16:02:35.000Z",
         "source": "BBC"
       }
     ],
     "domestic": [
       {
-        "title": "看不见海的水兵，守着军舰的“心脏”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-11/10747023.shtml",
-        "summary": "“如果把军舰比作一个人，我所在的部门就是‘心脏’。”中国海军乌鲁木齐舰蒙古族士兵何健向记者形容，“我就是‘心脏 ’里的血。”",
-        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/10/chinanews/MEIZI_YUNSHI/onair/AC8D52DEF9924E76BB9078F79D757C3E.mp4",
-        "publishedAt": "2026-12-11T09:54:12.000Z",
+        "title": "武汉科研团队发现植物新种粉花石莲",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747386.shtml",
+        "summary": "中新网武汉12月12日电 (马芙蓉 江慧)记者12日从中国科学院武汉植物园获悉，该园科研团队发现景天科石莲属新种，并根据其花色，将其命名为粉花石莲。相关成果于近日发表于国际期刊《植物分类》(Phytotaxa)。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261212/26862ef1-bd22-410a-9320-7f6725ad724a_zsite.jpg",
+        "publishedAt": "2026-12-12T05:31:58.000Z",
         "source": "中新网"
       },
       {
-        "title": "中国水利代表团出席2026年联合国水大会",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-11/10747020.shtml",
-        "summary": "2026年联合国水大会开幕式现场。孟京摄 中新网北京12月11日电 (记者 陈溯)记者11日从中国水利部获悉，2026年联合国水大会于12月8日至10日在阿联酋首都阿布扎比举行，主要活动包括6场全体会议、6场互动对话会、200多场边会等，来自全球190多个国家和国际组织的约2万名代表参会。中国水利部...",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/11/540cd58326a041bcbe5d71ec02b29afb.jpg",
-        "publishedAt": "2026-12-11T09:53:52.000Z",
+        "title": "专访赖冠霖：从“前偶像”到“准导演”，重新认识生活",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747357.shtml",
+        "summary": "中新社北京12月12日电 题：专访赖冠霖：从“前偶像”到“准导演”，重新认识生活",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261212/03e9e9eb-5b27-4739-8dd1-952ff7c44e8b_zsite.jpg",
+        "publishedAt": "2026-12-12T04:52:22.000Z",
         "source": "中新网"
       },
       {
-        "title": "《无名航迹》致敬空军试飞员英雄群体",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-11/10747011.shtml",
-        "summary": "在中国航展创办30周年之际，空军重磅推出试飞员英雄群体形象宣传片《无名航迹》。该片聚焦空军试飞员英雄群体，以真实试飞历程为脉络，既展现空军试飞员敢闯禁区、勇挑极限的硬核担当，也藏着家人同担风雨、默默守候的柔软温度。",
-        "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261210085558.jpg",
-        "publishedAt": "2026-12-11T09:34:33.000Z",
+        "title": "宋强太：5年来，铁路文艺百花竞放、硕果累累",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747340.shtml",
+        "summary": "中新网北京12月12日电 纪录片《中老铁路纪行》在全球107个国家和地区播出，记录铁路职工成长梦想的纪录片《认识你很温暖》获香港紫荆花国际电影节最佳纪录短片奖，讲述抗美援朝铁路英模事迹的评书《挑“滑车”》荣获中国曲艺牡丹奖……",
+        "image": "",
+        "publishedAt": "2026-12-12T03:56:45.000Z",
         "source": "中新网"
       },
       {
-        "title": "中美举行第二十次国防部工作会晤",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746989.shtml",
-        "summary": "中新社北京12月11日电 据中国国防部网站消息，12月10日至11日，第二十次中美国防部工作会晤在北京举行。中央军委国际军事合作办公室领导与美国防部助理国防部长帮办共同主持此次会晤。双方就落实两国元首重要共识、保持中美两军关系稳定发展、下阶段两军交往及共同关心的问题深入交换意见。(完)",
-        "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261210085558.jpg",
-        "publishedAt": "2026-12-11T09:15:18.000Z",
+        "title": "国际人士表示中国经济展现强劲韧性 为全球经济注入新动能",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747335.shtml",
+        "summary": "国际人士表示，“十五五”开局之年，中国经济展现出强劲韧性。期待中国以自身发展的稳定性和持续推进高水平对外开放，为全球经济注入新动能、增添新活力。",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/12/chinanews/MEIZI_YUNSHI/onair/C40D7F786CCC404B813DE9FDBD8DDE92.mp4",
+        "publishedAt": "2026-12-12T03:37:20.000Z",
         "source": "中新网"
       },
       {
-        "title": "中英两军举行防务战略磋商",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-11/10746987.shtml",
-        "summary": "中新社北京12月11日电 据中国国防部网站消息，12月11日，中英两军在华举行防务战略磋商，双方围绕两国两军关系、国际和地区安全形势及其他共同关心的问题深入交换意见，一致同意继续在防务领域加强战略沟通、增进了解互信、拓展交流合作。(完)",
-        "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261210085558.jpg",
-        "publishedAt": "2026-12-11T09:14:26.000Z",
+        "title": "【央视快评】不断续写“两大奇迹”新篇章",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-12/10747315.shtml",
+        "summary": "中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。总书记的重要讲话，为我们把握新情况、争取主动权，扎实做好明年经济工作指明了前进方向、提供了重要遵循。",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/12/chinanews/MEIZI_YUNSHI/onair/76677012860742079EB934BB24C9A4D3.mp4",
+        "publishedAt": "2026-12-12T03:32:58.000Z",
         "source": "中新网"
       }
     ],
     "international": [
       {
-        "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-        "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-        "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ca/live/a8038820-f518-11f1-9d1b-c5903865e9ad.jpg",
-        "publishedAt": "2026-12-11T09:53:07.000Z",
+        "title": "Senate passes funding bill to avert US government shutdown",
+        "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+        "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+        "publishedAt": "2026-12-12T03:54:14.000Z",
         "source": "BBC"
       },
       {
-        "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-        "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-        "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
-        "publishedAt": "2026-12-11T04:17:38.000Z",
+        "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+        "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+        "publishedAt": "2026-12-12T01:25:30.000Z",
         "source": "BBC"
       },
       {
-        "title": "Uzbekistan’s Sindarov beats India’s Gukesh to become chess world champion",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUTRhNW02eXRXS2h1MXFjR19mbHMtNlRwMjlGaUZIMlBvVlRuWExhVHhOWTdlaFdrX2dJZ2F4Y014dWR4MDdfNzVkZnFKd0JFVzVQYmp5Wk1oUmtOQk45RHlJaXpKVUV6bEE5Tlc2Wlo4NVlUaU1TdGFpTENhWTRwa3kzdG12VzMzUWxBYzQtbkRNNE12?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-11T01:17:00.000Z",
-        "source": "CNN"
-      },
-      {
-        "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-        "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-        "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c841/live/ac944c20-f51e-11f1-9171-8bc9b93f0ad4.jpg",
-        "publishedAt": "2026-12-11T00:42:04.000Z",
+        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+        "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+        "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
+        "publishedAt": "2026-12-11T22:21:56.000Z",
         "source": "BBC"
       },
       {
-        "title": "How black sesame became the flavor of the month",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Jd1RhOXVjd1ItWDVJZTJ2ZE0yck1JeFdUTDFRY0xCV0NNeDQ5LV8zU3BfYm9SSTBaeHVZMnNKSTAyV19Fb3E5V19hM3laSjcyRi1lbmVZOEs2NUpVdVZyNWlLb2RVblRpWkhQVXZLNGFHbDQ?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-11T00:38:00.000Z",
-        "source": "CNN"
+        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+        "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+        "publishedAt": "2026-12-11T22:08:16.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+        "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+        "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of pas...",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+        "publishedAt": "2026-12-11T20:56:01.000Z",
+        "source": "BBC"
       }
     ],
-    "nba": []
+    "nba": [
+      {
+        "title": "NBA Cup winners, losers and all-tourney team: Tatum, Wemby, more Year 4 standouts",
+        "link": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
+        "summary": "With the 2026 NBA Cup in the books, Ben Golliver breaks down the best and worst from Year 4.",
+        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1212%2Fr1758903_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-12T05:20:29.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Spurs' Fox exits NBA Cup final with hamstring injury",
+        "link": "https://www.espn.com/nba/story/_/id/50757102/spurs-deaaron-fox-ruled-nba-cup-final-hamstring-injury",
+        "summary": "Spurs guard De'Aaron Fox was ruled out of the NBA Cup championship game after injuring his right hamstring in the third quarter Friday night.",
+        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1212%2Fr1758907_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-12T05:19:07.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Silver anticipates vote on NBA expansion to come in 'relatively near term'",
+        "link": "https://www.espn.com/nba/story/_/id/50756601/adam-silver-anticipates-vote-nba-expansion-come-relatively-term",
+        "summary": "NBA commissioner Adam Silver said Friday that the league's board of governors will meet next week to discuss the latest developments on the possible e...",
+        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1212%2Fr1758892_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-12T05:19:07.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "NBA admits costly missed call by referee late in Lakers' loss to Jazz",
+        "link": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
+        "summary": "The NBA admits it missed a crucial call at the end of Thursday night's game between the Lakers and Jazz, a game Utah won with a 3-pointer before the f...",
+        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758841_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-12T05:19:07.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Golden Knights owner abandons pursuit of NBA expansion team in Las Vegas",
+        "link": "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team",
+        "summary": "Bill Foley, owner of the NHL's Golden Knights, announced Friday that he was abandoning his pursuit of bringing an NBA expansion team to Las Vegas.",
+        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758774_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-12T05:19:07.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Sources: NBA slam dunk contest winner to be awarded $1M Topps trading card",
+        "link": "https://www.espn.com/nba/story/_/id/50752484/sources-nba-dunk-contest-champ-win-1m-topps-trading-card",
+        "summary": "Fanatics Studios -- the NBA's new event producer -- will award a one-of-one Topps trading card estimated to be worth $1 million to the winner of the d...",
+        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0215%2Fr1615342_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-12T05:19:07.000Z",
+        "source": "ESPN"
+      }
+    ]
   },
   "nbaScoreboard": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2026-12-11",
+    "rotationLabel": "Curated Rotation · 2026-12-12",
     "sections": [
       {
         "id": "data-storage",
@@ -522,27 +571,6 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "data-storage-4",
-            "sectionId": "data-storage",
-            "title": "Dremel: Interactive Analysis of Web-Scale Datasets",
-            "authors": [
-              "Sergey Melnik",
-              "Andrey Gubarev",
-              "Jing Jing Long",
-              "Geoffrey Romer"
-            ],
-            "venue": "VLDB",
-            "year": 2010,
-            "quality": "顶会",
-            "categories": [
-              "analytics",
-              "columnar"
-            ],
-            "link": "https://research.google/pubs/pub36632/",
-            "summary": "交互式大数据分析系统代表作，也是现代列式分析引擎思路的重要来源。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "data-storage-5",
             "sectionId": "data-storage",
@@ -561,7 +589,7 @@
             ],
             "link": "https://arxiv.org/abs/2401.08281",
             "summary": "向量检索领域最常用的基础库之一，理解它有助于把握向量数据库背后的核心算法。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "data-storage-6",
@@ -583,6 +611,27 @@
             "link": "https://papers.nips.cc/paper_files/paper/2019/hash/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Abstract.html",
             "summary": "大规模向量检索的代表性工作，兼顾磁盘索引、精度和吞吐，工程价值非常高。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "data-storage-1",
+            "sectionId": "data-storage",
+            "title": "The Log-Structured Merge-Tree (LSM-Tree)",
+            "authors": [
+              "Patrick O'Neil",
+              "Edward Cheng",
+              "Dieter Gawlick",
+              "Elizabeth O'Neil"
+            ],
+            "venue": "Acta Informatica",
+            "year": 1996,
+            "quality": "经典基础",
+            "categories": [
+              "storage",
+              "indexing"
+            ],
+            "link": "https://www.cs.umb.edu/~poneil/lsmtree.pdf",
+            "summary": "现代写优化存储引擎的源头之一，后来的 LevelDB、RocksDB 等系统都深受它影响。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -592,27 +641,6 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "computer-vision-5",
-            "sectionId": "computer-vision",
-            "title": "Segment Anything",
-            "authors": [
-              "Alexander Kirillov",
-              "Eric Mintun",
-              "Nikhila Ravi",
-              "Hanzi Mao"
-            ],
-            "venue": "ICCV",
-            "year": 2023,
-            "quality": "顶会",
-            "categories": [
-              "segmentation",
-              "foundation model"
-            ],
-            "link": "https://arxiv.org/abs/2304.02643",
-            "summary": "SAM 把分割推向基础模型化，是近年视觉领域最有代表性的高影响力工作之一。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "computer-vision-6",
             "sectionId": "computer-vision",
@@ -632,7 +660,7 @@
             ],
             "link": "https://arxiv.org/abs/2304.07193",
             "summary": "近年非常强的视觉表示学习工作，实际应用和迁移能力都很突出。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "computer-vision-1",
@@ -654,6 +682,27 @@
             "link": "https://arxiv.org/abs/1512.03385",
             "summary": "ResNet 是现代视觉 backbone 的里程碑，理解它基本等于理解深层网络训练的拐点。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "computer-vision-2",
+            "sectionId": "computer-vision",
+            "title": "End-to-End Object Detection with Transformers",
+            "authors": [
+              "Nicolas Carion",
+              "Francisco Massa",
+              "Gabriel Synnaeve",
+              "Nicolas Usunier"
+            ],
+            "venue": "ECCV",
+            "year": 2020,
+            "quality": "顶会",
+            "categories": [
+              "detection",
+              "transformer"
+            ],
+            "link": "https://arxiv.org/abs/2005.12872",
+            "summary": "DETR 把 Transformer 正式带入目标检测，后来一系列视觉 transformer 检测器都和它有关。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -663,27 +712,6 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "llm-memory-6",
-            "sectionId": "llm-memory",
-            "title": "MemoRAG: Moving towards Next-Gen RAG Via Memory-Inspired Knowledge Discovery",
-            "authors": [
-              "Rulin Shao",
-              "Yue Liu",
-              "Shuo Wang",
-              "Yichi Zhang"
-            ],
-            "venue": "arXiv",
-            "year": 2024,
-            "quality": "新近代表作",
-            "categories": [
-              "RAG",
-              "memory bank"
-            ],
-            "link": "https://arxiv.org/abs/2409.05591",
-            "summary": "更贴近“记忆库”概念的工作，适合关注长期知识积累与调用策略时轮换展示。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "llm-memory-1",
             "sectionId": "llm-memory",
@@ -703,7 +731,7 @@
             ],
             "link": "https://arxiv.org/abs/2005.11401",
             "summary": "RAG 的奠基论文，今天绝大多数知识增强问答、企业知识库方案都能追溯到这篇。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "llm-memory-2",
@@ -725,6 +753,27 @@
             "link": "https://arxiv.org/abs/2203.08913",
             "summary": "将外部记忆机制引入 Transformer，是长期记忆和可扩展上下文方向的重要代表作。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "llm-memory-3",
+            "sectionId": "llm-memory",
+            "title": "RETRO: Improving Language Models by Retrieving From Trillions of Tokens",
+            "authors": [
+              "Sebastian Borgeaud",
+              "Arthur Mensch",
+              "Jordan Hoffmann",
+              "Trevor Cai"
+            ],
+            "venue": "DeepMind / arXiv",
+            "year": 2022,
+            "quality": "高影响力",
+            "categories": [
+              "retrieval",
+              "language model"
+            ],
+            "link": "https://arxiv.org/abs/2112.04426",
+            "summary": "把检索做成语言模型的一等公民，是大规模检索增强建模的重要路线。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -734,28 +783,6 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "agents-1",
-            "sectionId": "agents",
-            "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
-            "authors": [
-              "Shunyu Yao",
-              "Jeffrey Zhao",
-              "Dian Yu",
-              "Nan Du"
-            ],
-            "venue": "ICLR",
-            "year": 2023,
-            "quality": "顶会",
-            "categories": [
-              "agent",
-              "reasoning",
-              "tool use"
-            ],
-            "link": "https://arxiv.org/abs/2210.03629",
-            "summary": "Agent 方向的经典必读，把推理链和行动步骤结合起来，影响极大。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "agents-2",
             "sectionId": "agents",
@@ -775,7 +802,7 @@
             ],
             "link": "https://arxiv.org/abs/2302.04761",
             "summary": "工具调用主线论文之一，今天很多 function calling 和 agent tool use 都能和它对上脉络。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "agents-3",
@@ -796,6 +823,27 @@
             ],
             "link": "https://arxiv.org/abs/2304.03442",
             "summary": "Agent 社会模拟的代表作，对长期记忆、规划和多主体交互都有直接启发。",
+            "trackLabel": "轮换精选"
+          },
+          {
+            "id": "agents-4",
+            "sectionId": "agents",
+            "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+            "authors": [
+              "Guanzhi Wang",
+              "Yuqi Xie",
+              "Zixiang Zhou",
+              "Yujin Tang"
+            ],
+            "venue": "arXiv",
+            "year": 2023,
+            "quality": "高影响力",
+            "categories": [
+              "embodied agent",
+              "planning"
+            ],
+            "link": "https://arxiv.org/abs/2305.16291",
+            "summary": "把自动课程学习、技能库和持续探索结合起来，是 embodied agent 的代表工作。",
             "trackLabel": "轮换精选"
           }
         ]
