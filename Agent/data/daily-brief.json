@@ -1,34 +1,26 @@
 {
-  "generatedAt": "2026-12-16T15:17:32.200Z",
+  "generatedAt": "2026-12-16T23:00:01.711Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
-      "temperature": -7,
-      "weatherCode": 1,
-      "windSpeed": 2
+      "temperature": -6,
+      "weatherCode": 0,
+      "windSpeed": 10
     },
     "today": {
-      "date": "2026-12-16",
-      "weatherCode": 3,
-      "description": "阴天",
-      "max": -1,
-      "min": -10,
+      "date": "2026-12-17",
+      "weatherCode": 2,
+      "description": "局部多云",
+      "max": 1,
+      "min": -9,
       "precipitationProbability": 0
     },
     "forecast": [
       {
-        "date": "2026-12-16",
-        "weatherCode": 3,
-        "description": "阴天",
-        "max": -1,
-        "min": -10,
-        "precipitationProbability": 0
-      },
-      {
         "date": "2026-12-17",
         "weatherCode": 2,
         "description": "局部多云",
-        "max": 2,
+        "max": 1,
         "min": -9,
         "precipitationProbability": 0
       },
@@ -45,7 +37,7 @@
         "weatherCode": 3,
         "description": "阴天",
         "max": 1,
-        "min": -9,
+        "min": -10,
         "precipitationProbability": 0
       },
       {
@@ -55,32 +47,49 @@
         "max": -1,
         "min": -12,
         "precipitationProbability": 0
+      },
+      {
+        "date": "2026-12-21",
+        "weatherCode": 0,
+        "description": "晴朗",
+        "max": 1,
+        "min": -10,
+        "precipitationProbability": 0
       }
     ]
   },
   "classicQuote": {
-    "id": "analects-learning",
-    "text": "学而不思则罔，思而不学则殆。",
-    "source": "《论语》",
-    "author": "孔子",
-    "note": "提醒自己既要输入，也要沉淀，不要只忙不想。"
+    "id": "taoteching-accumulate",
+    "text": "合抱之木，生于毫末；九层之台，起于累土。",
+    "source": "《道德经》",
+    "author": "老子",
+    "note": "再大的目标，也要拆成今天能推进的一小步。"
   },
   "bookExcerpt": {
-    "id": "fortress-besieged-night",
-    "text": "夜仿佛纸浸了油，变成半透明体；它给太阳拥抱住了，分不出身来，也许是给太阳溶了，所以夕照晚霞隐褪后的夜色也带着酡红。",
-    "book": "《围城》",
-    "author": "钱钟书"
+    "id": "camel-xiangzi-sky",
+    "text": "天是越来越晴朗了，一轮火一样的太阳悬在空中，街上的一切都像在明晃晃地发着白光。",
+    "book": "《骆驼祥子》",
+    "author": "老舍"
   },
   "featuredPlace": {
-    "id": "202612151600",
-    "title": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚",
+    "id": "202612161600",
+    "title": "第一只见川桥梁，福岛县，日本",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "白雪与山辉",
-    "image": "https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E6%B3%A2%E5%85%8B%E5%8D%A2%E5%8D%A1&form=hpcapt&mkt=zh-cn"
+    "summary": "沿途皆是风景",
+    "image": "https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E6%97%A5%E6%9C%AC%E5%8F%AA%E8%A7%81%E7%BA%BF&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202612161600",
+      "title": "第一只见川桥梁，福岛县，日本",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "沿途皆是风景",
+      "image": "https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E6%97%A5%E6%9C%AC%E5%8F%AA%E8%A7%81%E7%BA%BF&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202612151600",
       "title": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚",
@@ -143,77 +152,76 @@
       "summary": "荒野的呼吸",
       "image": "https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E9%BB%87%E9%B9%BF&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202612081600",
-      "title": "阿波罗神庙，锡德古城，安塔利亚，土耳其",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "历史的金色光芒",
-      "image": "https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E9%98%BF%E6%B3%A2%E7%BD%97%E7%A5%9E%E5%BA%99+%E5%AE%89%E5%A1%94%E5%88%A9%E4%BA%9A&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2026-12-16",
-    "dateLabel": "12月16日",
+    "dateKey": "2026-12-17",
+    "dateLabel": "12月17日",
     "items": [
       {
-        "year": "2023",
-        "text": "缅甸文艺会在仰光大金寺举行“和平之路，万灯祈福”庆祝第十届“一带一路”国际日仰光站活动，仰光站活动是东盟民间庆祝第十届“一带一路”国际日的重要组成部分。",
-        "link": "https://zh.wikipedia.org/wiki/2023%E5%B9%B4"
+        "year": "2019",
+        "text": "中華人民共和國首艘國產航空母艦-山東號服役。",
+        "link": "https://zh.wikipedia.org/wiki/2019%E5%B9%B4"
       },
       {
-        "year": "2017",
-        "text": "台灣自從2008年改採單一選區兩票制後，第二次區域立委罷免案登場。時代力量籍的新北市第十二選舉區立委黃國昌遭安定力量聯盟發起罷免，並進入最後投票階段。最終結果為總投票人數7萬0924人...",
-        "link": "https://zh.wikipedia.org/wiki/2017%E5%B9%B4"
+        "year": "2014",
+        "text": "美国和古巴恢复中断近40年的外交关系。",
+        "link": "https://zh.wikipedia.org/wiki/2014%E5%B9%B4"
       }
     ]
   },
   "news": {
     "chinaTop": [
       {
-        "title": "学者：特朗普不支持民进党当局及其“台独”冒险 信号更加明确",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750059.shtml",
-        "summary": "中新社北京12月16日电 (朱贺 徐雪莹 金志成)多位大陆学者16日接受中新社采访时表示，今年以来，在中方申明“台湾问题是中美关系中最重要的问题”基础上，美国总统特朗普不支持民进党当局及其“台独”想法和举动的信号更加明确。",
+        "title": "习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750065.shtml",
+        "summary": "新华社曼谷12月16日电(记者常天童 刘杨)12月16日，习近平主席特使、国务委员谌贻琴在曼谷出席泰国诗丽吉王太后葬礼仪式。",
         "image": "",
-        "publishedAt": "2026-12-16T15:09:34.000Z",
+        "publishedAt": "2026-12-16T16:30:28.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "新华图讯丨习近平圆满结束出席二十国集团领导人第二十一次峰会",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750062.shtml",
+        "summary": "当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/16/5812f26e672c4334a3671de2bf108fc9.jpg",
+        "publishedAt": "2026-12-16T16:29:44.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750061.shtml",
+        "summary": "新华社美国迈阿密12月16日电 运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
+        "image": "",
+        "publishedAt": "2026-12-16T16:27:26.000Z",
         "source": "中新网"
       },
       {
         "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750060.shtml",
-        "summary": "新华社美国迈阿密12月16日电(记者宿亮)当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750064.shtml",
+        "summary": "中新社美国迈阿密12月16日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月16日上午，中国国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
         "image": "",
-        "publishedAt": "2026-12-16T15:06:37.000Z",
+        "publishedAt": "2026-12-16T16:22:38.000Z",
         "source": "中新网"
       },
       {
-        "title": "习言道｜中美元首一年四会，一条主线贯穿始终",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750055.shtml",
-        "summary": "中新网12月16日电 题：中美元首一年四会，一条主线贯穿始终",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/16/f2b6207e25a14343ba1653bf3d225a18.jpg",
-        "publishedAt": "2026-12-16T14:17:51.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "（近观中国）中美关系“大年”，两国元首四次会晤创造历史",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750045.shtml",
-        "summary": "中新社北京12月16日电 (记者 李京泽 周昕)当地时间12月15日晚，中国国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/16/56aaf46f590543e5b1360251befef263.jpg",
-        "publishedAt": "2026-12-16T14:12:14.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "G20迈阿密时间，习近平三次讲话里的“共同关注”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750046.shtml",
-        "summary": "中新社北京12月16日电 题：G20迈阿密时间，习近平三次讲话里的“共同关注”",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/16/7faa9014db6f4209a9d3bad3ce98c860.jpg",
-        "publishedAt": "2026-12-16T14:09:08.000Z",
+        "title": "光合生物如何“随机应变”复杂光环境？光系统精细结构解析揭示机制",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750063.shtml",
+        "summary": "中新网北京12月17日电 (记者 孙自法)为适应复杂多变的光照环境，光合生物进化出“能量溢出”这一重要的光适应机制，但其背后的科学原理长期悬而未决，一直以来备受学界关注。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261217/9c3b6add-31a7-4e2a-b80c-638efa0232df_zsite.jpeg",
+        "publishedAt": "2026-12-16T16:03:59.000Z",
         "source": "中新网"
       }
     ],
     "chinaSociety": [
+      {
+        "title": "AI如何成为媒体进化动能？这场论坛输出可复制实践路径",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-16/10750058.shtml",
+        "summary": "中新网杭州12月16日电(记者 上官云)15日下午，2026中国新媒体大会“智媒·未来”技术应用论坛在杭州举行。该论坛聚焦流程重塑、创意激活、能力拓展三大核心维度，探讨AI如何成为媒体进化的动能。",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/16/f09b7834cde74c368f9ac63f22e850fc.jpg",
+        "publishedAt": "2026-12-16T15:53:48.000Z",
+        "source": "中新网"
+      },
       {
         "title": "哈尔滨冰雪大世界开园 各国“艾莎公主”打卡“冰雪奇缘”",
         "link": "https://www.chinanews.com.cn/sh/2026/12-16/10750044.shtml",
@@ -245,17 +253,17 @@
         "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261216/fe97f8af-f6d0-42d5-b67c-db84df4f8287_zsite.jpg",
         "publishedAt": "2026-12-16T13:39:49.000Z",
         "source": "中新网"
-      },
-      {
-        "title": "“骨筋肉并重”传承工作室挂牌 推动岭南骨伤经验传承",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-16/10750018.shtml",
-        "summary": "中新网广州12月16日电 (蔡敏婕 李朝)骨筋肉并重(肌骨同治)学术流派传承工作室16日在广州挂牌，为岭南骨伤中医药经验搭建起传承载体。",
-        "image": "",
-        "publishedAt": "2026-12-16T13:29:10.000Z",
-        "source": "中新网"
       }
     ],
     "chinaFinance": [
+      {
+        "title": "三大政策性银行 集体发声",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750070.shtml",
+        "summary": "近日，国家开发银行、中国进出口银行、中国农业发展银行召开会议，传达学习中央经济工作会议精神，研究贯彻落实工作。",
+        "image": "",
+        "publishedAt": "2026-12-16T22:10:43.000Z",
+        "source": "中新网"
+      },
       {
         "title": "解读中央经济工作会议：新动能“新”在哪",
         "link": "https://www.chinanews.com.cn/cj/2026/12-16/10750028.shtml",
@@ -287,23 +295,31 @@
         "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/16/356a61d876b44c928ad1ece28f974f47.jpg",
         "publishedAt": "2026-12-16T13:49:11.000Z",
         "source": "中新网"
-      },
-      {
-        "title": "北京丰台锚定万亿级现代化产业集群 加快建设“宇航科技城”",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-16/10750042.shtml",
-        "summary": "中新网北京12月16日电 (记者 杜燕)2027年，北京市丰台区将锚定万亿级现代化产业集群建设目标，坚持激活力、促创新、扩内需、优环境协同发力，因地制宜发展新质生产力，全力培育首都南部地区新的增长极。其中，将制定商业航天等领域支持政策，加快建设“宇航科技城”。",
-        "image": "",
-        "publishedAt": "2026-12-16T13:47:21.000Z",
-        "source": "中新网"
       }
     ],
     "worldTop": [
       {
-        "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
         "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-        "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
-        "publishedAt": "2026-12-16T15:06:04.000Z",
+        "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+        "publishedAt": "2026-12-16T21:50:42.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+        "publishedAt": "2026-12-16T20:46:34.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+        "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+        "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
+        "publishedAt": "2026-12-16T19:26:16.000Z",
         "source": "BBC"
       },
       {
@@ -315,38 +331,46 @@
         "source": "BBC"
       },
       {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-        "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
-        "publishedAt": "2026-12-16T10:02:36.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-        "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-        "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9eb/live/3a143ab0-f920-11f1-82c0-4df17a7fd7e0.jpg",
-        "publishedAt": "2026-12-16T07:38:40.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "G20 exposes rifts between Trump and allies on Russia",
-        "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
-        "publishedAt": "2026-12-16T01:44:27.000Z",
+        "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+        "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+        "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
+        "publishedAt": "2026-12-16T14:21:56.000Z",
         "source": "BBC"
       }
     ],
     "worldBusiness": [
       {
-        "title": "Travelodge criticised for ending bookings for rough sleepers",
-        "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-        "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
-        "publishedAt": "2026-12-16T14:12:01.000Z",
+        "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+        "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+        "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+        "publishedAt": "2026-12-16T22:33:13.000Z",
         "source": "BBC"
+      },
+      {
+        "title": "New BBC licence fee plan for every household set out by culture secretary",
+        "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+        "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png",
+        "publishedAt": "2026-12-16T21:27:42.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+        "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+        "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+        "publishedAt": "2026-12-16T21:15:58.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "New York Attorney General Letitia James opened probe into Nvidia",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQm81QmFENExSMHVsd3hXNFF5TzJ3a1ctTjRpQktNUy1pMVFHZ3VsODVMNFJHWlZIdm44cUNzRjBmZTF3ZmZhMXNYLUh2b0tLOUlacE83ZTJ1NjVrYktka2lhaUpZU0czbndhQVVHQ0d1Y0dTVzkzbXpZdmtmUXhlTnBRaW9YS2lveHhXUEF3?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-12-16T18:06:53.000Z",
+        "source": "CNN"
       },
       {
         "title": "States sue AI companies to block ‘out-of-control’ models",
@@ -355,39 +379,31 @@
         "image": "",
         "publishedAt": "2026-12-16T13:06:34.000Z",
         "source": "CNN"
-      },
-      {
-        "title": "What is happening to UK prices?",
-        "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-        "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg",
-        "publishedAt": "2026-12-16T12:28:25.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-        "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-        "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
-        "publishedAt": "2026-12-16T12:01:59.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-        "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-        "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
-        "publishedAt": "2026-12-16T09:11:30.000Z",
-        "source": "BBC"
       }
     ],
     "worldTech": [
+      {
+        "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+        "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+        "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+        "publishedAt": "2026-12-16T22:33:13.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+        "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+        "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+        "publishedAt": "2026-12-16T21:15:58.000Z",
+        "source": "BBC"
+      },
       {
         "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
         "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
         "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-        "publishedAt": "2026-12-16T14:46:00.000Z",
+        "publishedAt": "2026-12-16T19:05:16.000Z",
         "source": "BBC"
       },
       {
@@ -405,73 +421,73 @@
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
         "publishedAt": "2026-12-16T13:31:55.000Z",
         "source": "BBC"
-      },
-      {
-        "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-        "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-        "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
-        "publishedAt": "2026-12-16T07:42:40.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-        "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-        "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
-        "publishedAt": "2026-12-16T06:21:05.000Z",
-        "source": "BBC"
       }
     ],
     "domestic": [
       {
-        "title": "学者：特朗普不支持民进党当局及其“台独”冒险 信号更加明确",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750059.shtml",
-        "summary": "中新社北京12月16日电 (朱贺 徐雪莹 金志成)多位大陆学者16日接受中新社采访时表示，今年以来，在中方申明“台湾问题是中美关系中最重要的问题”基础上，美国总统特朗普不支持民进党当局及其“台独”想法和举动的信号更加明确。",
+        "title": "习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750065.shtml",
+        "summary": "新华社曼谷12月16日电(记者常天童 刘杨)12月16日，习近平主席特使、国务委员谌贻琴在曼谷出席泰国诗丽吉王太后葬礼仪式。",
         "image": "",
-        "publishedAt": "2026-12-16T15:09:34.000Z",
+        "publishedAt": "2026-12-16T16:30:28.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "新华图讯丨习近平圆满结束出席二十国集团领导人第二十一次峰会",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750062.shtml",
+        "summary": "当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/16/5812f26e672c4334a3671de2bf108fc9.jpg",
+        "publishedAt": "2026-12-16T16:29:44.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750061.shtml",
+        "summary": "新华社美国迈阿密12月16日电 运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
+        "image": "",
+        "publishedAt": "2026-12-16T16:27:26.000Z",
         "source": "中新网"
       },
       {
         "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750060.shtml",
-        "summary": "新华社美国迈阿密12月16日电(记者宿亮)当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750064.shtml",
+        "summary": "中新社美国迈阿密12月16日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月16日上午，中国国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
         "image": "",
-        "publishedAt": "2026-12-16T15:06:37.000Z",
+        "publishedAt": "2026-12-16T16:22:38.000Z",
         "source": "中新网"
       },
       {
-        "title": "习言道｜中美元首一年四会，一条主线贯穿始终",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750055.shtml",
-        "summary": "中新网12月16日电 题：中美元首一年四会，一条主线贯穿始终",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/16/f2b6207e25a14343ba1653bf3d225a18.jpg",
-        "publishedAt": "2026-12-16T14:17:51.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "（近观中国）中美关系“大年”，两国元首四次会晤创造历史",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750045.shtml",
-        "summary": "中新社北京12月16日电 (记者 李京泽 周昕)当地时间12月15日晚，中国国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/16/56aaf46f590543e5b1360251befef263.jpg",
-        "publishedAt": "2026-12-16T14:12:14.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "G20迈阿密时间，习近平三次讲话里的“共同关注”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750046.shtml",
-        "summary": "中新社北京12月16日电 题：G20迈阿密时间，习近平三次讲话里的“共同关注”",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/16/7faa9014db6f4209a9d3bad3ce98c860.jpg",
-        "publishedAt": "2026-12-16T14:09:08.000Z",
+        "title": "光合生物如何“随机应变”复杂光环境？光系统精细结构解析揭示机制",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750063.shtml",
+        "summary": "中新网北京12月17日电 (记者 孙自法)为适应复杂多变的光照环境，光合生物进化出“能量溢出”这一重要的光适应机制，但其背后的科学原理长期悬而未决，一直以来备受学界关注。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261217/9c3b6add-31a7-4e2a-b80c-638efa0232df_zsite.jpeg",
+        "publishedAt": "2026-12-16T16:03:59.000Z",
         "source": "中新网"
       }
     ],
     "international": [
       {
-        "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
         "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-        "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
-        "publishedAt": "2026-12-16T15:06:04.000Z",
+        "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+        "publishedAt": "2026-12-16T21:50:42.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+        "publishedAt": "2026-12-16T20:46:34.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+        "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+        "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
+        "publishedAt": "2026-12-16T19:26:16.000Z",
         "source": "BBC"
       },
       {
@@ -483,27 +499,11 @@
         "source": "BBC"
       },
       {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-        "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
-        "publishedAt": "2026-12-16T10:02:36.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-        "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-        "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9eb/live/3a143ab0-f920-11f1-82c0-4df17a7fd7e0.jpg",
-        "publishedAt": "2026-12-16T07:38:40.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "G20 exposes rifts between Trump and allies on Russia",
-        "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
-        "publishedAt": "2026-12-16T01:44:27.000Z",
+        "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+        "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+        "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
+        "publishedAt": "2026-12-16T14:21:56.000Z",
         "source": "BBC"
       }
     ],
@@ -514,7 +514,7 @@
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2026-12-16",
+    "rotationLabel": "Curated Rotation · 2026-12-17",
     "sections": [
       {
         "id": "data-storage",
@@ -522,27 +522,6 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "data-storage-3",
-            "sectionId": "data-storage",
-            "title": "Dynamo: Amazon's Highly Available Key-value Store",
-            "authors": [
-              "Giuseppe DeCandia",
-              "Deniz Hastorun",
-              "Madan Jampani",
-              "Gunavardhan Kakulapati"
-            ],
-            "venue": "SOSP",
-            "year": 2007,
-            "quality": "顶会",
-            "categories": [
-              "key-value",
-              "distributed systems"
-            ],
-            "link": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
-            "summary": "高可用键值存储系统的代表作，对后来的 NoSQL 和云数据库设计影响极大。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "data-storage-4",
             "sectionId": "data-storage",
@@ -562,7 +541,7 @@
             ],
             "link": "https://research.google/pubs/pub36632/",
             "summary": "交互式大数据分析系统代表作，也是现代列式分析引擎思路的重要来源。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "data-storage-5",
@@ -583,6 +562,27 @@
             "link": "https://arxiv.org/abs/2401.08281",
             "summary": "向量检索领域最常用的基础库之一，理解它有助于把握向量数据库背后的核心算法。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "data-storage-6",
+            "sectionId": "data-storage",
+            "title": "DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node",
+            "authors": [
+              "Neelesh Gupta",
+              "Leland Willard",
+              "Xiangyao Yu",
+              "Yuri N."
+            ],
+            "venue": "NeurIPS",
+            "year": 2019,
+            "quality": "高影响力",
+            "categories": [
+              "vector search",
+              "ANN"
+            ],
+            "link": "https://papers.nips.cc/paper_files/paper/2019/hash/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Abstract.html",
+            "summary": "大规模向量检索的代表性工作，兼顾磁盘索引、精度和吞吐，工程价值非常高。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -592,27 +592,6 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "computer-vision-4",
-            "sectionId": "computer-vision",
-            "title": "Learning Transferable Visual Models From Natural Language Supervision",
-            "authors": [
-              "Alec Radford",
-              "Jong Wook Kim",
-              "Chris Hallacy",
-              "Aditya Ramesh"
-            ],
-            "venue": "ICML",
-            "year": 2021,
-            "quality": "顶会",
-            "categories": [
-              "vision-language",
-              "foundation model"
-            ],
-            "link": "https://arxiv.org/abs/2103.00020",
-            "summary": "CLIP 是视觉语言预训练的经典代表，也是今天多模态大模型非常重要的前序工作。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "computer-vision-5",
             "sectionId": "computer-vision",
@@ -632,7 +611,7 @@
             ],
             "link": "https://arxiv.org/abs/2304.02643",
             "summary": "SAM 把分割推向基础模型化，是近年视觉领域最有代表性的高影响力工作之一。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "computer-vision-6",
@@ -654,6 +633,27 @@
             "link": "https://arxiv.org/abs/2304.07193",
             "summary": "近年非常强的视觉表示学习工作，实际应用和迁移能力都很突出。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "computer-vision-1",
+            "sectionId": "computer-vision",
+            "title": "Deep Residual Learning for Image Recognition",
+            "authors": [
+              "Kaiming He",
+              "Xiangyu Zhang",
+              "Shaoqing Ren",
+              "Jian Sun"
+            ],
+            "venue": "CVPR",
+            "year": 2016,
+            "quality": "顶会",
+            "categories": [
+              "image recognition",
+              "backbone"
+            ],
+            "link": "https://arxiv.org/abs/1512.03385",
+            "summary": "ResNet 是现代视觉 backbone 的里程碑，理解它基本等于理解深层网络训练的拐点。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -663,27 +663,6 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "llm-memory-5",
-            "sectionId": "llm-memory",
-            "title": "LongMem: Scaling Language Model Context with Memory-Augmented Retrieval",
-            "authors": [
-              "Zeqiu Wu",
-              "Yizhong Wang",
-              "Jiacheng Liu",
-              "Yelong Shen"
-            ],
-            "venue": "ACL Findings",
-            "year": 2024,
-            "quality": "新近代表作",
-            "categories": [
-              "memory",
-              "long context"
-            ],
-            "link": "https://arxiv.org/abs/2306.07174",
-            "summary": "把长期记忆和检索结合起来，比较贴近真正可用的记忆库系统设计。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "llm-memory-6",
             "sectionId": "llm-memory",
@@ -703,7 +682,7 @@
             ],
             "link": "https://arxiv.org/abs/2409.05591",
             "summary": "更贴近“记忆库”概念的工作，适合关注长期知识积累与调用策略时轮换展示。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "llm-memory-1",
@@ -725,6 +704,27 @@
             "link": "https://arxiv.org/abs/2005.11401",
             "summary": "RAG 的奠基论文，今天绝大多数知识增强问答、企业知识库方案都能追溯到这篇。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "llm-memory-2",
+            "sectionId": "llm-memory",
+            "title": "Memorizing Transformers",
+            "authors": [
+              "Yuhuai Wu",
+              "Markus N. Rabe",
+              "DeLesley Hutchins",
+              "Christian Szegedy"
+            ],
+            "venue": "ICLR",
+            "year": 2022,
+            "quality": "顶会",
+            "categories": [
+              "memory",
+              "long context"
+            ],
+            "link": "https://arxiv.org/abs/2203.08913",
+            "summary": "将外部记忆机制引入 Transformer，是长期记忆和可扩展上下文方向的重要代表作。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -734,27 +734,6 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "agents-6",
-            "sectionId": "agents",
-            "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
-            "authors": [
-              "John Yang",
-              "Carlos E. Jimenez",
-              "Alexander Wettig",
-              "Karthik Narasimhan"
-            ],
-            "venue": "ICLR",
-            "year": 2025,
-            "quality": "新近代表作",
-            "categories": [
-              "software agent",
-              "benchmark"
-            ],
-            "link": "https://arxiv.org/abs/2405.15793",
-            "summary": "软件工程 Agent 的代表性论文之一，影响力和可落地性都很强。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "agents-1",
             "sectionId": "agents",
@@ -775,7 +754,7 @@
             ],
             "link": "https://arxiv.org/abs/2210.03629",
             "summary": "Agent 方向的经典必读，把推理链和行动步骤结合起来，影响极大。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "agents-2",
@@ -796,6 +775,27 @@
             ],
             "link": "https://arxiv.org/abs/2302.04761",
             "summary": "工具调用主线论文之一，今天很多 function calling 和 agent tool use 都能和它对上脉络。",
+            "trackLabel": "轮换精选"
+          },
+          {
+            "id": "agents-3",
+            "sectionId": "agents",
+            "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+            "authors": [
+              "Joon Sung Park",
+              "Joseph O'Brien",
+              "Carrie Cai",
+              "Meredith Ringel Morris"
+            ],
+            "venue": "UIST",
+            "year": 2023,
+            "quality": "顶会",
+            "categories": [
+              "agent society",
+              "memory"
+            ],
+            "link": "https://arxiv.org/abs/2304.03442",
+            "summary": "Agent 社会模拟的代表作，对长期记忆、规划和多主体交互都有直接启发。",
             "trackLabel": "轮换精选"
           }
         ]
