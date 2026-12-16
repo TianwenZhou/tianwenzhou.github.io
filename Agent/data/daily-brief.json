@@ -1,42 +1,34 @@
 {
-  "generatedAt": "2026-12-15T04:57:38.834Z",
+  "generatedAt": "2026-12-16T03:39:51.137Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
-      "temperature": -5,
-      "weatherCode": 2,
-      "windSpeed": 2
+      "temperature": -3,
+      "weatherCode": 3,
+      "windSpeed": 3
     },
     "today": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "weatherCode": 3,
       "description": "阴天",
-      "max": -4,
-      "min": -13,
+      "max": -1,
+      "min": -10,
       "precipitationProbability": 0
     },
     "forecast": [
-      {
-        "date": "2026-12-15",
-        "weatherCode": 3,
-        "description": "阴天",
-        "max": -4,
-        "min": -13,
-        "precipitationProbability": 0
-      },
       {
         "date": "2026-12-16",
         "weatherCode": 3,
         "description": "阴天",
         "max": -1,
-        "min": -11,
+        "min": -10,
         "precipitationProbability": 0
       },
       {
         "date": "2026-12-17",
-        "weatherCode": 3,
-        "description": "阴天",
-        "max": 3,
+        "weatherCode": 2,
+        "description": "局部多云",
+        "max": 1,
         "min": -9,
         "precipitationProbability": 0
       },
@@ -50,37 +42,54 @@
       },
       {
         "date": "2026-12-19",
-        "weatherCode": 3,
-        "description": "阴天",
-        "max": 0,
+        "weatherCode": 2,
+        "description": "局部多云",
+        "max": 1,
         "min": -10,
+        "precipitationProbability": 0
+      },
+      {
+        "date": "2026-12-20",
+        "weatherCode": 0,
+        "description": "晴朗",
+        "max": 1,
+        "min": -12,
         "precipitationProbability": 0
       }
     ]
   },
   "classicQuote": {
-    "id": "chuci-seek",
-    "text": "路漫漫其修远兮，吾将上下而求索。",
-    "source": "《离骚》",
-    "author": "屈原",
-    "note": "长期主义最难，但也最值得。"
+    "id": "analects-learning",
+    "text": "学而不思则罔，思而不学则殆。",
+    "source": "《论语》",
+    "author": "孔子",
+    "note": "提醒自己既要输入，也要沉淀，不要只忙不想。"
   },
   "bookExcerpt": {
-    "id": "border-town-river",
-    "text": "月光如银子，无处不可照及，山上篁竹在月光下变成了一片黑色，身边草丛中虫声繁密如落雨。",
-    "book": "《边城》",
-    "author": "沈从文"
+    "id": "fortress-besieged-night",
+    "text": "夜仿佛纸浸了油，变成半透明体；它给太阳拥抱住了，分不出身来，也许是给太阳溶了，所以夕照晚霞隐褪后的夜色也带着酡红。",
+    "book": "《围城》",
+    "author": "钱钟书"
   },
   "featuredPlace": {
-    "id": "202612141600",
-    "title": "圣诞集市，拉芬纳峡谷，黑森林，德国",
+    "id": "202612151600",
+    "title": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "黑森林中的璀璨灯火",
-    "image": "https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E6%8B%89%E8%8A%AC%E7%BA%B3%E5%B3%A1%E8%B0%B7%E5%9C%A3%E8%AF%9E%E9%9B%86%E5%B8%82&form=hpcapt&mkt=zh-cn"
+    "summary": "白雪与山辉",
+    "image": "https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E6%B3%A2%E5%85%8B%E5%8D%A2%E5%8D%A1&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202612151600",
+      "title": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "白雪与山辉",
+      "image": "https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E6%B3%A2%E5%85%8B%E5%8D%A2%E5%8D%A1&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202612141600",
       "title": "圣诞集市，拉芬纳峡谷，黑森林，德国",
@@ -143,378 +152,369 @@
       "summary": "历史的金色光芒",
       "image": "https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E9%98%BF%E6%B3%A2%E7%BD%97%E7%A5%9E%E5%BA%99+%E5%AE%89%E5%A1%94%E5%88%A9%E4%BA%9A&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202612071600",
-      "title": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "北极光之舞",
-      "image": "https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2026-12-15",
-    "dateLabel": "12月15日",
+    "dateKey": "2026-12-16",
+    "dateLabel": "12月16日",
     "items": [
       {
-        "year": "2014",
-        "text": "中国大陆长达18年的冤案呼格吉勒图案被平反。",
-        "link": "https://zh.wikipedia.org/wiki/2014%E5%B9%B4"
+        "year": "2023",
+        "text": "缅甸文艺会在仰光大金寺举行“和平之路，万灯祈福”庆祝第十届“一带一路”国际日仰光站活动，仰光站活动是东盟民间庆祝第十届“一带一路”国际日的重要组成部分。",
+        "link": "https://zh.wikipedia.org/wiki/2023%E5%B9%B4"
       },
       {
-        "year": "2013",
-        "text": "南蘇丹內戰開始於三位反對派領袖投票抵制在朱巴舉行的民族解放委員會會議。",
-        "link": "https://zh.wikipedia.org/wiki/2013%E5%B9%B4"
+        "year": "2017",
+        "text": "台灣自從2008年改採單一選區兩票制後，第二次區域立委罷免案登場。時代力量籍的新北市第十二選舉區立委黃國昌遭安定力量聯盟發起罷免，並進入最後投票階段。最終結果為總投票人數7萬0924人...",
+        "link": "https://zh.wikipedia.org/wiki/2017%E5%B9%B4"
       }
     ]
   },
   "news": {
     "chinaTop": [
       {
-        "title": "珠江委部署超强厄尔尼诺防范应对工作",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748871.shtml",
-        "summary": "中新网广州12月15日电 (记者 王坚)据水利部珠江水利委员会(下称“珠江委”)15日消息，2026年，珠江流域丰枯急转、洪旱交织，极端降雨、编号洪水多发频发，防御形势严峻复杂；受超强厄尔尼诺事件影响，2027年珠江流域面临的气候条件可能极为不利。",
-        "image": "",
-        "publishedAt": "2026-12-15T03:46:04.000Z",
+        "title": "虎门大桥开始首次全封闭作业",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749539.shtml",
+        "summary": "中新网广州12月16日电 (记者 蔡敏婕)16日10时，G9411莞佛高速公路太平互通立交至坦尾互通立交段(含虎门大桥主线及匝道)开始首次全封闭作业，过江车辆分流至南沙大桥、深中通道、珠江黄埔大桥通行。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261216/ebef5615-7a7a-4433-9cb3-cd0116648ddd_zsite.jpg",
+        "publishedAt": "2026-12-16T03:32:22.000Z",
         "source": "中新网"
       },
       {
-        "title": "河南省高级人民法院审判委员会原委员曲海滨被开除党籍",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748858.shtml",
-        "summary": "中新网12月15日电 据河南省纪委监委消息：经中共河南省委批准，河南省纪委监委对河南省高级人民法院审判委员会原委员曲海滨严重违纪违法问题进行了立案审查调查。",
+        "title": "我国生物制造产业总规模突破1.25万亿元",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749554.shtml",
+        "summary": "记者今天从工业和信息化部了解到，我国生物制造发展环境不断优化，产业规模持续壮大，截至目前，全国生物制造产业总规模突破1.25万亿元，我国生物制造产业不断取得新成就。",
         "image": "",
-        "publishedAt": "2026-12-15T03:35:03.000Z",
+        "publishedAt": "2026-12-16T03:25:57.000Z",
         "source": "中新网"
       },
       {
-        "title": "贵州黔东经济开发区党工委原委员、管委会原副主任姚元祥被开除党籍",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748862.shtml",
-        "summary": "中新网12月15日电 据黔东南州纪委监委消息：经黔东南州委批准，黔东南州纪委监委对贵州黔东经济开发区党工委原委员、管委会原副主任姚元祥严重违纪违法问题进行了立案审查调查。",
+        "title": "不认同“九二共识”也能开展两岸正常交流？国台办：纯属混淆视听",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749541.shtml",
+        "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者就近日台湾陆委会主委邱垂正接受媒体专访表示，两岸仍存在一些默契，两岸共同打击犯罪机制仍在运作相关言论提问。",
         "image": "",
-        "publishedAt": "2026-12-15T03:34:21.000Z",
+        "publishedAt": "2026-12-16T03:24:49.000Z",
         "source": "中新网"
       },
       {
-        "title": "续写中美友好的青春故事",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748811.shtml",
-        "summary": "原标题：续写中美友好的青春故事——“5年10万”倡议落地观察",
-        "image": "",
-        "publishedAt": "2026-12-15T03:08:28.000Z",
+        "title": "视频丨学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749467.shtml",
+        "summary": "14日至15日，学习贯彻党的二十届五中全会精神中央宣讲团在香港特别行政区为中央驻港机构和中资企业代表、香港特区管治团队和社会各界人士进行了两场宣讲，并现场交流互动。",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/16/chinanews/MEIZI_YUNSHI/onair/725A3855BD49413B80A1E2A83936D1C7.mp4",
+        "publishedAt": "2026-12-16T03:05:06.000Z",
         "source": "中新网"
       },
       {
-        "title": "“海牛Ⅲ号”刷新世界纪录 我国全海深钻探装备研制取得新突破",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748838.shtml",
-        "summary": "记者从湖南科技大学获悉，在国家重点研发计划“深海和极地关键技术与装备”重点专项支持下，由湖南科技大学牵头，联合中天科技海缆股份有限公司和中国船舶集团有限公司第七〇四研究所研发的世界首套全海深海底取芯钻机系统——“海牛Ⅲ号”圆满完成海上试验任务。",
+        "title": "吉林省委常委、统战部部长邱江被查",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749537.shtml",
+        "summary": "中新网12月16日电 据中央纪委国家监委网站消息，吉林省委常委、统战部部长邱江涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
         "image": "",
-        "publishedAt": "2026-12-15T03:07:08.000Z",
+        "publishedAt": "2026-12-16T03:02:54.000Z",
         "source": "中新网"
       }
     ],
     "chinaSociety": [
       {
-        "title": "除甲醛市场乱象丛生 消费者如何分清营销套路和健康风险？",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748891.shtml",
-        "summary": "近年来，室内空气质量安全受到越来越多消费者的关注，特别是新装修的房屋，人造板、油漆涂料等材料的使用，易导致甲醛等有害物质释放，而甲醛已被国际癌症研究机构列为明确致癌物，长期接触可能引发慢性呼吸道疾病、免疫力下降等问题，这让不少消费者对室内甲醛浓度格外在意。",
+        "title": "湖南南县推行“智慧监管” 把服务评价权交给老人",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749550.shtml",
+        "summary": "中新网益阳12月16日电 (付敬懿 范昊 陈冰)“新厕所宽敞又干净，热水供应也稳定多了，厨房的灶台、洗碗池都是新的，看着就卫生，我们住得更舒服了。”12月15日中午，湖南益阳市南县厂窖镇敬老院食堂飘出饭菜香，85岁的张志超老人端着餐盘坐下，和工作人员聊起院里的变化，笑着说道。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261216/efa77463-4e2c-4ae1-af13-09019d45109f_zsite.jpg",
+        "publishedAt": "2026-12-16T03:39:20.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "长江江苏段实施临时交通管制措施",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749546.shtml",
+        "summary": "中新网南京12月16日电 (记者 朱晓颖)江苏海事局16日通报，由于降雪，长江江面气温骤降，能见度不良，通航条件持续变差。目前，长江江苏段已实施临时交通管制措施。",
         "image": "",
-        "publishedAt": "2026-12-15T04:53:55.000Z",
+        "publishedAt": "2026-12-16T03:37:50.000Z",
         "source": "中新网"
       },
       {
-        "title": "湖北遭遇雨雪冰冻天气 大部分地区大雪到暴雪",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748881.shtml",
-        "summary": "中新社武汉12月15日电 (记者 马芙蓉 张芹 武一力)湖北雨雪冰冻天气14日晚至15日进入最强时段，大部分地区出现大雪到暴雪，局地大暴雪。15日7时，武汉市将低温雨雪冰冻灾害应急响应级别由四级提升至三级。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261215/c71435b7-cc9b-4fcf-9d9f-820078098642_zsite.jpg",
-        "publishedAt": "2026-12-15T04:24:04.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "山西洪洞：一个县级安委办的实体化运行观察",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748875.shtml",
-        "summary": "中新网临汾12月15日电 题：山西洪洞：一个县级安委办的实体化运行观察",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261215/a75ea343-3ec9-4197-8981-dbfbdb9463cd_zsite.jpg",
-        "publishedAt": "2026-12-15T03:52:04.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "中央气象台继续发布暴雪黄色预警",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748857.shtml",
-        "summary": "中新网12月15日电 据中央气象台网站消息，中央气象台12月15日10时继续发布暴雪黄色预警：",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/15/907f8d4931c248138af26232b1fb49ba.png",
-        "publishedAt": "2026-12-15T03:32:47.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "娶亲“半夜放炮”，该放还是该禁",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-15/10748781.shtml",
-        "summary": "“凌晨3点，楼下邻居因婚礼放炮持续了半个多小时，声音穿透力极强，紧闭窗户也挡不住。”青海省西宁市居民李女士对半月谈记者说。",
+        "title": "员工带走一份饭菜的事，何必羞辱式处罚示众",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749548.shtml",
+        "summary": "言短意长｜员工带走一份饭菜的事，何必羞辱式处罚示众",
         "image": "",
-        "publishedAt": "2026-12-15T03:23:27.000Z",
+        "publishedAt": "2026-12-16T03:36:42.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "对“雪中表演”要关心更要尊重",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749504.shtml",
+        "summary": "近日，有网友发布在河南洛邑古城观看“天女散花飞天秀”的视频。画面显示，漫天风雪下，身穿轻薄流苏连衣裙的演员在空中撒下“花瓣”。",
+        "image": "",
+        "publishedAt": "2026-12-16T03:26:53.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "黄河以南大范围雨雪冰冻来袭 文化和旅游部紧急提示",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749553.shtml",
+        "summary": "文化和旅游部市场管理司今日发布提示：根据气象部门预报，预计12月17日夜间至19日，黄河以南大部地区将出现大范围雨雪冰冻过程，需高度重视。",
+        "image": "",
+        "publishedAt": "2026-12-16T03:25:07.000Z",
         "source": "中新网"
       }
     ],
     "chinaFinance": [
       {
-        "title": "海南自贸港中欧班列首发",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748888.shtml",
-        "summary": "中新社海口12月15日电 (记者 王子谦)海南自贸港中欧班列(海口—莫斯科)15日在海口首发，海南连接欧亚大陆的铁路物流新通道正式打通。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261215/77757fb1-a7bb-46ef-852a-35665e92b5af_zsite.jpg",
-        "publishedAt": "2026-12-15T04:39:01.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "11月中国天然气生产增速加快 电力生产由降转增",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748886.shtml",
-        "summary": "中新社北京12月15日电 (记者 王梦瑶)中国国家统计局15日公布，11月份，中国规模以上工业(以下简称规上工业)原油生产稳定增长，天然气生产增速加快，电力生产由降转增。",
+        "title": "2026年空调行业用户满意度回落 产品与服务体验需优化",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749544.shtml",
+        "summary": "中新网北京12月16日电 (记者 尹倩芸)中国质量协会16日发布2026年空调行业用户满意度测评结果。数据显示，本年度空调行业用户满意度为83分，同比下降2分。",
         "image": "",
-        "publishedAt": "2026-12-15T04:37:05.000Z",
+        "publishedAt": "2026-12-16T03:33:32.000Z",
         "source": "中新网"
       },
       {
-        "title": "（经济观察）封关一年，海南以侨为桥链世界",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748885.shtml",
-        "summary": "中新社海口12月15日电 (记者 符宇群)历史上，一批批海南人下南洋谋生计。如今，许多琼侨后裔返乡谋发展，正成为封关后海南自贸港开放与活力的生动写照。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261215/6503759a-0aee-44b0-8540-2d831bb0a327_zsite.jpg",
-        "publishedAt": "2026-12-15T04:32:54.000Z",
+        "title": "第三届国联投资人大会举行",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749527.shtml",
+        "summary": "12月15日，第三届国联投资人大会在无锡国际会议中心举行。国联集团党委书记、董事局主席许可致欢迎辞，集团党委副书记、总裁顾伟推介无锡市首批新质生产力专项母基金，来自投资界、金融界、产业界和科研机构的千余名代表参加会议。",
+        "image": "https://www.chinanews.com/cr/2026/1216/3066943257.JPG",
+        "publishedAt": "2026-12-16T03:30:30.000Z",
         "source": "中新网"
       },
       {
-        "title": "从软件开发到AI研发 银行科技岗迭代",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748879.shtml",
-        "summary": "12月，江西裕民银行发布市场化招聘公告，为其总行信息科技部招纳人工智能(AI)研发工程师。在一众传统金融岗位中，这一岗位颇为醒目。岗位职责覆盖从0到1搭建大模型应用平台、智能体研发、场景落地及工程化治理全流程。任职要求为硕士及以上学历，需掌握NLP、Embedding、RAG、模型微调与评测等技术，...",
+        "title": "第三届国联投资人大会金融科技专题会议成功举办",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749535.shtml",
+        "summary": "12月15日，第三届国联投资人大会金融科技专题会议在无锡国际会议中心举行。作为本届投资人大会的重要专题会议之一，本次会议以“智启投资新未来·共筑科技新生态”为主题，汇聚金融机构、科技企业及行业专家代表，聚焦金融科技创新与金融业务深度融合，围绕人工智能、大模型、智能体、数智化投研等前沿领域，分享技术创...",
+        "image": "https://www.chinanews.com/cr/2026/1216/1356073716.JPG",
+        "publishedAt": "2026-12-16T03:28:22.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "涵盖能源、交通等领域 多项重大工程加速推进",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749532.shtml",
+        "summary": "近日，一批重大工程迎来关键节点，涵盖能源、交通等多个领域。",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/16/cc42d886a36f4620a45b83484a9426d9.jpeg",
+        "publishedAt": "2026-12-16T03:14:59.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "“十五五”开局之年农业新质生产力发展观察",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749488.shtml",
+        "summary": "新华社北京12月14日电#8195;题：沃野“耕”新 产业攀高——“十五五”开局之年农业新质生产力发展观察",
         "image": "",
-        "publishedAt": "2026-12-15T04:11:53.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "海南：贷款投建现代设施农业单户最高贴息200万元",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-15/10748872.shtml",
-        "summary": "中新网海口12月15日电 (记者 王晓斌)海南第五批现代设施农业建设贷款贴息申报指南近日印发。从事设施种植、设施畜牧、设施渔业及冷链物流烘干等领域的农业经营主体，符合条件的银行贷款可申请贴息，单户当年获得的贴息资金最高不超过200万元。申报窗口为2027年1月4日至1月5日。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261215/83d1b67e-e0e6-4544-8836-722a5585efbf_zsite.jpg",
-        "publishedAt": "2026-12-15T03:50:48.000Z",
+        "publishedAt": "2026-12-16T02:57:20.000Z",
         "source": "中新网"
       }
     ],
     "worldTop": [
       {
-        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-        "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-        "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12cc/live/a45be200-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
-        "publishedAt": "2026-12-15T04:15:13.000Z",
+        "title": "Trump closes G20 summit by defending relationship with Putin",
+        "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "summary": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gather...",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
+        "publishedAt": "2026-12-16T02:34:59.000Z",
         "source": "BBC"
       },
       {
-        "title": "US signs trade deals with Vietnam and India at G20",
-        "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-        "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
-        "publishedAt": "2026-12-15T04:05:57.000Z",
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
+        "publishedAt": "2026-12-16T01:44:27.000Z",
         "source": "BBC"
       },
       {
-        "title": "First major redesign of euro banknotes revealed",
-        "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-        "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f52/live/5c6293a0-f812-11f1-8073-15395a926516.jpg",
-        "publishedAt": "2026-12-15T02:21:05.000Z",
+        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+        "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+        "publishedAt": "2026-12-15T21:32:38.000Z",
         "source": "BBC"
       },
       {
-        "title": "Guterres laments deepening conflict and division in farewell to United Nations",
-        "link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-        "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6b8/live/be0c6660-f828-11f1-bbd8-0b4d8c18bdd2.jpg",
-        "publishedAt": "2026-12-15T02:18:29.000Z",
+        "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+        "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+        "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
+        "publishedAt": "2026-12-15T18:02:43.000Z",
         "source": "BBC"
       },
       {
-        "title": "Diplomacy and Trump branding collide at G20 summit",
-        "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-        "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
-        "publishedAt": "2026-12-14T21:38:18.000Z",
+        "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+        "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+        "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg",
+        "publishedAt": "2026-12-15T17:02:38.000Z",
         "source": "BBC"
       }
     ],
     "worldBusiness": [
       {
-        "title": "US signs trade deals with Vietnam and India at G20",
-        "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-        "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
-        "publishedAt": "2026-12-15T04:05:57.000Z",
+        "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+        "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+        "summary": "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f359/live/ee38cbf0-f8fd-11f1-ad60-719e4f161e76.jpg",
+        "publishedAt": "2026-12-16T03:00:46.000Z",
         "source": "BBC"
       },
       {
-        "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-        "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-        "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
-        "publishedAt": "2026-12-14T23:27:58.000Z",
+        "title": "Tesco plans grocery deliveries by drone",
+        "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+        "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg",
+        "publishedAt": "2026-12-16T00:16:03.000Z",
         "source": "BBC"
       },
       {
-        "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-        "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-        "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
-        "publishedAt": "2026-12-14T17:52:09.000Z",
+        "title": "The Dow just wiped out its 2026 gains",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YQ25pbTVWUFNjZ29oZXZpRFBzSTJUbnFwZENKWGw3NC1MTkxub19DRHBkZUQ1R3cyVktldlRyeTBUUjhudUN6cEV5MkFxbEdVWm9EcmltXzVSV2FfREF6ZTRPaHk?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-12-15T21:19:50.000Z",
+        "source": "CNN"
+      },
+      {
+        "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+        "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+        "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cae/live/6bd2b9d0-f8b4-11f1-a177-cdd300155b36.jpg",
+        "publishedAt": "2026-12-15T16:46:39.000Z",
         "source": "BBC"
       },
       {
-        "title": "Trade wars, real wars and the economics of the G20",
-        "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-        "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84d4/live/231a55b0-f7d1-11f1-a11e-7d1d67700488.jpg",
-        "publishedAt": "2026-12-14T15:44:55.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-        "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-        "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
-        "publishedAt": "2026-12-14T12:31:22.000Z",
+        "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+        "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+        "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg",
+        "publishedAt": "2026-12-15T13:07:23.000Z",
         "source": "BBC"
       }
     ],
     "worldTech": [
       {
-        "title": "Will the Nvidia scandal help rival chip makers?",
-        "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-        "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg",
-        "publishedAt": "2026-12-15T00:03:13.000Z",
+        "title": "Watch: Trying out South Korea's free official AI chatbot",
+        "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+        "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d3c/live/27cf21c0-f8ae-11f1-a177-cdd300155b36.jpg",
+        "publishedAt": "2026-12-15T23:08:57.000Z",
         "source": "BBC"
       },
       {
-        "title": "UK must build more data centres to support AI, says ex-PM Blair",
-        "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-        "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c4e/live/bc9f7ca0-f7eb-11f1-a11e-7d1d67700488.jpg",
-        "publishedAt": "2026-12-14T15:57:56.000Z",
+        "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+        "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+        "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
+        "publishedAt": "2026-12-15T18:02:43.000Z",
         "source": "BBC"
       },
       {
-        "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-        "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-        "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
-        "publishedAt": "2026-12-14T12:53:07.000Z",
+        "title": "Tesla's self-driving system approved for whole of EU",
+        "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+        "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
+        "publishedAt": "2026-12-15T14:06:38.000Z",
         "source": "BBC"
       },
       {
-        "title": "Anthropic boss says 'we don't know how' AI models work",
-        "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-        "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
-        "publishedAt": "2026-12-14T04:45:19.000Z",
+        "title": "Dangerous AI incident could be weeks away, warns PM",
+        "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+        "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
+        "publishedAt": "2026-12-15T13:21:46.000Z",
         "source": "BBC"
       },
       {
-        "title": "Should India's bank customers be worried about their money?",
-        "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-        "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
-        "publishedAt": "2026-12-13T23:34:11.000Z",
+        "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+        "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+        "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ea2/live/94a7b220-f792-11f1-a11e-7d1d67700488.jpg",
+        "publishedAt": "2026-12-15T10:00:20.000Z",
         "source": "BBC"
       }
     ],
     "domestic": [
       {
-        "title": "珠江委部署超强厄尔尼诺防范应对工作",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748871.shtml",
-        "summary": "中新网广州12月15日电 (记者 王坚)据水利部珠江水利委员会(下称“珠江委”)15日消息，2026年，珠江流域丰枯急转、洪旱交织，极端降雨、编号洪水多发频发，防御形势严峻复杂；受超强厄尔尼诺事件影响，2027年珠江流域面临的气候条件可能极为不利。",
-        "image": "",
-        "publishedAt": "2026-12-15T03:46:04.000Z",
+        "title": "虎门大桥开始首次全封闭作业",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749539.shtml",
+        "summary": "中新网广州12月16日电 (记者 蔡敏婕)16日10时，G9411莞佛高速公路太平互通立交至坦尾互通立交段(含虎门大桥主线及匝道)开始首次全封闭作业，过江车辆分流至南沙大桥、深中通道、珠江黄埔大桥通行。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261216/ebef5615-7a7a-4433-9cb3-cd0116648ddd_zsite.jpg",
+        "publishedAt": "2026-12-16T03:32:22.000Z",
         "source": "中新网"
       },
       {
-        "title": "河南省高级人民法院审判委员会原委员曲海滨被开除党籍",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748858.shtml",
-        "summary": "中新网12月15日电 据河南省纪委监委消息：经中共河南省委批准，河南省纪委监委对河南省高级人民法院审判委员会原委员曲海滨严重违纪违法问题进行了立案审查调查。",
+        "title": "我国生物制造产业总规模突破1.25万亿元",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749554.shtml",
+        "summary": "记者今天从工业和信息化部了解到，我国生物制造发展环境不断优化，产业规模持续壮大，截至目前，全国生物制造产业总规模突破1.25万亿元，我国生物制造产业不断取得新成就。",
         "image": "",
-        "publishedAt": "2026-12-15T03:35:03.000Z",
+        "publishedAt": "2026-12-16T03:25:57.000Z",
         "source": "中新网"
       },
       {
-        "title": "贵州黔东经济开发区党工委原委员、管委会原副主任姚元祥被开除党籍",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748862.shtml",
-        "summary": "中新网12月15日电 据黔东南州纪委监委消息：经黔东南州委批准，黔东南州纪委监委对贵州黔东经济开发区党工委原委员、管委会原副主任姚元祥严重违纪违法问题进行了立案审查调查。",
+        "title": "不认同“九二共识”也能开展两岸正常交流？国台办：纯属混淆视听",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749541.shtml",
+        "summary": "中新网12月16日电 12月16日，国务院台办举行例行新闻发布会。有记者就近日台湾陆委会主委邱垂正接受媒体专访表示，两岸仍存在一些默契，两岸共同打击犯罪机制仍在运作相关言论提问。",
         "image": "",
-        "publishedAt": "2026-12-15T03:34:21.000Z",
+        "publishedAt": "2026-12-16T03:24:49.000Z",
         "source": "中新网"
       },
       {
-        "title": "续写中美友好的青春故事",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748811.shtml",
-        "summary": "原标题：续写中美友好的青春故事——“5年10万”倡议落地观察",
-        "image": "",
-        "publishedAt": "2026-12-15T03:08:28.000Z",
+        "title": "视频丨学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749467.shtml",
+        "summary": "14日至15日，学习贯彻党的二十届五中全会精神中央宣讲团在香港特别行政区为中央驻港机构和中资企业代表、香港特区管治团队和社会各界人士进行了两场宣讲，并现场交流互动。",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/16/chinanews/MEIZI_YUNSHI/onair/725A3855BD49413B80A1E2A83936D1C7.mp4",
+        "publishedAt": "2026-12-16T03:05:06.000Z",
         "source": "中新网"
       },
       {
-        "title": "“海牛Ⅲ号”刷新世界纪录 我国全海深钻探装备研制取得新突破",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748838.shtml",
-        "summary": "记者从湖南科技大学获悉，在国家重点研发计划“深海和极地关键技术与装备”重点专项支持下，由湖南科技大学牵头，联合中天科技海缆股份有限公司和中国船舶集团有限公司第七〇四研究所研发的世界首套全海深海底取芯钻机系统——“海牛Ⅲ号”圆满完成海上试验任务。",
+        "title": "吉林省委常委、统战部部长邱江被查",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749537.shtml",
+        "summary": "中新网12月16日电 据中央纪委国家监委网站消息，吉林省委常委、统战部部长邱江涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
         "image": "",
-        "publishedAt": "2026-12-15T03:07:08.000Z",
+        "publishedAt": "2026-12-16T03:02:54.000Z",
         "source": "中新网"
       }
     ],
     "international": [
       {
-        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-        "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-        "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12cc/live/a45be200-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
-        "publishedAt": "2026-12-15T04:15:13.000Z",
+        "title": "Trump closes G20 summit by defending relationship with Putin",
+        "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "summary": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gather...",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
+        "publishedAt": "2026-12-16T02:34:59.000Z",
         "source": "BBC"
       },
       {
-        "title": "US signs trade deals with Vietnam and India at G20",
-        "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-        "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
-        "publishedAt": "2026-12-15T04:05:57.000Z",
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
+        "publishedAt": "2026-12-16T01:44:27.000Z",
         "source": "BBC"
       },
       {
-        "title": "First major redesign of euro banknotes revealed",
-        "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-        "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f52/live/5c6293a0-f812-11f1-8073-15395a926516.jpg",
-        "publishedAt": "2026-12-15T02:21:05.000Z",
+        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+        "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+        "publishedAt": "2026-12-15T21:32:38.000Z",
         "source": "BBC"
       },
       {
-        "title": "Guterres laments deepening conflict and division in farewell to United Nations",
-        "link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-        "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6b8/live/be0c6660-f828-11f1-bbd8-0b4d8c18bdd2.jpg",
-        "publishedAt": "2026-12-15T02:18:29.000Z",
+        "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+        "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+        "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
+        "publishedAt": "2026-12-15T18:02:43.000Z",
         "source": "BBC"
       },
       {
-        "title": "Diplomacy and Trump branding collide at G20 summit",
-        "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-        "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
-        "publishedAt": "2026-12-14T21:38:18.000Z",
+        "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+        "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+        "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg",
+        "publishedAt": "2026-12-15T17:02:38.000Z",
         "source": "BBC"
       }
     ],
     "nba": []
   },
   "nbaScoreboard": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2026-12-15",
+    "rotationLabel": "Curated Rotation · 2026-12-16",
     "sections": [
       {
         "id": "data-storage",
@@ -522,27 +522,6 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "data-storage-2",
-            "sectionId": "data-storage",
-            "title": "Bigtable: A Distributed Storage System for Structured Data",
-            "authors": [
-              "Fay Chang",
-              "Jeffrey Dean",
-              "Sanjay Ghemawat",
-              "Wilson C. Hsieh"
-            ],
-            "venue": "OSDI",
-            "year": 2006,
-            "quality": "顶会",
-            "categories": [
-              "distributed systems",
-              "database"
-            ],
-            "link": "https://research.google/pubs/pub27898/",
-            "summary": "Google 的经典分布式存储系统论文，奠定了大规模结构化数据服务的工程范式。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "data-storage-3",
             "sectionId": "data-storage",
@@ -562,7 +541,7 @@
             ],
             "link": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
             "summary": "高可用键值存储系统的代表作，对后来的 NoSQL 和云数据库设计影响极大。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "data-storage-4",
@@ -584,6 +563,26 @@
             "link": "https://research.google/pubs/pub36632/",
             "summary": "交互式大数据分析系统代表作，也是现代列式分析引擎思路的重要来源。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "data-storage-5",
+            "sectionId": "data-storage",
+            "title": "The FAISS Library",
+            "authors": [
+              "Jeff Johnson",
+              "Matthijs Douze",
+              "Herve Jegou"
+            ],
+            "venue": "IEEE T-BD",
+            "year": 2021,
+            "quality": "高影响力",
+            "categories": [
+              "vector search",
+              "ANN"
+            ],
+            "link": "https://arxiv.org/abs/2401.08281",
+            "summary": "向量检索领域最常用的基础库之一，理解它有助于把握向量数据库背后的核心算法。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -593,27 +592,6 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "computer-vision-3",
-            "sectionId": "computer-vision",
-            "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
-            "authors": [
-              "Alexey Dosovitskiy",
-              "Lucas Beyer",
-              "Alexander Kolesnikov",
-              "Dirk Weissenborn"
-            ],
-            "venue": "ICLR",
-            "year": 2021,
-            "quality": "顶会",
-            "categories": [
-              "vision transformer",
-              "classification"
-            ],
-            "link": "https://arxiv.org/abs/2010.11929",
-            "summary": "ViT 是视觉 Transformer 主线论文，后续大量视觉基础模型都建立在这条路线之上。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "computer-vision-4",
             "sectionId": "computer-vision",
@@ -633,7 +611,7 @@
             ],
             "link": "https://arxiv.org/abs/2103.00020",
             "summary": "CLIP 是视觉语言预训练的经典代表，也是今天多模态大模型非常重要的前序工作。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "computer-vision-5",
@@ -655,6 +633,27 @@
             "link": "https://arxiv.org/abs/2304.02643",
             "summary": "SAM 把分割推向基础模型化，是近年视觉领域最有代表性的高影响力工作之一。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "computer-vision-6",
+            "sectionId": "computer-vision",
+            "title": "DINOv2: Learning Robust Visual Features without Supervision",
+            "authors": [
+              "Maxime Oquab",
+              "Timothée Darcet",
+              "Théo Moutakanni",
+              "Huy V. Vo"
+            ],
+            "venue": "arXiv / Meta",
+            "year": 2023,
+            "quality": "高影响力",
+            "categories": [
+              "self-supervised",
+              "representation"
+            ],
+            "link": "https://arxiv.org/abs/2304.07193",
+            "summary": "近年非常强的视觉表示学习工作，实际应用和迁移能力都很突出。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -664,27 +663,6 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "llm-memory-4",
-            "sectionId": "llm-memory",
-            "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
-            "authors": [
-              "Akari Asai",
-              "Zequn Zhang",
-              "Avirup Sil",
-              "Hannaneh Hajishirzi"
-            ],
-            "venue": "ICLR",
-            "year": 2024,
-            "quality": "顶会",
-            "categories": [
-              "RAG",
-              "self-reflection"
-            ],
-            "link": "https://arxiv.org/abs/2310.11511",
-            "summary": "近一代高质量 RAG 代表作，把检索、生成和反思机制串成一个统一流程。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "llm-memory-5",
             "sectionId": "llm-memory",
@@ -704,7 +682,7 @@
             ],
             "link": "https://arxiv.org/abs/2306.07174",
             "summary": "把长期记忆和检索结合起来，比较贴近真正可用的记忆库系统设计。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "llm-memory-6",
@@ -726,6 +704,27 @@
             "link": "https://arxiv.org/abs/2409.05591",
             "summary": "更贴近“记忆库”概念的工作，适合关注长期知识积累与调用策略时轮换展示。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "llm-memory-1",
+            "sectionId": "llm-memory",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "authors": [
+              "Patrick Lewis",
+              "Ethan Perez",
+              "Aleksandra Piktus",
+              "Fabio Petroni"
+            ],
+            "venue": "NeurIPS",
+            "year": 2020,
+            "quality": "顶会",
+            "categories": [
+              "RAG",
+              "retrieval"
+            ],
+            "link": "https://arxiv.org/abs/2005.11401",
+            "summary": "RAG 的奠基论文，今天绝大多数知识增强问答、企业知识库方案都能追溯到这篇。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -735,27 +734,6 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "agents-5",
-            "sectionId": "agents",
-            "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
-            "authors": [
-              "Qingyun Wu",
-              "Gagan Bansal",
-              "Jiaqi Zhang",
-              "Yiran Wu"
-            ],
-            "venue": "COLM",
-            "year": 2024,
-            "quality": "新近代表作",
-            "categories": [
-              "multi-agent",
-              "framework"
-            ],
-            "link": "https://arxiv.org/abs/2308.08155",
-            "summary": "多 Agent 协同框架的代表之一，实际工程里也被很多系统直接借鉴。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "agents-6",
             "sectionId": "agents",
@@ -775,7 +753,7 @@
             ],
             "link": "https://arxiv.org/abs/2405.15793",
             "summary": "软件工程 Agent 的代表性论文之一，影响力和可落地性都很强。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "agents-1",
@@ -797,6 +775,27 @@
             ],
             "link": "https://arxiv.org/abs/2210.03629",
             "summary": "Agent 方向的经典必读，把推理链和行动步骤结合起来，影响极大。",
+            "trackLabel": "轮换精选"
+          },
+          {
+            "id": "agents-2",
+            "sectionId": "agents",
+            "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+            "authors": [
+              "Timo Schick",
+              "Jane Dwivedi-Yu",
+              "Roberta Dessì",
+              "Ari Holtzman"
+            ],
+            "venue": "NeurIPS",
+            "year": 2023,
+            "quality": "顶会",
+            "categories": [
+              "tool use",
+              "agent"
+            ],
+            "link": "https://arxiv.org/abs/2302.04761",
+            "summary": "工具调用主线论文之一，今天很多 function calling 和 agent tool use 都能和它对上脉络。",
             "trackLabel": "轮换精选"
           }
         ]
