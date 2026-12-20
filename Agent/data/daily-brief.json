@@ -1,41 +1,33 @@
 {
-  "generatedAt": "2026-12-20T14:23:44.462Z",
+  "generatedAt": "2026-12-20T19:57:38.511Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
-      "temperature": -7,
+      "temperature": -9,
       "weatherCode": 0,
-      "windSpeed": 3
+      "windSpeed": 5
     },
     "today": {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "weatherCode": 1,
       "description": "基本晴",
-      "max": 0,
-      "min": -11,
+      "max": 1,
+      "min": -9,
       "precipitationProbability": 0
     },
     "forecast": [
       {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "weatherCode": 1,
         "description": "基本晴",
-        "max": 0,
-        "min": -11,
-        "precipitationProbability": 0
-      },
-      {
-        "date": "2026-12-21",
-        "weatherCode": 0,
-        "description": "晴朗",
         "max": 1,
         "min": -9,
         "precipitationProbability": 0
       },
       {
         "date": "2026-12-22",
-        "weatherCode": 2,
-        "description": "局部多云",
+        "weatherCode": 3,
+        "description": "阴天",
         "max": 2,
         "min": -10,
         "precipitationProbability": 0
@@ -44,7 +36,7 @@
         "date": "2026-12-23",
         "weatherCode": 3,
         "description": "阴天",
-        "max": 4,
+        "max": 5,
         "min": -9,
         "precipitationProbability": 0
       },
@@ -53,34 +45,51 @@
         "weatherCode": 3,
         "description": "阴天",
         "max": 1,
-        "min": -6,
-        "precipitationProbability": 6
+        "min": -5,
+        "precipitationProbability": 4
+      },
+      {
+        "date": "2026-12-25",
+        "weatherCode": 3,
+        "description": "阴天",
+        "max": -2,
+        "min": -10,
+        "precipitationProbability": 8
       }
     ]
   },
   "classicQuote": {
-    "id": "dream-red-mansions",
-    "text": "世事洞明皆学问，人情练达即文章。",
-    "source": "《红楼梦》",
-    "author": "曹雪芹",
-    "note": "技术之外，理解人和场景，往往更能拉开差距。"
+    "id": "mencius-perseverance",
+    "text": "虽千万人，吾往矣。",
+    "source": "《孟子》",
+    "author": "孟子",
+    "note": "认准方向之后，关键是稳稳地往前走。"
   },
   "bookExcerpt": {
-    "id": "floating-life-lotus",
-    "text": "芸坐其侧，素手烹茶，窗外新荷微香，连晚风也像带着水意，从竹帘间一寸寸地漫进来。",
-    "book": "《浮生六记》",
-    "author": "沈复"
+    "id": "red-mansion-snow",
+    "text": "只见大地白茫茫一片真干净，山川树木都隐在雪光里，天地像忽然静下来，只余风过回廊的细响。",
+    "book": "《红楼梦》",
+    "author": "曹雪芹"
   },
   "featuredPlace": {
-    "id": "202612191600",
-    "title": "哈姆诺伊上空的北极光，挪威",
+    "id": "202612201600",
+    "title": "梦莲湖，班夫国家公园，加拿大",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "温暖极夜",
-    "image": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E6%8C%AA%E5%A8%81%E5%93%88%E5%A7%86%E8%AF%BA%E4%BC%8A&form=hpcapt&mkt=zh-cn"
+    "summary": "班夫的美景",
+    "image": "https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E6%A2%A6%E8%8E%B2%E6%B9%96+%E7%8F%AD%E5%A4%AB%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202612201600",
+      "title": "梦莲湖，班夫国家公园，加拿大",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "班夫的美景",
+      "image": "https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E6%A2%A6%E8%8E%B2%E6%B9%96+%E7%8F%AD%E5%A4%AB%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202612191600",
       "title": "哈姆诺伊上空的北极光，挪威",
@@ -143,35 +152,50 @@
       "summary": "观鸟爱好者，集合！",
       "image": "https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E6%9C%B1%E9%A1%B6%E9%9B%80&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202612121600",
-      "title": "夕阳下的冰岛马",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "身形虽小，强健坚韧",
-      "image": "https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E5%86%B0%E5%B2%9B%E9%A9%AC&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2026-12-20",
-    "dateLabel": "12月20日",
+    "dateKey": "2026-12-21",
+    "dateLabel": "12月21日",
     "items": [
       {
-        "year": "2021",
-        "text": "受冬季季候風及熱帶氣旋雷伊共同影響，香港及澳門當天需要發出一號戒備信號、一號風球，打破港澳歷來最遲發出熱帶氣旋警告紀錄。同時打破最低氣溫熱帶氣旋訊號紀錄，一號風球生效期間，港澳地區只得...",
-        "link": "https://zh.wikipedia.org/wiki/2021%E5%B9%B4"
+        "year": "2023",
+        "text": "捷克共和国布拉格查理大学文学院发生大规模枪击事件，造成包括枪手在内的15人死亡，另有25人受伤。",
+        "link": "https://zh.wikipedia.org/wiki/2023%E5%B9%B4"
       },
       {
-        "year": "2009",
-        "text": "香港昂船洲大橋正式通車。",
-        "link": "https://zh.wikipedia.org/wiki/2009%E5%B9%B4"
+        "year": "2019",
+        "text": "美國賭城拉斯維加斯一幢樓宇發生大火，導致6人死亡，13人受傷。",
+        "link": "https://zh.wikipedia.org/wiki/2019%E5%B9%B4"
       }
     ]
   },
   "news": {
     "chinaTop": [
+      {
+        "title": "王毅会见吉尔吉斯斯坦外长库鲁巴耶夫",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
+        "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。",
+        "image": "",
+        "publishedAt": "2026-12-20T14:59:15.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "王毅会见乌兹别克斯坦外长赛义多夫",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml",
+        "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的乌兹别克斯坦外长赛义多夫。",
+        "image": "",
+        "publishedAt": "2026-12-20T14:58:57.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "王毅会见哈萨克斯坦外长特列乌别尔季",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml",
+        "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的哈萨克斯坦外长特列乌别尔季。",
+        "image": "",
+        "publishedAt": "2026-12-20T14:58:33.000Z",
+        "source": "中新网"
+      },
       {
         "title": "中国红外望远镜半分钟内响应伽马暴 填补北天近红外快速观测空白",
         "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752116.shtml",
@@ -187,33 +211,17 @@
         "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/20/6b4a8b9863c34a8baccce63814a12b48.jpg",
         "publishedAt": "2026-12-20T12:34:36.000Z",
         "source": "中新网"
-      },
-      {
-        "title": "热解读 | G20谋发展：中国方案回应全球南方共同关切",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752094.shtml",
-        "summary": "丨热解读丨“二十国集团成员都是国际和地区重要力量，应该展现应有担当，为世界经济谋增长，为全球治理谋动力，为各国人民谋福祉。”",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/20/fdef23e1aa91457e9fd47c9c42981705.png",
-        "publishedAt": "2026-12-20T12:32:24.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "近镜头｜共商全球治理 共谋发展合作",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752092.shtml",
-        "summary": "12月13日至16日，习近平主席应邀赴美国迈阿密出席二十国集团领导人第二十一次峰会。其间，习近平主席密集出席一系列重要多双边活动，把脉世界经济，促进大国互动，共商全球治理，共谋发展合作，充分彰显以人类前途为怀、以人民福祉为念的世界级领袖担当。",
-        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/20/chinanews/MEIZI_YUNSHI/onair/6B27DEBAFE4C4909B95A304D3C44BB78.mp4",
-        "publishedAt": "2026-12-20T12:29:24.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "6G工业场景技术试验在湖北武汉启动",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml",
-        "summary": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。",
-        "image": "",
-        "publishedAt": "2026-12-20T10:56:28.000Z",
-        "source": "中新网"
       }
     ],
     "chinaSociety": [
+      {
+        "title": "甘肃会宁震区搭建完成2200套板房",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml",
+        "summary": "记者从会宁“12·14”地震抗震救灾前方指挥部了解到，截至20日18时，会宁5.8级地震震区已设置79个集中安置点，搭建完成2200套板房，入住群众2608人。所建板房可以满足紧急转移人员入住。所有安置点水电暖厕到位，管理到位，物资分发到位，干部包点到位。",
+        "image": "",
+        "publishedAt": "2026-12-20T15:23:59.000Z",
+        "source": "中新网"
+      },
       {
         "title": "语言资源保护项目“響應”计划丛书湖南湘潭首发",
         "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
@@ -244,14 +252,6 @@
         "summary": "中新网昆明12月20日电 (罗婕)20日，云南省飞虎队研究会在昆明市举办纪念飞虎队昆明空战大捷85周年活动，中美民间友好人士、云南省文史专家、抗战老兵及后人等共聚一堂，重温飞虎队浴血援华的历史，共话历史记忆的传承与民间友谊的赓续。",
         "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261220/a1f5b1a5-b8f1-47a0-a1ed-393a5c76763d_zsite.JPG",
         "publishedAt": "2026-12-20T13:07:56.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "南海救助局救起8名遇险渔民",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752109.shtml",
-        "summary": "中新网广州12月20日电(郭军 康乐)12月20日凌晨，交通运输部南海救助局空中救助力量紧急出动，在珠海市高栏港以南约20海里的海域执行夜间救助任务，救助进水失电渔船上的8名遇险渔民。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261220/b4392160-5e55-4146-b209-067a94c49aed_zsite.jpg",
-        "publishedAt": "2026-12-20T13:00:34.000Z",
         "source": "中新网"
       }
     ],
@@ -299,6 +299,22 @@
     ],
     "worldTop": [
       {
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+        "publishedAt": "2026-12-20T17:57:08.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+        "publishedAt": "2026-12-20T15:50:30.000Z",
+        "source": "BBC"
+      },
+      {
         "title": "Maldives says it has documents showing historic claim to Chagos Islands",
         "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
         "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
@@ -307,27 +323,11 @@
         "source": "BBC"
       },
       {
-        "title": "Jordan executes three men over deadly church shooting",
-        "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-        "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
-        "publishedAt": "2026-12-20T11:32:25.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+        "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
         "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
         "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
         "publishedAt": "2026-12-20T11:14:22.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Vance calls out hecklers as he's booed at conservative conference",
-        "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-        "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was...",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
-        "publishedAt": "2026-12-20T04:15:07.000Z",
         "source": "BBC"
       },
       {
@@ -340,6 +340,14 @@
       }
     ],
     "worldBusiness": [
+      {
+        "title": "Benihana is betting people want its food — without the show",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOdUhwNEZ5cXlMVkxaY0ZHWmV5alV1UVFUNzhRdk8wTUtfZGVIeGVuamFYcE9yWGpYbGg4VzdTUXd3Z0Q4U1VwQVJjUm5ERUEwMVVaYUU4UHNNZGVlNHZGVk1URUhIZXVOOThN?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-12-20T17:00:23.000Z",
+        "source": "CNN"
+      },
       {
         "title": "‘Is this even a real company?’: The little-known shippers behind your late packages",
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02TVJNY1RsNy0yTGJfazRwaGF5a0tyd2lYaFMyMWJmMWR6bHpSdGhQSXM4c1psZVZodjNxM3JPYXJOaW9xUXRTenJWdlhYTkhMT2tFMVZFa3hxaWJJVXVUbDRoZ1ROTWZkUUFXaXhQSzFTeWRO?oc=5",
@@ -370,14 +378,6 @@
         "summary": "",
         "image": "",
         "publishedAt": "2026-12-19T18:25:35.000Z",
-        "source": "CNN"
-      },
-      {
-        "title": "Americans have moved on from hating Walmart. Here’s why",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjBkVG52ODByWkFJWWFrU204TU1vX0ZFekJkc0pMX2NsdVhucEZZTlZnZmtuUWNMX2FjVDFFSU9IWmtWVkRydG00VXF0ZTVhRTRWZXd2NU5RaVlGamZ5eVpyWjNzdmxXd0JDb21nZG9NRjRWM2pPYnhLbjN0eWhjRQ?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-19T10:00:23.000Z",
         "source": "CNN"
       }
     ],
@@ -425,6 +425,30 @@
     ],
     "domestic": [
       {
+        "title": "王毅会见吉尔吉斯斯坦外长库鲁巴耶夫",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
+        "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。",
+        "image": "",
+        "publishedAt": "2026-12-20T14:59:15.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "王毅会见乌兹别克斯坦外长赛义多夫",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml",
+        "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的乌兹别克斯坦外长赛义多夫。",
+        "image": "",
+        "publishedAt": "2026-12-20T14:58:57.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "王毅会见哈萨克斯坦外长特列乌别尔季",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml",
+        "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的哈萨克斯坦外长特列乌别尔季。",
+        "image": "",
+        "publishedAt": "2026-12-20T14:58:33.000Z",
+        "source": "中新网"
+      },
+      {
         "title": "中国红外望远镜半分钟内响应伽马暴 填补北天近红外快速观测空白",
         "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752116.shtml",
         "summary": "中新社西宁12月20日电 (记者 孙睿)中山大学80厘米红外望远镜科研团队20日向中新社记者表示，位于青海冷湖赛什腾山的中山大学80厘米红外望远镜，12月18日收到中法天文卫星发来的伽马暴GRB261218D警报后，15秒内开始获取近红外数据；12月16日，它收到中国天关卫星EP261216a警报后...",
@@ -439,33 +463,25 @@
         "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/20/6b4a8b9863c34a8baccce63814a12b48.jpg",
         "publishedAt": "2026-12-20T12:34:36.000Z",
         "source": "中新网"
-      },
-      {
-        "title": "热解读 | G20谋发展：中国方案回应全球南方共同关切",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752094.shtml",
-        "summary": "丨热解读丨“二十国集团成员都是国际和地区重要力量，应该展现应有担当，为世界经济谋增长，为全球治理谋动力，为各国人民谋福祉。”",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/20/fdef23e1aa91457e9fd47c9c42981705.png",
-        "publishedAt": "2026-12-20T12:32:24.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "近镜头｜共商全球治理 共谋发展合作",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752092.shtml",
-        "summary": "12月13日至16日，习近平主席应邀赴美国迈阿密出席二十国集团领导人第二十一次峰会。其间，习近平主席密集出席一系列重要多双边活动，把脉世界经济，促进大国互动，共商全球治理，共谋发展合作，充分彰显以人类前途为怀、以人民福祉为念的世界级领袖担当。",
-        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/20/chinanews/MEIZI_YUNSHI/onair/6B27DEBAFE4C4909B95A304D3C44BB78.mp4",
-        "publishedAt": "2026-12-20T12:29:24.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "6G工业场景技术试验在湖北武汉启动",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml",
-        "summary": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。",
-        "image": "",
-        "publishedAt": "2026-12-20T10:56:28.000Z",
-        "source": "中新网"
       }
     ],
     "international": [
+      {
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+        "publishedAt": "2026-12-20T17:57:08.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+        "publishedAt": "2026-12-20T15:50:30.000Z",
+        "source": "BBC"
+      },
       {
         "title": "Maldives says it has documents showing historic claim to Chagos Islands",
         "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
@@ -475,27 +491,11 @@
         "source": "BBC"
       },
       {
-        "title": "Jordan executes three men over deadly church shooting",
-        "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-        "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
-        "publishedAt": "2026-12-20T11:32:25.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+        "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
         "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
         "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
         "publishedAt": "2026-12-20T11:14:22.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Vance calls out hecklers as he's booed at conservative conference",
-        "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-        "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was...",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
-        "publishedAt": "2026-12-20T04:15:07.000Z",
         "source": "BBC"
       },
       {
@@ -514,7 +514,7 @@
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2026-12-20",
+    "rotationLabel": "Curated Rotation · 2026-12-21",
     "sections": [
       {
         "id": "data-storage",
@@ -522,27 +522,6 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "data-storage-1",
-            "sectionId": "data-storage",
-            "title": "The Log-Structured Merge-Tree (LSM-Tree)",
-            "authors": [
-              "Patrick O'Neil",
-              "Edward Cheng",
-              "Dieter Gawlick",
-              "Elizabeth O'Neil"
-            ],
-            "venue": "Acta Informatica",
-            "year": 1996,
-            "quality": "经典基础",
-            "categories": [
-              "storage",
-              "indexing"
-            ],
-            "link": "https://www.cs.umb.edu/~poneil/lsmtree.pdf",
-            "summary": "现代写优化存储引擎的源头之一，后来的 LevelDB、RocksDB 等系统都深受它影响。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "data-storage-2",
             "sectionId": "data-storage",
@@ -562,7 +541,7 @@
             ],
             "link": "https://research.google/pubs/pub27898/",
             "summary": "Google 的经典分布式存储系统论文，奠定了大规模结构化数据服务的工程范式。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "data-storage-3",
@@ -584,6 +563,27 @@
             "link": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
             "summary": "高可用键值存储系统的代表作，对后来的 NoSQL 和云数据库设计影响极大。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "data-storage-4",
+            "sectionId": "data-storage",
+            "title": "Dremel: Interactive Analysis of Web-Scale Datasets",
+            "authors": [
+              "Sergey Melnik",
+              "Andrey Gubarev",
+              "Jing Jing Long",
+              "Geoffrey Romer"
+            ],
+            "venue": "VLDB",
+            "year": 2010,
+            "quality": "顶会",
+            "categories": [
+              "analytics",
+              "columnar"
+            ],
+            "link": "https://research.google/pubs/pub36632/",
+            "summary": "交互式大数据分析系统代表作，也是现代列式分析引擎思路的重要来源。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -593,27 +593,6 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "computer-vision-2",
-            "sectionId": "computer-vision",
-            "title": "End-to-End Object Detection with Transformers",
-            "authors": [
-              "Nicolas Carion",
-              "Francisco Massa",
-              "Gabriel Synnaeve",
-              "Nicolas Usunier"
-            ],
-            "venue": "ECCV",
-            "year": 2020,
-            "quality": "顶会",
-            "categories": [
-              "detection",
-              "transformer"
-            ],
-            "link": "https://arxiv.org/abs/2005.12872",
-            "summary": "DETR 把 Transformer 正式带入目标检测，后来一系列视觉 transformer 检测器都和它有关。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "computer-vision-3",
             "sectionId": "computer-vision",
@@ -633,7 +612,7 @@
             ],
             "link": "https://arxiv.org/abs/2010.11929",
             "summary": "ViT 是视觉 Transformer 主线论文，后续大量视觉基础模型都建立在这条路线之上。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "computer-vision-4",
@@ -655,6 +634,27 @@
             "link": "https://arxiv.org/abs/2103.00020",
             "summary": "CLIP 是视觉语言预训练的经典代表，也是今天多模态大模型非常重要的前序工作。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "computer-vision-5",
+            "sectionId": "computer-vision",
+            "title": "Segment Anything",
+            "authors": [
+              "Alexander Kirillov",
+              "Eric Mintun",
+              "Nikhila Ravi",
+              "Hanzi Mao"
+            ],
+            "venue": "ICCV",
+            "year": 2023,
+            "quality": "顶会",
+            "categories": [
+              "segmentation",
+              "foundation model"
+            ],
+            "link": "https://arxiv.org/abs/2304.02643",
+            "summary": "SAM 把分割推向基础模型化，是近年视觉领域最有代表性的高影响力工作之一。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -664,27 +664,6 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "llm-memory-3",
-            "sectionId": "llm-memory",
-            "title": "RETRO: Improving Language Models by Retrieving From Trillions of Tokens",
-            "authors": [
-              "Sebastian Borgeaud",
-              "Arthur Mensch",
-              "Jordan Hoffmann",
-              "Trevor Cai"
-            ],
-            "venue": "DeepMind / arXiv",
-            "year": 2022,
-            "quality": "高影响力",
-            "categories": [
-              "retrieval",
-              "language model"
-            ],
-            "link": "https://arxiv.org/abs/2112.04426",
-            "summary": "把检索做成语言模型的一等公民，是大规模检索增强建模的重要路线。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "llm-memory-4",
             "sectionId": "llm-memory",
@@ -704,7 +683,7 @@
             ],
             "link": "https://arxiv.org/abs/2310.11511",
             "summary": "近一代高质量 RAG 代表作，把检索、生成和反思机制串成一个统一流程。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "llm-memory-5",
@@ -726,6 +705,27 @@
             "link": "https://arxiv.org/abs/2306.07174",
             "summary": "把长期记忆和检索结合起来，比较贴近真正可用的记忆库系统设计。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "llm-memory-6",
+            "sectionId": "llm-memory",
+            "title": "MemoRAG: Moving towards Next-Gen RAG Via Memory-Inspired Knowledge Discovery",
+            "authors": [
+              "Rulin Shao",
+              "Yue Liu",
+              "Shuo Wang",
+              "Yichi Zhang"
+            ],
+            "venue": "arXiv",
+            "year": 2024,
+            "quality": "新近代表作",
+            "categories": [
+              "RAG",
+              "memory bank"
+            ],
+            "link": "https://arxiv.org/abs/2409.05591",
+            "summary": "更贴近“记忆库”概念的工作，适合关注长期知识积累与调用策略时轮换展示。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -735,27 +735,6 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "agents-4",
-            "sectionId": "agents",
-            "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
-            "authors": [
-              "Guanzhi Wang",
-              "Yuqi Xie",
-              "Zixiang Zhou",
-              "Yujin Tang"
-            ],
-            "venue": "arXiv",
-            "year": 2023,
-            "quality": "高影响力",
-            "categories": [
-              "embodied agent",
-              "planning"
-            ],
-            "link": "https://arxiv.org/abs/2305.16291",
-            "summary": "把自动课程学习、技能库和持续探索结合起来，是 embodied agent 的代表工作。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "agents-5",
             "sectionId": "agents",
@@ -775,7 +754,7 @@
             ],
             "link": "https://arxiv.org/abs/2308.08155",
             "summary": "多 Agent 协同框架的代表之一，实际工程里也被很多系统直接借鉴。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "agents-6",
@@ -796,6 +775,28 @@
             ],
             "link": "https://arxiv.org/abs/2405.15793",
             "summary": "软件工程 Agent 的代表性论文之一，影响力和可落地性都很强。",
+            "trackLabel": "轮换精选"
+          },
+          {
+            "id": "agents-1",
+            "sectionId": "agents",
+            "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+            "authors": [
+              "Shunyu Yao",
+              "Jeffrey Zhao",
+              "Dian Yu",
+              "Nan Du"
+            ],
+            "venue": "ICLR",
+            "year": 2023,
+            "quality": "顶会",
+            "categories": [
+              "agent",
+              "reasoning",
+              "tool use"
+            ],
+            "link": "https://arxiv.org/abs/2210.03629",
+            "summary": "Agent 方向的经典必读，把推理链和行动步骤结合起来，影响极大。",
             "trackLabel": "轮换精选"
           }
         ]
