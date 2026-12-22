@@ -1,29 +1,21 @@
 {
-  "generatedAt": "2026-12-22T11:24:36.924Z",
+  "generatedAt": "2026-12-22T19:12:08.182Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
-      "temperature": -2,
-      "weatherCode": 2,
+      "temperature": -7,
+      "weatherCode": 0,
       "windSpeed": 5
     },
     "today": {
-      "date": "2026-12-22",
-      "weatherCode": 2,
-      "description": "局部多云",
-      "max": 2,
-      "min": -11,
+      "date": "2026-12-23",
+      "weatherCode": 3,
+      "description": "阴天",
+      "max": 5,
+      "min": -8,
       "precipitationProbability": 0
     },
     "forecast": [
-      {
-        "date": "2026-12-22",
-        "weatherCode": 2,
-        "description": "局部多云",
-        "max": 2,
-        "min": -11,
-        "precipitationProbability": 0
-      },
       {
         "date": "2026-12-23",
         "weatherCode": 3,
@@ -36,15 +28,15 @@
         "date": "2026-12-24",
         "weatherCode": 3,
         "description": "阴天",
-        "max": 1,
-        "min": -5,
-        "precipitationProbability": 2
+        "max": 0,
+        "min": -6,
+        "precipitationProbability": 0
       },
       {
         "date": "2026-12-25",
-        "weatherCode": 3,
-        "description": "阴天",
-        "max": -4,
+        "weatherCode": 2,
+        "description": "局部多云",
+        "max": -3,
         "min": -11,
         "precipitationProbability": 0
       },
@@ -53,34 +45,51 @@
         "weatherCode": 0,
         "description": "晴朗",
         "max": -3,
-        "min": -14,
+        "min": -12,
+        "precipitationProbability": 0
+      },
+      {
+        "date": "2026-12-27",
+        "weatherCode": 1,
+        "description": "基本晴",
+        "max": 1,
+        "min": -13,
         "precipitationProbability": 0
       }
     ]
   },
   "classicQuote": {
-    "id": "records-historical",
-    "text": "桃李不言，下自成蹊。",
-    "source": "《史记》",
-    "author": "司马迁",
-    "note": "真正有分量的作品，本身就会替你说话。"
+    "id": "chuci-seek",
+    "text": "路漫漫其修远兮，吾将上下而求索。",
+    "source": "《离骚》",
+    "author": "屈原",
+    "note": "长期主义最难，但也最值得。"
   },
   "bookExcerpt": {
-    "id": "remembrance-madeleine",
-    "text": "那一点点浸过茶水的点心，忽然把整个旧日时光都唤醒了，仿佛往昔并未消失，只是沉在心底等待一个气味。",
-    "book": "《追忆似水年华》",
-    "author": "马塞尔·普鲁斯特"
+    "id": "border-town-river",
+    "text": "月光如银子，无处不可照及，山上篁竹在月光下变成了一片黑色，身边草丛中虫声繁密如落雨。",
+    "book": "《边城》",
+    "author": "沈从文"
   },
   "featuredPlace": {
-    "id": "202612211600",
-    "title": "七孔桥，昆明湖，颐和园，北京，中国",
+    "id": "202612221600",
+    "title": "穹顶餐厅，爱丁堡，苏格兰",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "最长之夜的金色光芒",
-    "image": "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E5%86%AC%E8%87%B3&form=hpcapt&mkt=zh-cn"
+    "summary": "披上璀璨灯饰",
+    "image": "https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E7%A9%B9%E9%A1%B6+%E7%88%B1%E4%B8%81%E5%A0%A1+%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202612221600",
+      "title": "穹顶餐厅，爱丁堡，苏格兰",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "披上璀璨灯饰",
+      "image": "https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E7%A9%B9%E9%A1%B6+%E7%88%B1%E4%B8%81%E5%A0%A1+%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202612211600",
       "title": "七孔桥，昆明湖，颐和园，北京，中国",
@@ -143,203 +152,226 @@
       "summary": "白雪与山辉",
       "image": "https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E6%B3%A2%E5%85%8B%E5%8D%A2%E5%8D%A1&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202612141600",
-      "title": "圣诞集市，拉芬纳峡谷，黑森林，德国",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "黑森林中的璀璨灯火",
-      "image": "https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E6%8B%89%E8%8A%AC%E7%BA%B3%E5%B3%A1%E8%B0%B7%E5%9C%A3%E8%AF%9E%E9%9B%86%E5%B8%82&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2026-12-22",
-    "dateLabel": "12月22日",
+    "dateKey": "2026-12-23",
+    "dateLabel": "12月23日",
     "items": [
       {
-        "year": "2022",
-        "text": "烏克蘭遊戲開發商葉若夫·沃洛迪米爾·阿納托利約維奇（英语：）在巴赫姆特戰役時被殺。俄國富豪弗拉基米爾·布丹諾夫（Vladimir Budanov）被人發現在印度拉雅加達酒店房內猝逝，兩...",
-        "link": "https://zh.wikipedia.org/wiki/2022%E5%B9%B4"
+        "year": "2018",
+        "text": "跨刻赤海峽連接刻赤半島至塔曼半島的克里米亞大橋全線通車。",
+        "link": "https://zh.wikipedia.org/wiki/2018%E5%B9%B4"
       },
       {
-        "year": "2020",
-        "text": "梅特克爾大屠殺（英语：）在埃塞俄比亞梅特克爾地區（英语：）發生，埃塞俄比亞人權委員會（英语：）報告有100人死亡。",
-        "link": "https://zh.wikipedia.org/wiki/2020%E5%B9%B4"
+        "year": "2016",
+        "text": "聯合國安全理事會通過第2334號決議，要求以色列停止改建造及擴建屯墾區、輸入以色列屯墾者、沒收土地、拆毀房屋，以及驅離巴勒斯坦人民等改變以巴兩國領土構成的手段，同時也譴責巴勒斯坦包含恐...",
+        "link": "https://zh.wikipedia.org/wiki/2016%E5%B9%B4"
       }
     ]
   },
   "news": {
     "chinaTop": [
       {
-        "title": "华盛烟花公司特别重大生产安全责任事故相关责任人被严肃查处 公安机关对37名涉案人员立案侦查 纪检监察机关严肃问责73名公职人员",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10753003.shtml",
-        "summary": "新华社长沙12月22日电#8195;记者从有关部门获悉，湖南长沙浏阳市华盛烟花制造燃放有限公司“5·4”特别重大生产安全责任事故发生后，党中央、国务院高度重视，第一时间对抢险救援、善后处置、事故调查等作出部署。经查，该事故是一起发生在群众身边的特别重大生产安全责任事故。长沙、浏阳等地方党委和政府及其...",
+        "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10753194.shtml",
+        "summary": "中新社北京12月22日电 中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。",
         "image": "",
-        "publishedAt": "2026-12-22T09:49:31.000Z",
+        "publishedAt": "2026-12-22T14:21:52.000Z",
         "source": "中新网"
       },
       {
-        "title": "3名中管干部因华盛烟花公司特别重大生产安全责任事故被问责",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752997.shtml",
-        "summary": "新华社北京12月22日电 日前，经中共中央批准，中央纪委对湖南省人大常委会党组书记、副主任吴桂英(曾任湖南省委常委、长沙市委书记)，新疆维吾尔自治区党委副书记，自治区政府党组副书记、副主席张迎春(曾任湖南省委常委，省政府党组副书记、副省长)，湖南省委常委，省政府党组副书记、副省长王道席在湖南长沙浏阳...",
-        "image": "",
-        "publishedAt": "2026-12-22T09:25:11.000Z",
+        "title": "郭永怀奖学金设立35周年 中国科学院力学所举办专题纪念活动",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10753130.shtml",
+        "summary": "中新网北京12月22日电 (记者 孙自法)以“两弹一星”元勋郭永怀命名的奖学金2026年迎来设立35周年，中国科学院力学研究所(力学所)12月22日下午在北京举办专题纪念活动，以献花、主题报告和座谈交流的形式，缅怀郭永怀、李佩夫妇，纪念并回顾郭永怀奖学金设立35周年的历程。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261222/c6bfdaae-11c8-4f2b-b4ef-05e752949fbd_zsite.jpeg",
+        "publishedAt": "2026-12-22T14:12:35.000Z",
         "source": "中新网"
       },
       {
-        "title": "军营观察丨一场巡回报告的“磁场效应”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752983.shtml",
-        "summary": "今年，中央军委政治工作部组织“强军胜战·奋斗有我”巡回报告，走进多个部队单位和军队院校。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/22/3fb40dabcbc14bbba561f3c20a124250.jpg",
-        "publishedAt": "2026-12-22T08:58:14.000Z",
+        "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10753193.shtml",
+        "summary": "新华社北京12月22日电#8195;中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。",
+        "image": "",
+        "publishedAt": "2026-12-22T14:07:19.000Z",
         "source": "中新网"
       },
       {
-        "title": "我国商业雷达遥感卫星取得技术新突破",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752982.shtml",
-        "summary": "近日，我国两颗雷达遥感卫星——天仪51、52星完成多轮在轨观测验证，在高频次地表形变商业遥感观测技术方面取得新突破。",
+        "title": "宁夏立法将草种纳入统一管理 筑牢生态与畜牧安全根基",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10753182.shtml",
+        "summary": "中新网银川12月22日电(记者 于晶)12月22日，记者从宁夏官方获悉，《宁夏回族自治区种子条例》经自治区人大常委会会议表决通过，将于2027年1月1日起施行。条例首次把草种与农作物、林木种子置于同等管理地位，宁夏由此成为全国第三个实现草种一体化法治管理的省区，为乡土草种质资源保护、草种业创新发展提...",
         "image": "",
-        "publishedAt": "2026-12-22T08:56:48.000Z",
+        "publishedAt": "2026-12-22T14:06:13.000Z",
         "source": "中新网"
       },
       {
-        "title": "江苏凤凰出版传媒股份有限公司原副总经理刘健屏接受审查调查",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752958.shtml",
-        "summary": "中新网12月22日电 据江苏省纪委监委消息：江苏凤凰出版传媒股份有限公司原副总经理刘健屏涉嫌严重违纪违法，主动投案，目前正接受江苏省纪委监委纪律审查和监察调查。",
+        "title": "中国国家航天局将担任2027年金砖国家航天领域主席机构",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10753165.shtml",
+        "summary": "中新社北京12月22日电 据中国国家航天局22日消息，金砖国家航天机构合作会议12月21日以视频方式召开。会上，印度、巴西、中国和俄罗斯展示了利用空间应用技术应对洪水、山火等自然灾害的管理能力，并举行了航天领域主席机构交接仪式。2027年，中国国家航天局将担任轮值主席机构。",
         "image": "",
-        "publishedAt": "2026-12-22T08:19:09.000Z",
+        "publishedAt": "2026-12-22T14:02:19.000Z",
         "source": "中新网"
       }
     ],
     "chinaSociety": [
       {
-        "title": "年底了，敬自己一杯",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-22/10753014.shtml",
-        "summary": "距离2027年仅剩10天",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/22/bd05c90dd6bb40aaac0a7772651c2472.png",
-        "publishedAt": "2026-12-22T10:50:19.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "冷上加冷！年末寒潮即将登场 全国降温进程图看你家何时降温最猛",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-22/10753013.shtml",
-        "summary": "中国天气网讯 在经历了两轮低温雨雪冰冻过程后，眼下，中东部大部气温有所回升。不过，新一轮寒潮过程正蓄势待发。明天(12月23日)起至26日，寒潮将影响我国大部地区，带来大风降温和雨雪天气，北方多地最高气温将再创下半年来新低。中国天气网推出全国降温进程图，看这轮年末寒潮将如何推进，各地何时降温最猛。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/22/1082a65c332e4b5ba0e38020b7afce56.gif",
-        "publishedAt": "2026-12-22T10:41:08.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "广西桂林启动中医药传承创新文化节",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752993.shtml",
-        "summary": "中新网桂林12月22日电(杨宗盛 詹金容)广西桂林市中医药传承创新文化节22日在桂林市中医医院城北院区门诊大厅启幕。活动集学术传承、医校合作、基层帮扶与惠民体验于一体。桂林市政协主席罗试坚宣布文化节启幕。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261222/88db914d-f54b-43e4-99cc-9d18380c1bb9_zsite.jpg",
-        "publishedAt": "2026-12-22T10:21:19.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "从子弹库帛书到圆明园石柱，近400件（套）回归文物讲述“回家”之路",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-22/10753004.shtml",
-        "summary": "12月22日，近400件(套)回归文物亮相中国国家博物馆“万里同归——新时代文物追索返还成果展”。它们曾有一个共同的身份——流失文物，也有一段共同的终点——家。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/22/edf4f32580fa433ea6799a6d0c953696.jpg",
-        "publishedAt": "2026-12-22T10:09:22.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "湖南长沙浏阳市华盛烟花制造燃放有限公司“5·4”特别重大爆炸事故调查报告公布",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752984.shtml",
-        "summary": "新华社北京12月22日电#8195;2026年5月4日16时42分12秒，湖南省长沙市浏阳市华盛烟花制造燃放有限公司发生爆炸事故，造成38人死亡、62人受伤，直接经济损失8560.98万元。日前，国务院常务会议审议通过了湖南长沙浏阳市华盛烟花制造燃放有限公司“5·4”特别重大爆炸事故调查报告。经国务...",
+        "title": "我是家乡代言人丨李秋玩：花甲“拍客”日更古城故事",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-22/10753218.shtml",
+        "summary": "清晨的正定南城门下，67岁的李秋玩架起手机。镜头里，古城墙、广惠寺华塔和来往行人一同入画。“每天早晨我都要到南门这儿来拍一段。” 他说。李秋玩是土生土长的正定南楼村人，当过8年记者。如今，他用短视频讲家乡。记者随他走访，从南城门到隆兴寺，从古塔到街角的口袋公园，一路记录这座古城的前世与日常。",
         "image": "",
-        "publishedAt": "2026-12-22T09:07:06.000Z",
+        "publishedAt": "2026-12-22T15:58:32.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "一颗苹果的4600公里",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-22/10753217.shtml",
+        "summary": "“准备把两箱苹果分给一年级的小朋友们！”12月16日，在杭州绿城育华学校的操场上，面对眼前一箱箱摞得高高的苹果，陈曼婷已经想好了要和谁分享这份丰收的喜悦。",
+        "image": "",
+        "publishedAt": "2026-12-22T15:51:28.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "雪线南压 12月中旬两轮雨雪冰冻天气有何特点",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-22/10753216.shtml",
+        "summary": "12月中旬，我国经历了两轮雨雪冰冻天气。这两轮天气过程有哪些特点？影响有多大？下面来看气象分析。",
+        "image": "",
+        "publishedAt": "2026-12-22T15:48:25.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "各地“特色活动+多彩民俗”喜迎冬至 古老节气更有“烟火气”",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-22/10753215.shtml",
+        "summary": "央视网消息：12月22日是二十四节气中的第二十二个节气——冬至。这一天，太阳直射南回归线，北半球白昼最短、日影最长。《月令七十二候集解》中记载：“冬至，十一月中。终藏之气至此而极也。”古人认为，冬至阴极阳生，所谓冬至“一阳生”。",
+        "image": "",
+        "publishedAt": "2026-12-22T15:39:27.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "【国际3分钟】入境游为什么这么火？政策降门槛、产业强供给、文化留人心",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-22/10753209.shtml",
+        "summary": "簪花汉服、茶馆闲坐，老外如今来中国玩的是“地道”。今年上半年入境外国人2291.4万人次，同比增长20.4%。入境游为何如此火爆？一起破译政策、产业、文化背后的密码。",
+        "image": "",
+        "publishedAt": "2026-12-22T15:17:49.000Z",
         "source": "中新网"
       }
     ],
     "chinaFinance": [
       {
-        "title": "日本民众正为所谓“良性循环”买单",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753017.shtml",
-        "summary": "“打心底里觉得，不想再缴纳哪怕一分钱的税了。”",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/22/7a99d9ca522049368c27074c9f9fffef.jpg",
-        "publishedAt": "2026-12-22T11:03:26.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "《特种设备安全与节能事业发展“十五五”规划》发布",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753012.shtml",
-        "summary": "记者今天了解到，市场监管总局近日印发《特种设备安全与节能事业发展“十五五”规划》。《规划》提出，到2030年，特种设备安全治理体系更加完善，安全治理能力和节能降碳水平不断提高，监管效能全面增强，特种设备死亡率控制在0.06人/万台以下，特种设备本质安全进一步提升。特种设备新质生产力发展取得明显成效，...",
+        "title": "治沟兴城补短板 强县富民增后劲——延安市城乡建设展现新面貌",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753219.shtml",
+        "summary": "冬日的延安，延河上浮着一层薄雾。12月7日中午，宝塔区南市街道高家原则村，村民曹芝清把晒了一上午的被褥抱回屋。院门外，新硬化的水泥路顺着沟道往上走，快递车停在巷口，喇叭响了两声。曹芝清说：“过去我们挑水上山、出门爬坡、雨天蹚泥。现在门前的路好了，快递送到家门口，日子踏实多了。”",
         "image": "",
-        "publishedAt": "2026-12-22T10:35:40.000Z",
+        "publishedAt": "2026-12-22T16:06:35.000Z",
         "source": "中新网"
       },
       {
-        "title": "国家发展改革委有关负责同志就《关于完善民营企业参与国家重大项目建设长效机制的实施方案》答记者问",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753005.shtml",
-        "summary": "近日，经国务院同意，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局等八部门联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》(发改投资〔2026〕1766号，以下简称《实施方案》)。国家发展改革委有关负责同志就《实施方案》相关问题回...",
+        "title": "我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753214.shtml",
+        "summary": "央视网消息：记者12月22日从国家邮政局了解到，截至21日，今年我国快递业务量已突破2000亿件，超过2025年全年的业务量1989.5亿件，创历史新高。",
         "image": "",
-        "publishedAt": "2026-12-22T10:29:13.000Z",
+        "publishedAt": "2026-12-22T15:36:33.000Z",
         "source": "中新网"
       },
       {
-        "title": "架起豫品产销直通桥 河南举办双节产销对接活动",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-22/10752996.shtml",
-        "summary": "中新网郑州12月22日电 (记者 刘鹏)22日，“助消费 惠民生”河南省2026年双节产销对接活动在郑州举行，活动紧扣元旦、春节双节将至的消费节点，以公益帮扶、产销对接、惠民利民、品牌赋能为核心，为河南特色产品搭建起从田间地头直达千家万户的产销桥梁。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261222/fc7d2526-abb1-4b3b-a845-674e882bab42_zsite.jpg",
-        "publishedAt": "2026-12-22T10:26:13.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "北京亦庄打造创新文化之城 规划到2030年文化产业规模突破1000亿元",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-22/10752994.shtml",
-        "summary": "中新网北京12月22日电 (记者 杜燕)北京经济技术开发区(简称“北京经开区”，又称“北京亦庄”)22日介绍，“十五五”期间，北京经开区将围绕建设国际一流高端产业综合新城，以五个“区”为目标抓手，统筹推进文明培育、创新文化弘扬、公共文化服务提质、文化产业升级和工业科技旅游发展。到2030年，全区文化...",
+        "title": "宁夏公布城市全域数字化转型标杆培育清单 15个场景入选",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753188.shtml",
+        "summary": "中新网银川12月22日电 (记者 于晶)12月22日，记者从宁夏回族自治区数据局获悉，宁夏2026年城市全域数字化转型标杆场景培育清单正式出炉，经专家评审，15个示范场景从46个申报项目中选出，纳入重点培育推广范围。",
         "image": "",
-        "publishedAt": "2026-12-22T10:24:09.000Z",
+        "publishedAt": "2026-12-22T14:22:28.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "标准共建破除壁垒 长三角标准化协同赋能一体化与对外开放",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753137.shtml",
+        "summary": "中新网上海12月22日电 (记者 许婧)记者从22日在上海召开的长三角一体化标准化工作会议获悉，长三角标准化协同体系建设稳步推进，多项成果落地见效。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261222/0ca92dbc-a7be-456a-a685-39e08ca97f0a_zsite.jpg",
+        "publishedAt": "2026-12-22T14:20:08.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "浙江“Z世代”新农人：用草莓IP重塑农业产业链",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-22/10753138.shtml",
+        "summary": "中新网嘉兴12月22日电 (王潇婧 毛佳仪)“我不是回到过去，而是把在城里学会的能力，带回乡村。”“Z世代”青年孙含，是浙江省嘉兴市嘉善县知联会会员、“桃喜莓莓”创始人。她的创业故事，从一颗草莓开始，却远不止于一颗草莓。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261222/d1618c43-770a-4923-b1c3-dee41b079fbd_zsite.jpg",
+        "publishedAt": "2026-12-22T14:18:34.000Z",
         "source": "中新网"
       }
     ],
     "worldTop": [
       {
-        "title": "India bans foreigners from joining anti-government protests",
-        "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-        "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
-        "publishedAt": "2026-12-22T07:46:08.000Z",
+        "title": "Six members of Maradona's medical team guilty of contributing to his death",
+        "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+        "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+        "publishedAt": "2026-12-22T17:58:06.000Z",
         "source": "BBC"
       },
       {
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+        "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-22T15:18:27.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "China and EU criticise US move to restrict AI chip exports",
         "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+        "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-        "publishedAt": "2026-12-22T06:54:51.000Z",
+        "publishedAt": "2026-12-22T14:38:28.000Z",
         "source": "BBC"
       },
       {
-        "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-        "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-        "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
-        "publishedAt": "2026-12-22T06:00:17.000Z",
+        "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+        "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+        "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+        "publishedAt": "2026-12-22T14:07:48.000Z",
         "source": "BBC"
       },
       {
-        "title": "PETA asks NORAD to ditch reindeer from tracker",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNjhOMWw4Z0dRY2pXTEV0VVUyNnZWRFluVDJaWHM0NHE4Q2RGaERlZ1BkcTZfdEZnTjUwMjdyb0xrd2lsRmwxbHBzX0E5a1poRm1JMXVNTFJ1NFY1QXg0X1d4a2lXUHJGcTVnM1VMMXZVNnVCTnZxZmtsNkZtbEttcFRqN0VQQQ?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-22T00:07:00.000Z",
-        "source": "CNN"
-      },
-      {
-        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-        "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-        "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
-        "publishedAt": "2026-12-21T22:44:35.000Z",
+        "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+        "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
+        "publishedAt": "2026-12-22T12:57:35.000Z",
         "source": "BBC"
       }
     ],
     "worldBusiness": [
+      {
+        "title": "Festive 1p supermarket veg sale causes farmer fury",
+        "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+        "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
+        "publishedAt": "2026-12-22T15:02:11.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "China and EU criticise US move to restrict AI chip exports",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+        "publishedAt": "2026-12-22T14:38:28.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Americans have a secret shopping weapon: AI agents",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5clNaWTRZREdOcndOMmFNR0xkVHdld3U2SnFUU1RjbUJiZ3lheVY0Z3R2OXRBS05hMXlYUWJxUlJ0dEJQTGZ3N1gwcWRRQlhXbGhmNnFwbXlWMVRVVHVfTUZfVnk5c0d5WFMtRFFlSTROUQ?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-12-22T12:00:20.000Z",
+        "source": "CNN"
+      },
+      {
+        "title": "Roblox sued for 'empty promises' over child safety",
+        "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+        "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+        "publishedAt": "2026-12-22T11:56:42.000Z",
+        "source": "BBC"
+      },
       {
         "title": "UK government borrows less than expected in November",
         "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
@@ -347,41 +379,25 @@
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
         "publishedAt": "2026-12-22T10:32:49.000Z",
         "source": "BBC"
-      },
-      {
-        "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-        "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-        "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
-        "publishedAt": "2026-12-22T10:12:07.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "A very human problem is supercharging AI cyberattacks",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oaEV0dlpGOE91UE16aGxMcDRzaVJhc3ZQRHp1cEhMV2Fyem04bENhTFJEQ3ZwdUpUdDViLW03VmUwYlR2eUxfSDJXRmxkV3BHVWJEWElmeG5PYXowVWx5SGZ5NEFNSmhPVFJsRXF5ajJ6OXhmU2ptQmh1amVqbG8?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-22T10:00:21.000Z",
-        "source": "CNN"
-      },
-      {
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-        "publishedAt": "2026-12-22T06:54:51.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "US passes bill to ban prediction market bets on death and war",
-        "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-        "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
-        "publishedAt": "2026-12-22T02:55:57.000Z",
-        "source": "BBC"
       }
     ],
     "worldTech": [
+      {
+        "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+        "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+        "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5017/live/78493790-fe02-11f1-8035-77e944f4cbcf.jpg",
+        "publishedAt": "2026-12-22T17:21:29.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+        "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+        "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+        "publishedAt": "2026-12-22T11:56:42.000Z",
+        "source": "BBC"
+      },
       {
         "title": "‘Artificial’ is the scariest movie of the year — and it’s real",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObTBCdnlIcnNFRGdpZjRTZGdzbmNnZUxTcmU2T2gxM0JnbGRTMnpIVnlNRzhCR2Y5ZVdsSm02bFRzUG4yVGw1RTR3d1ItRVRmZ05oYkxoOEJBc1VPa2gzd2tWZktjOFdpTnp5b3FsaWNoU1hjdzFJM1VWcE9fTjdrY0Vn?oc=5",
@@ -405,105 +421,89 @@
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
         "publishedAt": "2026-12-21T22:46:57.000Z",
         "source": "BBC"
-      },
-      {
-        "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-        "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-        "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
-        "publishedAt": "2026-12-21T20:46:23.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "China vows measures against US laws to restrict AI chip exports",
-        "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-        "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-        "publishedAt": "2026-12-21T15:54:41.000Z",
-        "source": "BBC"
       }
     ],
     "domestic": [
       {
-        "title": "华盛烟花公司特别重大生产安全责任事故相关责任人被严肃查处 公安机关对37名涉案人员立案侦查 纪检监察机关严肃问责73名公职人员",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10753003.shtml",
-        "summary": "新华社长沙12月22日电#8195;记者从有关部门获悉，湖南长沙浏阳市华盛烟花制造燃放有限公司“5·4”特别重大生产安全责任事故发生后，党中央、国务院高度重视，第一时间对抢险救援、善后处置、事故调查等作出部署。经查，该事故是一起发生在群众身边的特别重大生产安全责任事故。长沙、浏阳等地方党委和政府及其...",
+        "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10753194.shtml",
+        "summary": "中新社北京12月22日电 中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。",
         "image": "",
-        "publishedAt": "2026-12-22T09:49:31.000Z",
+        "publishedAt": "2026-12-22T14:21:52.000Z",
         "source": "中新网"
       },
       {
-        "title": "3名中管干部因华盛烟花公司特别重大生产安全责任事故被问责",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752997.shtml",
-        "summary": "新华社北京12月22日电 日前，经中共中央批准，中央纪委对湖南省人大常委会党组书记、副主任吴桂英(曾任湖南省委常委、长沙市委书记)，新疆维吾尔自治区党委副书记，自治区政府党组副书记、副主席张迎春(曾任湖南省委常委，省政府党组副书记、副省长)，湖南省委常委，省政府党组副书记、副省长王道席在湖南长沙浏阳...",
-        "image": "",
-        "publishedAt": "2026-12-22T09:25:11.000Z",
+        "title": "郭永怀奖学金设立35周年 中国科学院力学所举办专题纪念活动",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10753130.shtml",
+        "summary": "中新网北京12月22日电 (记者 孙自法)以“两弹一星”元勋郭永怀命名的奖学金2026年迎来设立35周年，中国科学院力学研究所(力学所)12月22日下午在北京举办专题纪念活动，以献花、主题报告和座谈交流的形式，缅怀郭永怀、李佩夫妇，纪念并回顾郭永怀奖学金设立35周年的历程。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261222/c6bfdaae-11c8-4f2b-b4ef-05e752949fbd_zsite.jpeg",
+        "publishedAt": "2026-12-22T14:12:35.000Z",
         "source": "中新网"
       },
       {
-        "title": "军营观察丨一场巡回报告的“磁场效应”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752983.shtml",
-        "summary": "今年，中央军委政治工作部组织“强军胜战·奋斗有我”巡回报告，走进多个部队单位和军队院校。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/22/3fb40dabcbc14bbba561f3c20a124250.jpg",
-        "publishedAt": "2026-12-22T08:58:14.000Z",
+        "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10753193.shtml",
+        "summary": "新华社北京12月22日电#8195;中共中央政治局委员、外交部长王毅22日应约同欧盟外交与安全政策高级代表卡拉斯通电话。",
+        "image": "",
+        "publishedAt": "2026-12-22T14:07:19.000Z",
         "source": "中新网"
       },
       {
-        "title": "我国商业雷达遥感卫星取得技术新突破",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752982.shtml",
-        "summary": "近日，我国两颗雷达遥感卫星——天仪51、52星完成多轮在轨观测验证，在高频次地表形变商业遥感观测技术方面取得新突破。",
+        "title": "宁夏立法将草种纳入统一管理 筑牢生态与畜牧安全根基",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10753182.shtml",
+        "summary": "中新网银川12月22日电(记者 于晶)12月22日，记者从宁夏官方获悉，《宁夏回族自治区种子条例》经自治区人大常委会会议表决通过，将于2027年1月1日起施行。条例首次把草种与农作物、林木种子置于同等管理地位，宁夏由此成为全国第三个实现草种一体化法治管理的省区，为乡土草种质资源保护、草种业创新发展提...",
         "image": "",
-        "publishedAt": "2026-12-22T08:56:48.000Z",
+        "publishedAt": "2026-12-22T14:06:13.000Z",
         "source": "中新网"
       },
       {
-        "title": "江苏凤凰出版传媒股份有限公司原副总经理刘健屏接受审查调查",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752958.shtml",
-        "summary": "中新网12月22日电 据江苏省纪委监委消息：江苏凤凰出版传媒股份有限公司原副总经理刘健屏涉嫌严重违纪违法，主动投案，目前正接受江苏省纪委监委纪律审查和监察调查。",
+        "title": "中国国家航天局将担任2027年金砖国家航天领域主席机构",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10753165.shtml",
+        "summary": "中新社北京12月22日电 据中国国家航天局22日消息，金砖国家航天机构合作会议12月21日以视频方式召开。会上，印度、巴西、中国和俄罗斯展示了利用空间应用技术应对洪水、山火等自然灾害的管理能力，并举行了航天领域主席机构交接仪式。2027年，中国国家航天局将担任轮值主席机构。",
         "image": "",
-        "publishedAt": "2026-12-22T08:19:09.000Z",
+        "publishedAt": "2026-12-22T14:02:19.000Z",
         "source": "中新网"
       }
     ],
     "international": [
       {
-        "title": "India bans foreigners from joining anti-government protests",
-        "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-        "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
-        "publishedAt": "2026-12-22T07:46:08.000Z",
+        "title": "Six members of Maradona's medical team guilty of contributing to his death",
+        "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+        "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+        "publishedAt": "2026-12-22T17:58:06.000Z",
         "source": "BBC"
       },
       {
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+        "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-22T15:18:27.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "China and EU criticise US move to restrict AI chip exports",
         "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+        "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-        "publishedAt": "2026-12-22T06:54:51.000Z",
+        "publishedAt": "2026-12-22T14:38:28.000Z",
         "source": "BBC"
       },
       {
-        "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-        "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-        "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg",
-        "publishedAt": "2026-12-22T06:00:17.000Z",
+        "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+        "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+        "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+        "publishedAt": "2026-12-22T14:07:48.000Z",
         "source": "BBC"
       },
       {
-        "title": "PETA asks NORAD to ditch reindeer from tracker",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNjhOMWw4Z0dRY2pXTEV0VVUyNnZWRFluVDJaWHM0NHE4Q2RGaERlZ1BkcTZfdEZnTjUwMjdyb0xrd2lsRmwxbHBzX0E5a1poRm1JMXVNTFJ1NFY1QXg0X1d4a2lXUHJGcTVnM1VMMXZVNnVCTnZxZmtsNkZtbEttcFRqN0VQQQ?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-22T00:07:00.000Z",
-        "source": "CNN"
-      },
-      {
-        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-        "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-        "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
-        "publishedAt": "2026-12-21T22:44:35.000Z",
+        "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+        "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
+        "publishedAt": "2026-12-22T12:57:35.000Z",
         "source": "BBC"
       }
     ],
@@ -514,7 +514,7 @@
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2026-12-22",
+    "rotationLabel": "Curated Rotation · 2026-12-23",
     "sections": [
       {
         "id": "data-storage",
@@ -522,27 +522,6 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "data-storage-3",
-            "sectionId": "data-storage",
-            "title": "Dynamo: Amazon's Highly Available Key-value Store",
-            "authors": [
-              "Giuseppe DeCandia",
-              "Deniz Hastorun",
-              "Madan Jampani",
-              "Gunavardhan Kakulapati"
-            ],
-            "venue": "SOSP",
-            "year": 2007,
-            "quality": "顶会",
-            "categories": [
-              "key-value",
-              "distributed systems"
-            ],
-            "link": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
-            "summary": "高可用键值存储系统的代表作，对后来的 NoSQL 和云数据库设计影响极大。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "data-storage-4",
             "sectionId": "data-storage",
@@ -562,7 +541,7 @@
             ],
             "link": "https://research.google/pubs/pub36632/",
             "summary": "交互式大数据分析系统代表作，也是现代列式分析引擎思路的重要来源。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "data-storage-5",
@@ -583,6 +562,27 @@
             "link": "https://arxiv.org/abs/2401.08281",
             "summary": "向量检索领域最常用的基础库之一，理解它有助于把握向量数据库背后的核心算法。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "data-storage-6",
+            "sectionId": "data-storage",
+            "title": "DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node",
+            "authors": [
+              "Neelesh Gupta",
+              "Leland Willard",
+              "Xiangyao Yu",
+              "Yuri N."
+            ],
+            "venue": "NeurIPS",
+            "year": 2019,
+            "quality": "高影响力",
+            "categories": [
+              "vector search",
+              "ANN"
+            ],
+            "link": "https://papers.nips.cc/paper_files/paper/2019/hash/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Abstract.html",
+            "summary": "大规模向量检索的代表性工作，兼顾磁盘索引、精度和吞吐，工程价值非常高。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -592,27 +592,6 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "computer-vision-4",
-            "sectionId": "computer-vision",
-            "title": "Learning Transferable Visual Models From Natural Language Supervision",
-            "authors": [
-              "Alec Radford",
-              "Jong Wook Kim",
-              "Chris Hallacy",
-              "Aditya Ramesh"
-            ],
-            "venue": "ICML",
-            "year": 2021,
-            "quality": "顶会",
-            "categories": [
-              "vision-language",
-              "foundation model"
-            ],
-            "link": "https://arxiv.org/abs/2103.00020",
-            "summary": "CLIP 是视觉语言预训练的经典代表，也是今天多模态大模型非常重要的前序工作。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "computer-vision-5",
             "sectionId": "computer-vision",
@@ -632,7 +611,7 @@
             ],
             "link": "https://arxiv.org/abs/2304.02643",
             "summary": "SAM 把分割推向基础模型化，是近年视觉领域最有代表性的高影响力工作之一。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "computer-vision-6",
@@ -654,6 +633,27 @@
             "link": "https://arxiv.org/abs/2304.07193",
             "summary": "近年非常强的视觉表示学习工作，实际应用和迁移能力都很突出。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "computer-vision-1",
+            "sectionId": "computer-vision",
+            "title": "Deep Residual Learning for Image Recognition",
+            "authors": [
+              "Kaiming He",
+              "Xiangyu Zhang",
+              "Shaoqing Ren",
+              "Jian Sun"
+            ],
+            "venue": "CVPR",
+            "year": 2016,
+            "quality": "顶会",
+            "categories": [
+              "image recognition",
+              "backbone"
+            ],
+            "link": "https://arxiv.org/abs/1512.03385",
+            "summary": "ResNet 是现代视觉 backbone 的里程碑，理解它基本等于理解深层网络训练的拐点。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -663,27 +663,6 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "llm-memory-5",
-            "sectionId": "llm-memory",
-            "title": "LongMem: Scaling Language Model Context with Memory-Augmented Retrieval",
-            "authors": [
-              "Zeqiu Wu",
-              "Yizhong Wang",
-              "Jiacheng Liu",
-              "Yelong Shen"
-            ],
-            "venue": "ACL Findings",
-            "year": 2024,
-            "quality": "新近代表作",
-            "categories": [
-              "memory",
-              "long context"
-            ],
-            "link": "https://arxiv.org/abs/2306.07174",
-            "summary": "把长期记忆和检索结合起来，比较贴近真正可用的记忆库系统设计。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "llm-memory-6",
             "sectionId": "llm-memory",
@@ -703,7 +682,7 @@
             ],
             "link": "https://arxiv.org/abs/2409.05591",
             "summary": "更贴近“记忆库”概念的工作，适合关注长期知识积累与调用策略时轮换展示。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "llm-memory-1",
@@ -725,6 +704,27 @@
             "link": "https://arxiv.org/abs/2005.11401",
             "summary": "RAG 的奠基论文，今天绝大多数知识增强问答、企业知识库方案都能追溯到这篇。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "llm-memory-2",
+            "sectionId": "llm-memory",
+            "title": "Memorizing Transformers",
+            "authors": [
+              "Yuhuai Wu",
+              "Markus N. Rabe",
+              "DeLesley Hutchins",
+              "Christian Szegedy"
+            ],
+            "venue": "ICLR",
+            "year": 2022,
+            "quality": "顶会",
+            "categories": [
+              "memory",
+              "long context"
+            ],
+            "link": "https://arxiv.org/abs/2203.08913",
+            "summary": "将外部记忆机制引入 Transformer，是长期记忆和可扩展上下文方向的重要代表作。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -734,27 +734,6 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "agents-6",
-            "sectionId": "agents",
-            "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
-            "authors": [
-              "John Yang",
-              "Carlos E. Jimenez",
-              "Alexander Wettig",
-              "Karthik Narasimhan"
-            ],
-            "venue": "ICLR",
-            "year": 2025,
-            "quality": "新近代表作",
-            "categories": [
-              "software agent",
-              "benchmark"
-            ],
-            "link": "https://arxiv.org/abs/2405.15793",
-            "summary": "软件工程 Agent 的代表性论文之一，影响力和可落地性都很强。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "agents-1",
             "sectionId": "agents",
@@ -775,7 +754,7 @@
             ],
             "link": "https://arxiv.org/abs/2210.03629",
             "summary": "Agent 方向的经典必读，把推理链和行动步骤结合起来，影响极大。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "agents-2",
@@ -796,6 +775,27 @@
             ],
             "link": "https://arxiv.org/abs/2302.04761",
             "summary": "工具调用主线论文之一，今天很多 function calling 和 agent tool use 都能和它对上脉络。",
+            "trackLabel": "轮换精选"
+          },
+          {
+            "id": "agents-3",
+            "sectionId": "agents",
+            "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+            "authors": [
+              "Joon Sung Park",
+              "Joseph O'Brien",
+              "Carrie Cai",
+              "Meredith Ringel Morris"
+            ],
+            "venue": "UIST",
+            "year": 2023,
+            "quality": "顶会",
+            "categories": [
+              "agent society",
+              "memory"
+            ],
+            "link": "https://arxiv.org/abs/2304.03442",
+            "summary": "Agent 社会模拟的代表作，对长期记忆、规划和多主体交互都有直接启发。",
             "trackLabel": "轮换精选"
           }
         ]
