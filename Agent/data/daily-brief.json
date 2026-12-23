@@ -1,34 +1,26 @@
 {
-  "generatedAt": "2026-12-23T11:22:30.091Z",
+  "generatedAt": "2026-12-23T18:56:29.139Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
-      "temperature": -1,
-      "weatherCode": 1,
-      "windSpeed": 1
+      "temperature": -5,
+      "weatherCode": 3,
+      "windSpeed": 2
     },
     "today": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "weatherCode": 3,
       "description": "阴天",
-      "max": 4,
-      "min": -7,
+      "max": 1,
+      "min": -5,
       "precipitationProbability": 0
     },
     "forecast": [
       {
-        "date": "2026-12-23",
-        "weatherCode": 3,
-        "description": "阴天",
-        "max": 4,
-        "min": -7,
-        "precipitationProbability": 0
-      },
-      {
         "date": "2026-12-24",
         "weatherCode": 3,
         "description": "阴天",
-        "max": 0,
+        "max": 1,
         "min": -5,
         "precipitationProbability": 0
       },
@@ -36,7 +28,7 @@
         "date": "2026-12-25",
         "weatherCode": 2,
         "description": "局部多云",
-        "max": -3,
+        "max": -1,
         "min": -10,
         "precipitationProbability": 0
       },
@@ -50,37 +42,54 @@
       },
       {
         "date": "2026-12-27",
-        "weatherCode": 1,
-        "description": "基本晴",
-        "max": 0,
+        "weatherCode": 0,
+        "description": "晴朗",
+        "max": -1,
         "min": -12,
+        "precipitationProbability": 0
+      },
+      {
+        "date": "2026-12-28",
+        "weatherCode": 0,
+        "description": "晴朗",
+        "max": 4,
+        "min": -8,
         "precipitationProbability": 0
       }
     ]
   },
   "classicQuote": {
-    "id": "chuci-seek",
-    "text": "路漫漫其修远兮，吾将上下而求索。",
-    "source": "《离骚》",
-    "author": "屈原",
-    "note": "长期主义最难，但也最值得。"
+    "id": "analects-learning",
+    "text": "学而不思则罔，思而不学则殆。",
+    "source": "《论语》",
+    "author": "孔子",
+    "note": "提醒自己既要输入，也要沉淀，不要只忙不想。"
   },
   "bookExcerpt": {
-    "id": "border-town-river",
-    "text": "月光如银子，无处不可照及，山上篁竹在月光下变成了一片黑色，身边草丛中虫声繁密如落雨。",
-    "book": "《边城》",
-    "author": "沈从文"
+    "id": "fortress-besieged-night",
+    "text": "夜仿佛纸浸了油，变成半透明体；它给太阳拥抱住了，分不出身来，也许是给太阳溶了，所以夕照晚霞隐褪后的夜色也带着酡红。",
+    "book": "《围城》",
+    "author": "钱钟书"
   },
   "featuredPlace": {
-    "id": "202612221600",
-    "title": "穹顶餐厅，爱丁堡，苏格兰",
+    "id": "202612231600",
+    "title": "圣诞集市上的雪花球，萨尔茨堡，奥地利",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "披上璀璨灯饰",
-    "image": "https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E7%A9%B9%E9%A1%B6+%E7%88%B1%E4%B8%81%E5%A0%A1+%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn"
+    "summary": "圣诞节前夜",
+    "image": "https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E5%B9%B3%E5%AE%89%E5%A4%9C&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202612231600",
+      "title": "圣诞集市上的雪花球，萨尔茨堡，奥地利",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "圣诞节前夜",
+      "image": "https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E5%B9%B3%E5%AE%89%E5%A4%9C&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202612221600",
       "title": "穹顶餐厅，爱丁堡，苏格兰",
@@ -143,191 +152,182 @@
       "summary": "沿途皆是风景",
       "image": "https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E6%97%A5%E6%9C%AC%E5%8F%AA%E8%A7%81%E7%BA%BF&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202612151600",
-      "title": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "白雪与山辉",
-      "image": "https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E6%B3%A2%E5%85%8B%E5%8D%A2%E5%8D%A1&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2026-12-23",
-    "dateLabel": "12月23日",
+    "dateKey": "2026-12-24",
+    "dateLabel": "12月24日",
     "items": [
       {
-        "year": "2018",
-        "text": "跨刻赤海峽連接刻赤半島至塔曼半島的克里米亞大橋全線通車。",
-        "link": "https://zh.wikipedia.org/wiki/2018%E5%B9%B4"
+        "year": "2021",
+        "text": "韓國總統文在寅宣布將特赦因崔順實事件而被大韓民國國會通過彈劾的前總統朴槿惠。",
+        "link": "https://zh.wikipedia.org/wiki/2021%E5%B9%B4"
       },
       {
-        "year": "2016",
-        "text": "聯合國安全理事會通過第2334號決議，要求以色列停止改建造及擴建屯墾區、輸入以色列屯墾者、沒收土地、拆毀房屋，以及驅離巴勒斯坦人民等改變以巴兩國領土構成的手段，同時也譴責巴勒斯坦包含恐...",
-        "link": "https://zh.wikipedia.org/wiki/2016%E5%B9%B4"
+        "year": "2021",
+        "text": "美國總統喬·拜登簽署《防止強迫維吾爾人勞動法》，禁止所有來自新疆的產品進口，除非能明確證明與強迫勞動無關。",
+        "link": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F"
       }
     ]
   },
   "news": {
     "chinaTop": [
       {
-        "title": "青海：数量、质量、生态“三位一体”严守耕地保护红线",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753658.shtml",
-        "summary": "中新网西宁12月23日电(李隽)23日，记者从青海省自然资源厅获悉，“十五五”时期，该省将坚持耕地数量、质量、生态“三位一体”保护，牢牢守住838.70万亩耕地保有量、737.11万亩永久基本农田保护面积。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/508b707c-5693-4ff5-b0aa-1df756a626a5_zsite.jpg",
-        "publishedAt": "2026-12-23T11:17:56.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "习近平主席重要讲话凝聚香港各界奋进力量",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753612.shtml",
-        "summary": "新华社香港12月22日电 题：落实好五年规划 开创高质量发展新局面——习近平主席重要讲话凝聚香港各界奋进力量",
+        "title": "中国发起并举办首次余震预测技术国际大赛",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml",
+        "summary": "中新网北京12月23日电 (记者 孙自法)余震预测是地震科学领域长期以来亟待攻克的科学难题，也是各国震后应急决策高度关注的现实问题。",
         "image": "",
-        "publishedAt": "2026-12-23T10:40:13.000Z",
+        "publishedAt": "2026-12-23T14:20:15.000Z",
         "source": "中新网"
       },
       {
-        "title": "《尺牍情深——习近平书信里的故事》第三集：《勇攀高峰》",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753629.shtml",
-        "summary": "“50年前，",
-        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/23/chinanews/MEIZI_YUNSHI/onair/6BF2B0CE038B4E0A91221AB2334F3632.mp4",
-        "publishedAt": "2026-12-23T10:38:33.000Z",
+        "title": "甘肃以林草织锦绣",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753770.shtml",
+        "summary": "中新网兰州12月23日电 (刘薛梅 缪宇翔)甘肃是打好“三北”工程攻坚战和科学推进国土绿化的主战场，“十四五”期间，全省累计完成林草沙综合治理6930万亩，连续5年稳居全国前列。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/c4dd5232-2cfe-4e13-b1b8-ef99f4a53f0c_zsite.jpg",
+        "publishedAt": "2026-12-23T14:16:49.000Z",
         "source": "中新网"
       },
       {
-        "title": "中国银行西藏区分行原副行长谢尔京被“双开”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753648.shtml",
-        "summary": "中新网12月23日电 据中央纪委国家监委驻中国银行纪检监察组、西藏自治区纪委监委消息：日前，经中央纪委国家监委批准，中央纪委国家监委驻中国银行纪检监察组、西藏自治区监察委员会对中国银行西藏区分行原党委委员、副行长谢尔京严重违纪违法问题进行了立案审查调查。",
-        "image": "",
-        "publishedAt": "2026-12-23T10:30:31.000Z",
+        "title": "跨界对话：水生态故事怎样讲给大众听？",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753760.shtml",
+        "summary": "中新网绍兴12月23日电(项菁)同样一条河，科研人员看到的是一串水质指标，老百姓记住的却是童年戏水的那条河。水生态文明怎样从实验室走向大众，从治理成效变成人人记得住的故事？",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/2da7bb61-5503-47da-9c88-4407589c671a_zsite.jpg",
+        "publishedAt": "2026-12-23T14:13:09.000Z",
         "source": "中新网"
       },
       {
-        "title": "重庆市委原副书记、市政府原市长胡衡华被“双开”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753631.shtml",
-        "summary": "中新网12月23日电 据中央纪委国家监委网站消息，经中共中央批准，中央纪委国家监委对第二十届中央委员，重庆市委原副书记、市政府原市长胡衡华严重违纪违法问题进行了立案审查调查。",
-        "image": "",
-        "publishedAt": "2026-12-23T10:25:40.000Z",
+        "title": "青海：自然资源保护利用将实现全链条和长效化",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753756.shtml",
+        "summary": "中新网西宁12月23日电(李隽)“统筹保护与利用，不是简单的‘一边保、一边用’，而是要把保护要求贯穿利用全链条，把利用效益反哺保护长效化，构建双向赋能、共生共赢格局。”青海省自然资源厅党组书记、厅长谢宝恩23日在该省“开局起步‘十五五’”主题系列新闻发布会自然资源发展专场发布会上说。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/e4919993-fee9-4fe5-a111-19c15832d265_zsite.jpg",
+        "publishedAt": "2026-12-23T14:11:21.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "一汪清水背后，山林何以成为“水盾”",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753777.shtml",
+        "summary": "中新网绍兴12月23日电 (钱晨菲)江南多水，人们多流连于河湖清波，却容易忽略：守护这一汪清水的屏障，藏在连绵山林之中。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/1d5a70bc-c00b-46b5-91ab-bf5f9ea838d8_zsite.jpeg",
+        "publishedAt": "2026-12-23T14:10:15.000Z",
         "source": "中新网"
       }
     ],
     "chinaSociety": [
       {
-        "title": "上海市交通部门回应近期网约车运营情况 运力已呈现逐步回升态势",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753657.shtml",
-        "summary": "记者从12月23日召开的《上海市出租汽车条例》施行初期工作媒体通气会上获悉，自12月20日新《条例》实施以来，运力数据显示， 12月20日、21日、22日三天，上海网约车在线车辆分别为10.2万辆、11.09万辆、11.49万辆，较上周同期分别下降11.1%、14.4%、11.6%，下降主要源于不合...",
+        "title": "山西新绛化工厂爆炸 目前已救出9人",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753849.shtml",
+        "summary": "记者从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。救援正在紧张进行。",
         "image": "",
-        "publishedAt": "2026-12-23T11:03:51.000Z",
+        "publishedAt": "2026-12-23T18:00:01.000Z",
         "source": "中新网"
       },
       {
-        "title": "2026年最后一场寒潮来了！这里将有-40℃以下极寒天气",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753655.shtml",
-        "summary": "2026年最后一场寒潮，来了！今天，西北地区、东北地区率先出现4~12℃大降温。中国天气网气象分析师李宁介绍，这一东一西两股降温，都是由高纬度同一个冷高压的不同分支带来的。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/23/a73931a48f514336a7a60078d8b77a21.jpg",
-        "publishedAt": "2026-12-23T10:52:52.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "中国数学家王虹再获国际大奖",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753651.shtml",
-        "summary": "新华社北京12月23日电 美国数学会近日宣布，将2027年露丝·利特尔·萨特数学奖授予中国数学家王虹，以表彰她在调和分析和几何测度论领域作出的卓越贡献，尤其是她与约书亚·扎尔共同解决了三维空间中的挂谷猜想。",
+        "title": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753844.shtml",
+        "summary": "12月23日22时10分左右山西运城新绛经济技术开发区新绛德鑫化工有限公司发生爆炸，目前至少造成2人死亡。",
         "image": "",
-        "publishedAt": "2026-12-23T10:45:44.000Z",
+        "publishedAt": "2026-12-23T16:40:48.000Z",
         "source": "中新网"
       },
       {
-        "title": "《两京十五日》在台带动“历史热”升温 国台办：体现传统文化吸引力",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753633.shtml",
-        "summary": "中新社北京12月23日电 (王朝东 徐雪莹)对于大陆电视剧《两京十五日》在台湾再掀追剧热、带动“历史热”升温，国务院台办发言人张晗23日在北京表示，这说明两岸同胞对中华历史文化有着天然的亲近感和认同感，也体现了优秀传统文化强大的生命力和吸引力。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/e438eb38-3a27-4443-ac40-8b9d247862c1_zsite.jpeg",
-        "publishedAt": "2026-12-23T09:41:22.000Z",
+        "title": "山西新绛一化工企业发生爆炸 处置正在进行",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-24/10753843.shtml",
+        "summary": "中新网运城12月24日电 (陆祁国)12月23日22时10分左右，山西新绛县经济技术开发区德鑫化工有限公司发生爆炸。",
+        "image": "",
+        "publishedAt": "2026-12-23T16:27:29.000Z",
         "source": "中新网"
       },
       {
-        "title": "新疆科协举办2026中外科技工作者年末科技人文交流活动",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753623.shtml",
-        "summary": "中新网乌鲁木齐12月23日电 (张家伟)新疆维吾尔自治区科学技术协会22日在乌鲁木齐举办“岁末欢聚叙情谊 携手科创共前行”2026中外科技工作者年末科技人文交流活动。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/9128fc01-a43e-4451-86cb-93df26824bc3_zsite.jpg",
-        "publishedAt": "2026-12-23T09:00:41.000Z",
+        "title": "山西新绛一化工厂发生爆炸 救援正在进行中",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753842.shtml",
+        "summary": "记者从山西省运城市新绛县宣传部了解到，今晚(23日)22时06分许，新绛县德鑫化工有限公司发生爆炸。",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/23/f53aee832b094cd3a976b2e7a4594b23.jpeg",
+        "publishedAt": "2026-12-23T15:58:15.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "山西运城新绛县一厂区发生爆炸 救援力量赴现场处置",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753832.shtml",
+        "summary": "记者从山西省运城市相关部门获悉，12月23日22时许，运城市新绛县一厂区发生爆炸，现场伴随较大火势与浓烟，周围多个建筑窗户被震碎，当地消防应急部门调集周边救援力量赶赴现场增援。 #8203;#8203;#8203;",
+        "image": "",
+        "publishedAt": "2026-12-23T15:17:09.000Z",
         "source": "中新网"
       }
     ],
     "chinaFinance": [
       {
-        "title": "标普上调上海电气发行人评级至A- 展望为稳定",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753641.shtml",
-        "summary": "近日，国际权威信用评级机构标普全球宣布，将上海电气控股集团有限公司及其核心子公司上海电气集团股份有限公司的发行人评级由BBB+上调至A-，同步上调基础信用评估，评级展望为稳定。这是继2026年6月穆迪将上海电气发行人评级由Baa1上调至A3之后，又一国际权威评级机构对上海电气发展成效的肯定。",
+        "title": "一“码”一“单”见证金融高水平开放步伐加快",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
+        "summary": "央视网消息：中央经济工作会议提出，推进百年变局下高水平对外开放，稳步推进人民币国际化。外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
         "image": "",
-        "publishedAt": "2026-12-23T09:42:32.000Z",
+        "publishedAt": "2026-12-23T15:32:58.000Z",
         "source": "中新网"
       },
       {
-        "title": "截至今年9月中国网民规模达11.34亿人",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753634.shtml",
-        "summary": "中新社北京12月23日电 (记者 刘亮)中国互联网络信息中心23日在北京发布的第58次《中国互联网络发展状况统计报告》显示，截至2026年9月，中国网民规模达11.34亿人，互联网普及率达80.7%；生成式人工智能用户规模达7.11亿人，普及率达50.6%。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/f252571b-4def-42a3-81fb-9d8cc4ee816a_zsite.jpg",
-        "publishedAt": "2026-12-23T09:30:45.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "海南披露商事仲裁与调解阶段性数据",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753624.shtml",
-        "summary": "中新网海口12月23日电 (记者 王晓斌)记者从海南省新闻办23日召开的新闻发布会上获悉，2026年以来，海南国际仲裁院受理仲裁案件1842件；截至2026年10月，自2025年6月全省13家商事调解组织成立以来，共受理案件49029件，标的额118亿元。",
+        "title": "活力、转型、共赢！“数”看前11个月电子商务稳定创新发展",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753833.shtml",
+        "summary": "央视网消息：记者从商务部了解到，1—11月，我国电子商务稳定创新发展，线上线下消费融合互促，推动各产业数智化转型升级，助力经济动能向新、结构向优。其中，旅游网上零售额增长24%。",
         "image": "",
-        "publishedAt": "2026-12-23T09:02:07.000Z",
+        "publishedAt": "2026-12-23T15:20:57.000Z",
         "source": "中新网"
       },
       {
-        "title": "何以中国·长城脊梁丨长城脚下 一炉钢水淬出工业报国脊梁",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753608.shtml",
-        "summary": "央广网嘉峪关12月22日消息(记者魏晋雪 实习记者王晗)祁连山下、长城脚下，一座“钢城”诞生了。",
+        "title": "赏花、选橘、喝茶 双节临近花市“热”气腾腾",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753831.shtml",
+        "summary": "元旦假期临近，节日消费品持续走俏。",
         "image": "",
-        "publishedAt": "2026-12-23T08:59:59.000Z",
+        "publishedAt": "2026-12-23T15:14:37.000Z",
         "source": "中新网"
       },
       {
-        "title": "今年中国第2000亿件快递在内蒙古乌兰察布签收",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753614.shtml",
-        "summary": "中新社内蒙古乌兰察布12月23日电 (记者 王梦瑶)23日9时许，跨越近1700公里，全程约40小时，今年中国第2000亿件快递抵达内蒙古乌兰察布云智算中心一号基地，被正式签收。从2021年快递年业务量首次突破1000亿件，到2026年迈上2000亿件新台阶，中国邮政快递市场规模持续壮大。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/92513ffa-b044-4338-89a3-4f55c2a45109_zsite.jpg",
-        "publishedAt": "2026-12-23T08:57:41.000Z",
+        "title": "二点六亿里，藏着超大规模市场潜力（经济时评）",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753829.shtml",
+        "summary": "消费不只是“一买一卖”，提振消费不能简单看供给和需求两侧，要有全链条思维",
+        "image": "",
+        "publishedAt": "2026-12-23T15:04:26.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "“义乌”不扫，何以扫天下？",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753826.shtml",
+        "summary": "最近，有一个市场热闹得停不下来。",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/23/96726629910a488db9d4f0c043369817.jpg",
+        "publishedAt": "2026-12-23T14:50:07.000Z",
         "source": "中新网"
       }
     ],
     "worldTop": [
       {
-        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-        "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-        "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
-        "publishedAt": "2026-12-23T10:59:03.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-        "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-        "publishedAt": "2026-12-23T10:54:54.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Dozens killed in second deadly mudslide in Peru in a week",
-        "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-        "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
-        "publishedAt": "2026-12-23T10:18:51.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
         "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
         "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
-        "publishedAt": "2026-12-23T10:15:38.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-23T18:43:15.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+        "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+        "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+        "publishedAt": "2026-12-23T16:56:28.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+        "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+        "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-23T16:02:19.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+        "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+        "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+        "publishedAt": "2026-12-23T12:36:17.000Z",
         "source": "BBC"
       },
       {
@@ -345,7 +345,15 @@
         "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
         "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
-        "publishedAt": "2026-12-23T10:39:00.000Z",
+        "publishedAt": "2026-12-23T15:14:00.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+        "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+        "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+        "publishedAt": "2026-12-23T12:36:17.000Z",
         "source": "BBC"
       },
       {
@@ -371,17 +379,17 @@
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
         "publishedAt": "2026-12-23T03:03:02.000Z",
         "source": "BBC"
-      },
-      {
-        "title": "Festive 1p supermarket veg sale causes farmer fury",
-        "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-        "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
-        "publishedAt": "2026-12-22T15:02:11.000Z",
-        "source": "BBC"
       }
     ],
     "worldTech": [
+      {
+        "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+        "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+        "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+        "publishedAt": "2026-12-23T12:36:17.000Z",
+        "source": "BBC"
+      },
       {
         "title": "Why new US chip controls will be all but impossible to enforce",
         "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
@@ -407,95 +415,87 @@
         "source": "BBC"
       },
       {
-        "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-        "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-        "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
-        "publishedAt": "2026-12-22T11:56:42.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "‘Artificial’ is the scariest movie of the year — and it’s real",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObTBCdnlIcnNFRGdpZjRTZGdzbmNnZUxTcmU2T2gxM0JnbGRTMnpIVnlNRzhCR2Y5ZVdsSm02bFRzUG4yVGw1RTR3d1ItRVRmZ05oYkxoOEJBc1VPa2gzd2tWZktjOFdpTnp5b3FsaWNoU1hjdzFJM1VWcE9fTjdrY0Vn?oc=5",
+        "title": "Americans have a secret shopping weapon: AI chatbots",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5clNaWTRZREdOcndOMmFNR0xkVHdld3U2SnFUU1RjbUJiZ3lheVY0Z3R2OXRBS05hMXlYUWJxUlJ0dEJQTGZ3N1gwcWRRQlhXbGhmNnFwbXlWMVRVVHVfTUZfVnk5c0d5WFMtRFFlSTROUQ?oc=5",
         "summary": "",
         "image": "",
-        "publishedAt": "2026-12-22T09:00:21.000Z",
+        "publishedAt": "2026-12-22T12:00:20.000Z",
         "source": "CNN"
       }
     ],
     "domestic": [
       {
-        "title": "青海：数量、质量、生态“三位一体”严守耕地保护红线",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753658.shtml",
-        "summary": "中新网西宁12月23日电(李隽)23日，记者从青海省自然资源厅获悉，“十五五”时期，该省将坚持耕地数量、质量、生态“三位一体”保护，牢牢守住838.70万亩耕地保有量、737.11万亩永久基本农田保护面积。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/508b707c-5693-4ff5-b0aa-1df756a626a5_zsite.jpg",
-        "publishedAt": "2026-12-23T11:17:56.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "习近平主席重要讲话凝聚香港各界奋进力量",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753612.shtml",
-        "summary": "新华社香港12月22日电 题：落实好五年规划 开创高质量发展新局面——习近平主席重要讲话凝聚香港各界奋进力量",
+        "title": "中国发起并举办首次余震预测技术国际大赛",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml",
+        "summary": "中新网北京12月23日电 (记者 孙自法)余震预测是地震科学领域长期以来亟待攻克的科学难题，也是各国震后应急决策高度关注的现实问题。",
         "image": "",
-        "publishedAt": "2026-12-23T10:40:13.000Z",
+        "publishedAt": "2026-12-23T14:20:15.000Z",
         "source": "中新网"
       },
       {
-        "title": "《尺牍情深——习近平书信里的故事》第三集：《勇攀高峰》",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753629.shtml",
-        "summary": "“50年前，",
-        "image": "https://poss-videocloud.cns.com.cn/oss/2026/12/23/chinanews/MEIZI_YUNSHI/onair/6BF2B0CE038B4E0A91221AB2334F3632.mp4",
-        "publishedAt": "2026-12-23T10:38:33.000Z",
+        "title": "甘肃以林草织锦绣",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753770.shtml",
+        "summary": "中新网兰州12月23日电 (刘薛梅 缪宇翔)甘肃是打好“三北”工程攻坚战和科学推进国土绿化的主战场，“十四五”期间，全省累计完成林草沙综合治理6930万亩，连续5年稳居全国前列。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/c4dd5232-2cfe-4e13-b1b8-ef99f4a53f0c_zsite.jpg",
+        "publishedAt": "2026-12-23T14:16:49.000Z",
         "source": "中新网"
       },
       {
-        "title": "中国银行西藏区分行原副行长谢尔京被“双开”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753648.shtml",
-        "summary": "中新网12月23日电 据中央纪委国家监委驻中国银行纪检监察组、西藏自治区纪委监委消息：日前，经中央纪委国家监委批准，中央纪委国家监委驻中国银行纪检监察组、西藏自治区监察委员会对中国银行西藏区分行原党委委员、副行长谢尔京严重违纪违法问题进行了立案审查调查。",
-        "image": "",
-        "publishedAt": "2026-12-23T10:30:31.000Z",
+        "title": "跨界对话：水生态故事怎样讲给大众听？",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753760.shtml",
+        "summary": "中新网绍兴12月23日电(项菁)同样一条河，科研人员看到的是一串水质指标，老百姓记住的却是童年戏水的那条河。水生态文明怎样从实验室走向大众，从治理成效变成人人记得住的故事？",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/2da7bb61-5503-47da-9c88-4407589c671a_zsite.jpg",
+        "publishedAt": "2026-12-23T14:13:09.000Z",
         "source": "中新网"
       },
       {
-        "title": "重庆市委原副书记、市政府原市长胡衡华被“双开”",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753631.shtml",
-        "summary": "中新网12月23日电 据中央纪委国家监委网站消息，经中共中央批准，中央纪委国家监委对第二十届中央委员，重庆市委原副书记、市政府原市长胡衡华严重违纪违法问题进行了立案审查调查。",
-        "image": "",
-        "publishedAt": "2026-12-23T10:25:40.000Z",
+        "title": "青海：自然资源保护利用将实现全链条和长效化",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753756.shtml",
+        "summary": "中新网西宁12月23日电(李隽)“统筹保护与利用，不是简单的‘一边保、一边用’，而是要把保护要求贯穿利用全链条，把利用效益反哺保护长效化，构建双向赋能、共生共赢格局。”青海省自然资源厅党组书记、厅长谢宝恩23日在该省“开局起步‘十五五’”主题系列新闻发布会自然资源发展专场发布会上说。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/e4919993-fee9-4fe5-a111-19c15832d265_zsite.jpg",
+        "publishedAt": "2026-12-23T14:11:21.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "一汪清水背后，山林何以成为“水盾”",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753777.shtml",
+        "summary": "中新网绍兴12月23日电 (钱晨菲)江南多水，人们多流连于河湖清波，却容易忽略：守护这一汪清水的屏障，藏在连绵山林之中。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261223/1d5a70bc-c00b-46b5-91ab-bf5f9ea838d8_zsite.jpeg",
+        "publishedAt": "2026-12-23T14:10:15.000Z",
         "source": "中新网"
       }
     ],
     "international": [
       {
-        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-        "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-        "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
-        "publishedAt": "2026-12-23T10:59:03.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-        "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-        "publishedAt": "2026-12-23T10:54:54.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Dozens killed in second deadly mudslide in Peru in a week",
-        "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-        "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
-        "publishedAt": "2026-12-23T10:18:51.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
         "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
         "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
-        "publishedAt": "2026-12-23T10:15:38.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-23T18:43:15.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+        "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+        "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+        "publishedAt": "2026-12-23T16:56:28.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+        "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+        "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-23T16:02:19.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+        "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+        "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg",
+        "publishedAt": "2026-12-23T12:36:17.000Z",
         "source": "BBC"
       },
       {
@@ -514,7 +514,7 @@
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2026-12-23",
+    "rotationLabel": "Curated Rotation · 2026-12-24",
     "sections": [
       {
         "id": "data-storage",
@@ -522,27 +522,6 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "data-storage-4",
-            "sectionId": "data-storage",
-            "title": "Dremel: Interactive Analysis of Web-Scale Datasets",
-            "authors": [
-              "Sergey Melnik",
-              "Andrey Gubarev",
-              "Jing Jing Long",
-              "Geoffrey Romer"
-            ],
-            "venue": "VLDB",
-            "year": 2010,
-            "quality": "顶会",
-            "categories": [
-              "analytics",
-              "columnar"
-            ],
-            "link": "https://research.google/pubs/pub36632/",
-            "summary": "交互式大数据分析系统代表作，也是现代列式分析引擎思路的重要来源。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "data-storage-5",
             "sectionId": "data-storage",
@@ -561,7 +540,7 @@
             ],
             "link": "https://arxiv.org/abs/2401.08281",
             "summary": "向量检索领域最常用的基础库之一，理解它有助于把握向量数据库背后的核心算法。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "data-storage-6",
@@ -583,6 +562,27 @@
             "link": "https://papers.nips.cc/paper_files/paper/2019/hash/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Abstract.html",
             "summary": "大规模向量检索的代表性工作，兼顾磁盘索引、精度和吞吐，工程价值非常高。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "data-storage-1",
+            "sectionId": "data-storage",
+            "title": "The Log-Structured Merge-Tree (LSM-Tree)",
+            "authors": [
+              "Patrick O'Neil",
+              "Edward Cheng",
+              "Dieter Gawlick",
+              "Elizabeth O'Neil"
+            ],
+            "venue": "Acta Informatica",
+            "year": 1996,
+            "quality": "经典基础",
+            "categories": [
+              "storage",
+              "indexing"
+            ],
+            "link": "https://www.cs.umb.edu/~poneil/lsmtree.pdf",
+            "summary": "现代写优化存储引擎的源头之一，后来的 LevelDB、RocksDB 等系统都深受它影响。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -592,27 +592,6 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "computer-vision-5",
-            "sectionId": "computer-vision",
-            "title": "Segment Anything",
-            "authors": [
-              "Alexander Kirillov",
-              "Eric Mintun",
-              "Nikhila Ravi",
-              "Hanzi Mao"
-            ],
-            "venue": "ICCV",
-            "year": 2023,
-            "quality": "顶会",
-            "categories": [
-              "segmentation",
-              "foundation model"
-            ],
-            "link": "https://arxiv.org/abs/2304.02643",
-            "summary": "SAM 把分割推向基础模型化，是近年视觉领域最有代表性的高影响力工作之一。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "computer-vision-6",
             "sectionId": "computer-vision",
@@ -632,7 +611,7 @@
             ],
             "link": "https://arxiv.org/abs/2304.07193",
             "summary": "近年非常强的视觉表示学习工作，实际应用和迁移能力都很突出。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "computer-vision-1",
@@ -654,6 +633,27 @@
             "link": "https://arxiv.org/abs/1512.03385",
             "summary": "ResNet 是现代视觉 backbone 的里程碑，理解它基本等于理解深层网络训练的拐点。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "computer-vision-2",
+            "sectionId": "computer-vision",
+            "title": "End-to-End Object Detection with Transformers",
+            "authors": [
+              "Nicolas Carion",
+              "Francisco Massa",
+              "Gabriel Synnaeve",
+              "Nicolas Usunier"
+            ],
+            "venue": "ECCV",
+            "year": 2020,
+            "quality": "顶会",
+            "categories": [
+              "detection",
+              "transformer"
+            ],
+            "link": "https://arxiv.org/abs/2005.12872",
+            "summary": "DETR 把 Transformer 正式带入目标检测，后来一系列视觉 transformer 检测器都和它有关。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -663,27 +663,6 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "llm-memory-6",
-            "sectionId": "llm-memory",
-            "title": "MemoRAG: Moving towards Next-Gen RAG Via Memory-Inspired Knowledge Discovery",
-            "authors": [
-              "Rulin Shao",
-              "Yue Liu",
-              "Shuo Wang",
-              "Yichi Zhang"
-            ],
-            "venue": "arXiv",
-            "year": 2024,
-            "quality": "新近代表作",
-            "categories": [
-              "RAG",
-              "memory bank"
-            ],
-            "link": "https://arxiv.org/abs/2409.05591",
-            "summary": "更贴近“记忆库”概念的工作，适合关注长期知识积累与调用策略时轮换展示。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "llm-memory-1",
             "sectionId": "llm-memory",
@@ -703,7 +682,7 @@
             ],
             "link": "https://arxiv.org/abs/2005.11401",
             "summary": "RAG 的奠基论文，今天绝大多数知识增强问答、企业知识库方案都能追溯到这篇。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "llm-memory-2",
@@ -725,6 +704,27 @@
             "link": "https://arxiv.org/abs/2203.08913",
             "summary": "将外部记忆机制引入 Transformer，是长期记忆和可扩展上下文方向的重要代表作。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "llm-memory-3",
+            "sectionId": "llm-memory",
+            "title": "RETRO: Improving Language Models by Retrieving From Trillions of Tokens",
+            "authors": [
+              "Sebastian Borgeaud",
+              "Arthur Mensch",
+              "Jordan Hoffmann",
+              "Trevor Cai"
+            ],
+            "venue": "DeepMind / arXiv",
+            "year": 2022,
+            "quality": "高影响力",
+            "categories": [
+              "retrieval",
+              "language model"
+            ],
+            "link": "https://arxiv.org/abs/2112.04426",
+            "summary": "把检索做成语言模型的一等公民，是大规模检索增强建模的重要路线。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -734,28 +734,6 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "agents-1",
-            "sectionId": "agents",
-            "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
-            "authors": [
-              "Shunyu Yao",
-              "Jeffrey Zhao",
-              "Dian Yu",
-              "Nan Du"
-            ],
-            "venue": "ICLR",
-            "year": 2023,
-            "quality": "顶会",
-            "categories": [
-              "agent",
-              "reasoning",
-              "tool use"
-            ],
-            "link": "https://arxiv.org/abs/2210.03629",
-            "summary": "Agent 方向的经典必读，把推理链和行动步骤结合起来，影响极大。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "agents-2",
             "sectionId": "agents",
@@ -775,7 +753,7 @@
             ],
             "link": "https://arxiv.org/abs/2302.04761",
             "summary": "工具调用主线论文之一，今天很多 function calling 和 agent tool use 都能和它对上脉络。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "agents-3",
@@ -796,6 +774,27 @@
             ],
             "link": "https://arxiv.org/abs/2304.03442",
             "summary": "Agent 社会模拟的代表作，对长期记忆、规划和多主体交互都有直接启发。",
+            "trackLabel": "轮换精选"
+          },
+          {
+            "id": "agents-4",
+            "sectionId": "agents",
+            "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+            "authors": [
+              "Guanzhi Wang",
+              "Yuqi Xie",
+              "Zixiang Zhou",
+              "Yujin Tang"
+            ],
+            "venue": "arXiv",
+            "year": 2023,
+            "quality": "高影响力",
+            "categories": [
+              "embodied agent",
+              "planning"
+            ],
+            "link": "https://arxiv.org/abs/2305.16291",
+            "summary": "把自动课程学习、技能库和持续探索结合起来，是 embodied agent 的代表工作。",
             "trackLabel": "轮换精选"
           }
         ]
