@@ -1,29 +1,21 @@
 {
-  "generatedAt": "2026-12-26T14:51:05.020Z",
+  "generatedAt": "2026-12-26T20:04:19.972Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
-      "temperature": -10,
+      "temperature": -12,
       "weatherCode": 0,
-      "windSpeed": 0
+      "windSpeed": 2
     },
     "today": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "weatherCode": 0,
       "description": "晴朗",
-      "max": -3,
-      "min": -13,
+      "max": 0,
+      "min": -12,
       "precipitationProbability": 0
     },
     "forecast": [
-      {
-        "date": "2026-12-26",
-        "weatherCode": 0,
-        "description": "晴朗",
-        "max": -3,
-        "min": -13,
-        "precipitationProbability": 0
-      },
       {
         "date": "2026-12-27",
         "weatherCode": 0,
@@ -34,10 +26,10 @@
       },
       {
         "date": "2026-12-28",
-        "weatherCode": 1,
-        "description": "基本晴",
+        "weatherCode": 2,
+        "description": "局部多云",
         "max": 1,
-        "min": -8,
+        "min": -7,
         "precipitationProbability": 0
       },
       {
@@ -53,34 +45,51 @@
         "weatherCode": 3,
         "description": "阴天",
         "max": 1,
-        "min": -7,
+        "min": -8,
         "precipitationProbability": 4
+      },
+      {
+        "date": "2026-12-31",
+        "weatherCode": 3,
+        "description": "阴天",
+        "max": 0,
+        "min": -10,
+        "precipitationProbability": 6
       }
     ]
   },
   "classicQuote": {
-    "id": "taoteching-self",
-    "text": "知人者智，自知者明；胜人者有力，自胜者强。",
-    "source": "《道德经》",
-    "author": "老子",
-    "note": "比起和别人比较，更重要的是把自己的节奏稳住。"
+    "id": "zhuangzi-time",
+    "text": "人生天地之间，若白驹之过隙，忽然而已。",
+    "source": "《庄子》",
+    "author": "庄周",
+    "note": "事情很多的时候，更值得把注意力放在真正重要的事上。"
   },
   "bookExcerpt": {
-    "id": "norwegian-wood-rain",
-    "text": "雨还在下，细得像雾，落在草地和树叶上，世界像被一种安静的潮气轻轻包住。",
-    "book": "《挪威的森林》",
-    "author": "村上春树"
+    "id": "one-hundred-years-yellow",
+    "text": "许多年以后，面对行刑队，奥雷里亚诺·布恩迪亚上校将会想起父亲带他去见识冰块的那个遥远的下午。",
+    "book": "《百年孤独》",
+    "author": "加西亚·马尔克斯"
   },
   "featuredPlace": {
-    "id": "202612251600",
-    "title": "峰区国家公园，德比郡，英格兰",
+    "id": "202612261600",
+    "title": "北极光，伊卢利萨特上空，格陵兰岛",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "去户外透透气",
-    "image": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E8%8B%B1%E6%A0%BC%E5%85%B0%E5%B3%B0%E5%8C%BA%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn"
+    "summary": "冰山诞生的地方",
+    "image": "https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E4%BC%8A%E5%8D%A2%E5%88%A9%E8%90%A8%E7%89%B9&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202612261600",
+      "title": "北极光，伊卢利萨特上空，格陵兰岛",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "冰山诞生的地方",
+      "image": "https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E4%BC%8A%E5%8D%A2%E5%88%A9%E8%90%A8%E7%89%B9&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202612251600",
       "title": "峰区国家公园，德比郡，英格兰",
@@ -143,30 +152,21 @@
       "summary": "温暖极夜",
       "image": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E6%8C%AA%E5%A8%81%E5%93%88%E5%A7%86%E8%AF%BA%E4%BC%8A&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202612181600",
-      "title": "两只正在爬树的大熊猫，四川省，中国",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "黑白相映的冬天",
-      "image": "https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E5%A4%A7%E7%86%8A%E7%8C%AB&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2026-12-26",
-    "dateLabel": "12月26日",
+    "dateKey": "2026-12-27",
+    "dateLabel": "12月27日",
     "items": [
       {
-        "year": "2025",
-        "text": "以色列與索馬利蘭建立外交關係，成為首個承認該國的聯合國會員國。",
-        "link": "https://zh.wikipedia.org/wiki/2025%E5%B9%B4"
+        "year": "2024",
+        "text": "韓國代理總統兼總理韓悳洙遭國會彈劾。",
+        "link": "https://zh.wikipedia.org/wiki/2024%E5%B9%B4"
       },
       {
-        "year": "2022",
-        "text": "中華人民共和國國家衛生健康委員會發布公告，將嚴重特殊傳染性肺炎在中國大陸之名稱由「新型冠狀病毒肺炎」更名為「新型冠狀病毒感染」，並解除對其採取之甲類傳染病預防、控制措施。",
-        "link": "https://zh.wikipedia.org/wiki/2022%E5%B9%B4"
+        "year": "2020",
+        "text": "屯門至赤鱲角連接路通車。連接路連接新界西北、港珠澳大橋、北大嶼山及香港國際機場。",
+        "link": "https://zh.wikipedia.org/wiki/2020%E5%B9%B4"
       }
     ]
   },
@@ -215,6 +215,14 @@
     ],
     "chinaSociety": [
       {
+        "title": "安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755425.shtml",
+        "summary": "记者26日从安徽省铜陵市消防救援局等部门了解到，铜陵市“12·25”事故系检修时转炉喷爆致人员死亡。",
+        "image": "",
+        "publishedAt": "2026-12-26T15:12:17.000Z",
+        "source": "中新网"
+      },
+      {
         "title": "海外博主看中国｜中国农业无人机还能这么用？",
         "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755412.shtml",
         "summary": "近日，一位美国的海外博主(Eastern Core)关注到，中国农业无人机展现出了不一样的“本领”：它们不仅能喷洒农药，还能为果园授粉、投放害虫天敌，甚至帮助农民运输水果。从田间地头到高山果园，农业无人机正在解锁更多应用场景，为中国农业生产提供新的助力。",
@@ -244,14 +252,6 @@
         "summary": "中新网云南腾冲12月26日电 (时文枝)国家安全与边疆治理学术研讨会26日在云南省腾冲市召开。百余名国内高校、科研机构的专家学者齐聚“极边第一城”，立足西南边疆区位特点与治理实际，围绕国家安全与边疆治理领域重大理论与实践问题展开研讨。",
         "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261226/3229d302-60a8-4ca5-880f-8c1989b7510c_zsite.jpg",
         "publishedAt": "2026-12-26T13:07:03.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-26/10755381.shtml",
-        "summary": "中新网昆明12月26日电 (时文枝)2026年7月11日7时59分，云南省曲靖市富源县老厂镇沈珠公路K14+100M(老厂镇新堡村委会上普鲁村路段)发生一起道路交通事故，造成6人死亡，两车不同程度受损，直接经济损失达662.09万元。日前，云南省曲靖市应急管理局公布《曲靖富源“7·11”较大道路交通...",
-        "image": "",
-        "publishedAt": "2026-12-26T13:03:22.000Z",
         "source": "中新网"
       }
     ],
@@ -299,53 +299,53 @@
     ],
     "worldTop": [
       {
+        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
+        "publishedAt": "2026-12-26T19:03:59.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+        "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+        "publishedAt": "2026-12-26T18:27:47.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+        "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+        "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+        "publishedAt": "2026-12-26T18:18:43.000Z",
+        "source": "BBC"
+      },
+      {
         "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
         "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
         "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-        "publishedAt": "2026-12-26T13:50:26.000Z",
+        "publishedAt": "2026-12-26T16:48:08.000Z",
         "source": "BBC"
       },
       {
-        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
         "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+        "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
         "publishedAt": "2026-12-26T13:05:14.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Visa executive working at FIFA World Cup says hotel won’t pay for losing $100,000 in jewelry",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUl3QVQxRlotVTVTY0xJZE5Ma3NkY3FXRV90ZGtTaWZvaUs3NVd3cE14WmQxSVBWVFAxVi0tMnBURnFXbTlDZjZ5OU5peDVmd0YwbzNOS1pBakdORXVuSkJOM1lCdjQyRHd3U18xdGxpWUJDcW1uTnhfUm1iZG1LaTRldkJVWjg4a2lyMWxrSk5qUQ?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-26T12:40:27.000Z",
-        "source": "CNN"
-      },
-      {
-        "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-        "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-        "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
-        "publishedAt": "2026-12-26T12:10:29.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-        "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-        "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-        "publishedAt": "2026-12-26T08:34:20.000Z",
         "source": "BBC"
       }
     ],
     "worldBusiness": [
       {
-        "title": "Boxing Day sales off to steady start, early data suggests",
+        "title": "Boxing Day sales footfall down 11% year on year",
         "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-        "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0592/live/f973eea0-012c-11f2-b23c-992667df8a33.jpg",
-        "publishedAt": "2026-12-26T13:45:48.000Z",
+        "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
+        "publishedAt": "2026-12-26T18:08:04.000Z",
         "source": "BBC"
       },
       {
@@ -467,54 +467,103 @@
     ],
     "international": [
       {
+        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
+        "publishedAt": "2026-12-26T19:03:59.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+        "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+        "publishedAt": "2026-12-26T18:27:47.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+        "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+        "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+        "publishedAt": "2026-12-26T18:18:43.000Z",
+        "source": "BBC"
+      },
+      {
         "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
         "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
         "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-        "publishedAt": "2026-12-26T13:50:26.000Z",
+        "publishedAt": "2026-12-26T16:48:08.000Z",
         "source": "BBC"
       },
       {
-        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
         "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+        "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
         "publishedAt": "2026-12-26T13:05:14.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Visa executive working at FIFA World Cup says hotel won’t pay for losing $100,000 in jewelry",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUl3QVQxRlotVTVTY0xJZE5Ma3NkY3FXRV90ZGtTaWZvaUs3NVd3cE14WmQxSVBWVFAxVi0tMnBURnFXbTlDZjZ5OU5peDVmd0YwbzNOS1pBakdORXVuSkJOM1lCdjQyRHd3U18xdGxpWUJDcW1uTnhfUm1iZG1LaTRldkJVWjg4a2lyMWxrSk5qUQ?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-26T12:40:27.000Z",
-        "source": "CNN"
-      },
-      {
-        "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-        "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-        "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
-        "publishedAt": "2026-12-26T12:10:29.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-        "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-        "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-        "publishedAt": "2026-12-26T08:34:20.000Z",
         "source": "BBC"
       }
     ],
-    "nba": []
+    "nba": [
+      {
+        "title": "Two lost picks, a $15M fine and the GM suspended: Why the NBA was hard on the Bucks",
+        "link": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
+        "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks.",
+        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762166_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-26T19:40:21.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Trent makes Blazers debut after being released by Bucks",
+        "link": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
+        "summary": "Gary Trent Jr. took the court for the Portland Trail Blazers against Washington on Saturday after being released by the Bucks.",
+        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2017%2F0802%2Fr239027_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-26T19:40:24.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
+        "link": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+        "summary": "Bronny James got the best of LeBron in the NBA's first father-son duo to play against one another after successfully defending the elder James' fadeaw...",
+        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764238_1024x576_16%2D9.jpg",
+        "publishedAt": "2026-12-26T19:40:24.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "LeBron gets mixed reception but reflects fondly on time in L.A.",
+        "link": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la",
+        "summary": "LeBron James reflected fondly on his time in L.A. after his first game against the Lakers since departing to Philadelphia in free agency.",
+        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764241_1023x682_3%2D2.jpg",
+        "publishedAt": "2026-12-26T19:40:24.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Wemby battles through physical Knicks with 41, silences MSG in clutch",
+        "link": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
+        "summary": "Victor Wembanyama and the Spurs played with a \"special anger\" in their NBA Finals rematch, as the Frenchman powered through a physical Knicks defense...",
+        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1225%2Fr1764182_1024x576_16%2D9.jpg",
+        "publishedAt": "2026-12-26T19:40:24.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Celtics run regular-season win streak to 11 with blowout victory over Heat",
+        "link": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+        "summary": "Jayson Tatum scored 30 points with nine assists, and the Celtics extended their regular-season winning streak to 11 games by dismantling the Heat on F...",
+        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1225%2Fr1764146_1296x729_16%2D9.jpg",
+        "publishedAt": "2026-12-26T19:40:24.000Z",
+        "source": "ESPN"
+      }
+    ]
   },
   "nbaScoreboard": {
     "date": "2026-12-26",
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2026-12-26",
+    "rotationLabel": "Curated Rotation · 2026-12-27",
     "sections": [
       {
         "id": "data-storage",
@@ -522,27 +571,6 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "data-storage-1",
-            "sectionId": "data-storage",
-            "title": "The Log-Structured Merge-Tree (LSM-Tree)",
-            "authors": [
-              "Patrick O'Neil",
-              "Edward Cheng",
-              "Dieter Gawlick",
-              "Elizabeth O'Neil"
-            ],
-            "venue": "Acta Informatica",
-            "year": 1996,
-            "quality": "经典基础",
-            "categories": [
-              "storage",
-              "indexing"
-            ],
-            "link": "https://www.cs.umb.edu/~poneil/lsmtree.pdf",
-            "summary": "现代写优化存储引擎的源头之一，后来的 LevelDB、RocksDB 等系统都深受它影响。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "data-storage-2",
             "sectionId": "data-storage",
@@ -562,7 +590,7 @@
             ],
             "link": "https://research.google/pubs/pub27898/",
             "summary": "Google 的经典分布式存储系统论文，奠定了大规模结构化数据服务的工程范式。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "data-storage-3",
@@ -584,6 +612,27 @@
             "link": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
             "summary": "高可用键值存储系统的代表作，对后来的 NoSQL 和云数据库设计影响极大。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "data-storage-4",
+            "sectionId": "data-storage",
+            "title": "Dremel: Interactive Analysis of Web-Scale Datasets",
+            "authors": [
+              "Sergey Melnik",
+              "Andrey Gubarev",
+              "Jing Jing Long",
+              "Geoffrey Romer"
+            ],
+            "venue": "VLDB",
+            "year": 2010,
+            "quality": "顶会",
+            "categories": [
+              "analytics",
+              "columnar"
+            ],
+            "link": "https://research.google/pubs/pub36632/",
+            "summary": "交互式大数据分析系统代表作，也是现代列式分析引擎思路的重要来源。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -593,27 +642,6 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "computer-vision-2",
-            "sectionId": "computer-vision",
-            "title": "End-to-End Object Detection with Transformers",
-            "authors": [
-              "Nicolas Carion",
-              "Francisco Massa",
-              "Gabriel Synnaeve",
-              "Nicolas Usunier"
-            ],
-            "venue": "ECCV",
-            "year": 2020,
-            "quality": "顶会",
-            "categories": [
-              "detection",
-              "transformer"
-            ],
-            "link": "https://arxiv.org/abs/2005.12872",
-            "summary": "DETR 把 Transformer 正式带入目标检测，后来一系列视觉 transformer 检测器都和它有关。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "computer-vision-3",
             "sectionId": "computer-vision",
@@ -633,7 +661,7 @@
             ],
             "link": "https://arxiv.org/abs/2010.11929",
             "summary": "ViT 是视觉 Transformer 主线论文，后续大量视觉基础模型都建立在这条路线之上。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "computer-vision-4",
@@ -655,6 +683,27 @@
             "link": "https://arxiv.org/abs/2103.00020",
             "summary": "CLIP 是视觉语言预训练的经典代表，也是今天多模态大模型非常重要的前序工作。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "computer-vision-5",
+            "sectionId": "computer-vision",
+            "title": "Segment Anything",
+            "authors": [
+              "Alexander Kirillov",
+              "Eric Mintun",
+              "Nikhila Ravi",
+              "Hanzi Mao"
+            ],
+            "venue": "ICCV",
+            "year": 2023,
+            "quality": "顶会",
+            "categories": [
+              "segmentation",
+              "foundation model"
+            ],
+            "link": "https://arxiv.org/abs/2304.02643",
+            "summary": "SAM 把分割推向基础模型化，是近年视觉领域最有代表性的高影响力工作之一。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -664,27 +713,6 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "llm-memory-3",
-            "sectionId": "llm-memory",
-            "title": "RETRO: Improving Language Models by Retrieving From Trillions of Tokens",
-            "authors": [
-              "Sebastian Borgeaud",
-              "Arthur Mensch",
-              "Jordan Hoffmann",
-              "Trevor Cai"
-            ],
-            "venue": "DeepMind / arXiv",
-            "year": 2022,
-            "quality": "高影响力",
-            "categories": [
-              "retrieval",
-              "language model"
-            ],
-            "link": "https://arxiv.org/abs/2112.04426",
-            "summary": "把检索做成语言模型的一等公民，是大规模检索增强建模的重要路线。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "llm-memory-4",
             "sectionId": "llm-memory",
@@ -704,7 +732,7 @@
             ],
             "link": "https://arxiv.org/abs/2310.11511",
             "summary": "近一代高质量 RAG 代表作，把检索、生成和反思机制串成一个统一流程。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "llm-memory-5",
@@ -726,6 +754,27 @@
             "link": "https://arxiv.org/abs/2306.07174",
             "summary": "把长期记忆和检索结合起来，比较贴近真正可用的记忆库系统设计。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "llm-memory-6",
+            "sectionId": "llm-memory",
+            "title": "MemoRAG: Moving towards Next-Gen RAG Via Memory-Inspired Knowledge Discovery",
+            "authors": [
+              "Rulin Shao",
+              "Yue Liu",
+              "Shuo Wang",
+              "Yichi Zhang"
+            ],
+            "venue": "arXiv",
+            "year": 2024,
+            "quality": "新近代表作",
+            "categories": [
+              "RAG",
+              "memory bank"
+            ],
+            "link": "https://arxiv.org/abs/2409.05591",
+            "summary": "更贴近“记忆库”概念的工作，适合关注长期知识积累与调用策略时轮换展示。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -735,27 +784,6 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "agents-4",
-            "sectionId": "agents",
-            "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
-            "authors": [
-              "Guanzhi Wang",
-              "Yuqi Xie",
-              "Zixiang Zhou",
-              "Yujin Tang"
-            ],
-            "venue": "arXiv",
-            "year": 2023,
-            "quality": "高影响力",
-            "categories": [
-              "embodied agent",
-              "planning"
-            ],
-            "link": "https://arxiv.org/abs/2305.16291",
-            "summary": "把自动课程学习、技能库和持续探索结合起来，是 embodied agent 的代表工作。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "agents-5",
             "sectionId": "agents",
@@ -775,7 +803,7 @@
             ],
             "link": "https://arxiv.org/abs/2308.08155",
             "summary": "多 Agent 协同框架的代表之一，实际工程里也被很多系统直接借鉴。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "agents-6",
@@ -796,6 +824,28 @@
             ],
             "link": "https://arxiv.org/abs/2405.15793",
             "summary": "软件工程 Agent 的代表性论文之一，影响力和可落地性都很强。",
+            "trackLabel": "轮换精选"
+          },
+          {
+            "id": "agents-1",
+            "sectionId": "agents",
+            "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+            "authors": [
+              "Shunyu Yao",
+              "Jeffrey Zhao",
+              "Dian Yu",
+              "Nan Du"
+            ],
+            "venue": "ICLR",
+            "year": 2023,
+            "quality": "顶会",
+            "categories": [
+              "agent",
+              "reasoning",
+              "tool use"
+            ],
+            "link": "https://arxiv.org/abs/2210.03629",
+            "summary": "Agent 方向的经典必读，把推理链和行动步骤结合起来，影响极大。",
             "trackLabel": "轮换精选"
           }
         ]
