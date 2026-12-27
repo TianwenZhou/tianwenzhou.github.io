@@ -1,41 +1,33 @@
 {
-  "generatedAt": "2026-12-27T15:15:46.681Z",
+  "generatedAt": "2026-12-27T20:34:58.734Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
-      "temperature": -7,
+      "temperature": -5,
       "weatherCode": 0,
-      "windSpeed": 7
+      "windSpeed": 8
     },
     "today": {
-      "date": "2026-12-27",
-      "weatherCode": 0,
-      "description": "晴朗",
-      "max": 1,
-      "min": -12,
+      "date": "2026-12-28",
+      "weatherCode": 1,
+      "description": "基本晴",
+      "max": 2,
+      "min": -7,
       "precipitationProbability": 0
     },
     "forecast": [
       {
-        "date": "2026-12-27",
-        "weatherCode": 0,
-        "description": "晴朗",
-        "max": 1,
-        "min": -12,
-        "precipitationProbability": 0
-      },
-      {
         "date": "2026-12-28",
-        "weatherCode": 2,
-        "description": "局部多云",
+        "weatherCode": 1,
+        "description": "基本晴",
         "max": 2,
         "min": -7,
         "precipitationProbability": 0
       },
       {
         "date": "2026-12-29",
-        "weatherCode": 3,
-        "description": "阴天",
+        "weatherCode": 2,
+        "description": "局部多云",
         "max": 3,
         "min": -9,
         "precipitationProbability": 0
@@ -44,43 +36,60 @@
         "date": "2026-12-30",
         "weatherCode": 3,
         "description": "阴天",
-        "max": 2,
+        "max": 3,
         "min": -7,
         "precipitationProbability": 2
       },
       {
         "date": "2026-12-31",
-        "weatherCode": 3,
-        "description": "阴天",
-        "max": 0,
-        "min": -10,
+        "weatherCode": 71,
+        "description": "小雪",
+        "max": 1,
+        "min": -12,
         "precipitationProbability": 6
+      },
+      {
+        "date": "2027-01-01",
+        "weatherCode": 0,
+        "description": "晴朗",
+        "max": -3,
+        "min": -13,
+        "precipitationProbability": 0
       }
     ]
   },
   "classicQuote": {
-    "id": "zhuangzi-time",
-    "text": "人生天地之间，若白驹之过隙，忽然而已。",
-    "source": "《庄子》",
-    "author": "庄周",
-    "note": "事情很多的时候，更值得把注意力放在真正重要的事上。"
+    "id": "dream-red-mansions",
+    "text": "世事洞明皆学问，人情练达即文章。",
+    "source": "《红楼梦》",
+    "author": "曹雪芹",
+    "note": "技术之外，理解人和场景，往往更能拉开差距。"
   },
   "bookExcerpt": {
-    "id": "one-hundred-years-yellow",
-    "text": "许多年以后，面对行刑队，奥雷里亚诺·布恩迪亚上校将会想起父亲带他去见识冰块的那个遥远的下午。",
-    "book": "《百年孤独》",
-    "author": "加西亚·马尔克斯"
+    "id": "floating-life-lotus",
+    "text": "芸坐其侧，素手烹茶，窗外新荷微香，连晚风也像带着水意，从竹帘间一寸寸地漫进来。",
+    "book": "《浮生六记》",
+    "author": "沈复"
   },
   "featuredPlace": {
-    "id": "202612261600",
-    "title": "北极光，伊卢利萨特上空，格陵兰岛",
+    "id": "202612271600",
+    "title": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "冰山诞生的地方",
-    "image": "https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E4%BC%8A%E5%8D%A2%E5%88%A9%E8%90%A8%E7%89%B9&form=hpcapt&mkt=zh-cn"
+    "summary": "砂岩上的雕刻",
+    "image": "https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E4%B8%AD%E5%A4%AE%E9%82%A6%E7%93%9C%E5%BB%96%E5%B0%94%E5%A0%A1&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202612271600",
+      "title": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "砂岩上的雕刻",
+      "image": "https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E4%B8%AD%E5%A4%AE%E9%82%A6%E7%93%9C%E5%BB%96%E5%B0%94%E5%A0%A1&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202612261600",
       "title": "北极光，伊卢利萨特上空，格陵兰岛",
@@ -143,29 +152,20 @@
       "summary": "班夫的美景",
       "image": "https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E6%A2%A6%E8%8E%B2%E6%B9%96+%E7%8F%AD%E5%A4%AB%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202612191600",
-      "title": "哈姆诺伊上空的北极光，挪威",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "温暖极夜",
-      "image": "https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E6%8C%AA%E5%A8%81%E5%93%88%E5%A7%86%E8%AF%BA%E4%BC%8A&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2026-12-27",
-    "dateLabel": "12月27日",
+    "dateKey": "2026-12-28",
+    "dateLabel": "12月28日",
     "items": [
       {
-        "year": "2024",
-        "text": "韓國代理總統兼總理韓悳洙遭國會彈劾。",
-        "link": "https://zh.wikipedia.org/wiki/2024%E5%B9%B4"
+        "year": "2021",
+        "text": "全球遭到極端天氣肆虐，巴西巴伊亞州降下破紀錄豪雨，美國西北部降大雪，而東南部出現冬季罕見高溫。日本和中國大陸，持續受寒潮影響，大陸連最南邊的廣州，路面都結了冰。",
+        "link": "https://zh.wikipedia.org/wiki/2021%E5%B9%B4"
       },
       {
         "year": "2018",
-        "text": "緬甸西北部地區發生5.0級地震，震源深度91.8公里。",
+        "text": "埃及一輛載有14名越南遊客的旅遊巴在開羅市郊遇到炸彈襲擊，導致至少4人死亡。",
         "link": "https://zh.wikipedia.org/wiki/2018%E5%B9%B4"
       }
     ]
@@ -215,6 +215,22 @@
     ],
     "chinaSociety": [
       {
+        "title": "四川攀枝花市盐边县发生3.1级地震 震源深度9千米",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755711.shtml",
+        "summary": "中国地震台网正式测定：12月27日23时54分在四川攀枝花市盐边县(北纬27.07度，东经101.36度)发生3.1级地震，震源深度9千米。",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/28/e8c3201456f24ff28b72d6d738fb2240.jpg",
+        "publishedAt": "2026-12-27T16:10:41.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "楼道堆物屡禁不止 该如何治理？",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755708.shtml",
+        "summary": "楼道堆物在不少小区是屡禁不止的老问题，有人图方便随手堆放，有人觉得习以为常。",
+        "image": "",
+        "publishedAt": "2026-12-27T15:31:35.000Z",
+        "source": "中新网"
+      },
+      {
         "title": "鲫鱼为什么不适合随意放流？一条鲫鱼背后的放生之问",
         "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755707.shtml",
         "summary": "一条鲫鱼背后的放生之问",
@@ -237,25 +253,25 @@
         "image": "",
         "publishedAt": "2026-12-27T13:45:44.000Z",
         "source": "中新网"
-      },
-      {
-        "title": "聚焦中国特色城市发展道路等，与会专家共探新思路",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755699.shtml",
-        "summary": "中新网北京12月27日电 “学习贯彻党的二十届五中全会精神研讨会暨《千年丝绸之路 二十六座城》新书座谈会”26日在京举办。本次会议聚焦中国特色城市发展道路与现代化人民城市建设、城市文化传承保护与活化利用、城市文脉赓续与文明城市建设等重点领域的体系化学理化研究阐释，与会专家共同探索以党的创新理论为城市...",
-        "image": "",
-        "publishedAt": "2026-12-27T13:10:12.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "50名中美青年相聚春城 以文化为桥感知“七彩云南”",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755695.shtml",
-        "summary": "中新网昆明12月27日电 (时文枝)2026“七彩云南·滇韵流传”中美青年文化交流活动27日在昆明启动。7天时间，来自中美两国的50名青年将走进昆明市、玉溪市及楚雄彝族自治州等地参访，触摸滇韵文化鲜活脉络，感受“七彩云南”的魅力。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261227/c7c96d3f-a848-40cc-8cae-363e8db92120_zsite.jpg",
-        "publishedAt": "2026-12-27T13:05:41.000Z",
-        "source": "中新网"
       }
     ],
     "chinaFinance": [
+      {
+        "title": "今冬中国北方首船智利进口车厘子抵达天津港",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
+        "summary": "12月27日夜间，天津港迎来了2026-2027产季中国北方首船智利进口车厘子。",
+        "image": "",
+        "publishedAt": "2026-12-27T15:56:04.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "AI跑得快，影视业不必慌",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml",
+        "summary": "近日，美国人工智能公司OpenAI用一条AI自己“拍”的宣传片，发布了新一代旗舰模型GPT-6.3 Astra。随后几天，一批创作者用它制作的影像就出现在网上：《清明上河图》里的人物走街串巷，《流浪地球2》里的太空电梯被复刻，巴塞罗那圣家堂144年的建造过程被压缩成几十秒的视频。用代码也能“拍”片了...",
+        "image": "",
+        "publishedAt": "2026-12-27T15:53:00.000Z",
+        "source": "中新网"
+      },
       {
         "title": "让智能体干活 它们却集体“开小差”办婚礼 AI跑偏怎么管？",
         "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755703.shtml",
@@ -279,55 +295,39 @@
         "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261227/5991f2b0-4cc5-4e7a-bd1f-e7dc55a2c148_zsite.jpg",
         "publishedAt": "2026-12-27T13:06:55.000Z",
         "source": "中新网"
-      },
-      {
-        "title": "我国建立新药首发价格形成机制 让创新药更快惠及百姓",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755694.shtml",
-        "summary": "央视网消息(新闻联播)：国家医保局近日发布通知，建立新药首发价格形成机制，在价格政策、挂网服务上向高质量创新药品倾斜。",
-        "image": "",
-        "publishedAt": "2026-12-27T13:00:21.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "启动、开通、开工建设……重大工程项目刷新“进度条” 中国经济“新”潮澎湃",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755691.shtml",
-        "summary": "央视网消息：27日，中核集团江苏徐圩核能供热发电厂一期工程2号机组核岛建设全面启动，标志着该项目正式迈入双堆型、多机组并行建设新阶段。",
-        "image": "",
-        "publishedAt": "2026-12-27T12:59:21.000Z",
-        "source": "中新网"
       }
     ],
     "worldTop": [
+      {
+        "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+        "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+        "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b88/live/24789bd0-0206-11f2-a9ee-63164e9a10c6.jpg",
+        "publishedAt": "2026-12-27T20:01:39.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+        "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-27T18:18:37.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+        "publishedAt": "2026-12-27T17:51:10.000Z",
+        "source": "BBC"
+      },
       {
         "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
         "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
         "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
         "publishedAt": "2026-12-27T13:34:38.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-        "publishedAt": "2026-12-27T12:53:59.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-        "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-        "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
-        "publishedAt": "2026-12-27T12:01:12.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-        "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-        "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-        "publishedAt": "2026-12-27T09:13:58.000Z",
         "source": "BBC"
       },
       {
@@ -345,7 +345,15 @@
         "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
         "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
-        "publishedAt": "2026-12-27T14:00:47.000Z",
+        "publishedAt": "2026-12-27T19:16:26.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Historic Paris BHV department store closes after 170 years",
+        "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+        "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
+        "publishedAt": "2026-12-27T16:09:39.000Z",
         "source": "BBC"
       },
       {
@@ -357,27 +365,19 @@
         "source": "CNN"
       },
       {
+        "title": "Record rush to court before no-fault evictions ended",
+        "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+        "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1609/live/761b3f00-f8a7-11f1-94a5-a7bbb50a8a75.jpg",
+        "publishedAt": "2026-12-27T08:03:38.000Z",
+        "source": "BBC"
+      },
+      {
         "title": "Boxing Day sales footfall down 11% year on year",
         "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
         "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
         "publishedAt": "2026-12-26T18:08:04.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Returning a gift? That could cost you",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZktqclVTNmExaWplSlhJMkk3MUZSMGJ0RV93UTl2WlljV1ZpNzFFTER0MzkxWGh3LXdXdkU1WkdtZWRsNVcxTGJPMC1wa3dvdTV2cEhIUU9sMGxaN05MMnhDQ3dzcHdZWW1QTQ?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-26T10:00:21.000Z",
-        "source": "CNN"
-      },
-      {
-        "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-        "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-        "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
-        "publishedAt": "2026-12-26T09:50:53.000Z",
         "source": "BBC"
       }
     ],
@@ -467,35 +467,35 @@
     ],
     "international": [
       {
+        "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+        "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+        "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b88/live/24789bd0-0206-11f2-a9ee-63164e9a10c6.jpg",
+        "publishedAt": "2026-12-27T20:01:39.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+        "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-27T18:18:37.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+        "publishedAt": "2026-12-27T17:51:10.000Z",
+        "source": "BBC"
+      },
+      {
         "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
         "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
         "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
         "publishedAt": "2026-12-27T13:34:38.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-        "publishedAt": "2026-12-27T12:53:59.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-        "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-        "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
-        "publishedAt": "2026-12-27T12:01:12.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-        "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-        "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-        "publishedAt": "2026-12-27T09:13:58.000Z",
         "source": "BBC"
       },
       {
@@ -514,7 +514,7 @@
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2026-12-27",
+    "rotationLabel": "Curated Rotation · 2026-12-28",
     "sections": [
       {
         "id": "data-storage",
@@ -522,27 +522,6 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "data-storage-2",
-            "sectionId": "data-storage",
-            "title": "Bigtable: A Distributed Storage System for Structured Data",
-            "authors": [
-              "Fay Chang",
-              "Jeffrey Dean",
-              "Sanjay Ghemawat",
-              "Wilson C. Hsieh"
-            ],
-            "venue": "OSDI",
-            "year": 2006,
-            "quality": "顶会",
-            "categories": [
-              "distributed systems",
-              "database"
-            ],
-            "link": "https://research.google/pubs/pub27898/",
-            "summary": "Google 的经典分布式存储系统论文，奠定了大规模结构化数据服务的工程范式。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "data-storage-3",
             "sectionId": "data-storage",
@@ -562,7 +541,7 @@
             ],
             "link": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
             "summary": "高可用键值存储系统的代表作，对后来的 NoSQL 和云数据库设计影响极大。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "data-storage-4",
@@ -584,6 +563,26 @@
             "link": "https://research.google/pubs/pub36632/",
             "summary": "交互式大数据分析系统代表作，也是现代列式分析引擎思路的重要来源。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "data-storage-5",
+            "sectionId": "data-storage",
+            "title": "The FAISS Library",
+            "authors": [
+              "Jeff Johnson",
+              "Matthijs Douze",
+              "Herve Jegou"
+            ],
+            "venue": "IEEE T-BD",
+            "year": 2021,
+            "quality": "高影响力",
+            "categories": [
+              "vector search",
+              "ANN"
+            ],
+            "link": "https://arxiv.org/abs/2401.08281",
+            "summary": "向量检索领域最常用的基础库之一，理解它有助于把握向量数据库背后的核心算法。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -593,27 +592,6 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "computer-vision-3",
-            "sectionId": "computer-vision",
-            "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
-            "authors": [
-              "Alexey Dosovitskiy",
-              "Lucas Beyer",
-              "Alexander Kolesnikov",
-              "Dirk Weissenborn"
-            ],
-            "venue": "ICLR",
-            "year": 2021,
-            "quality": "顶会",
-            "categories": [
-              "vision transformer",
-              "classification"
-            ],
-            "link": "https://arxiv.org/abs/2010.11929",
-            "summary": "ViT 是视觉 Transformer 主线论文，后续大量视觉基础模型都建立在这条路线之上。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "computer-vision-4",
             "sectionId": "computer-vision",
@@ -633,7 +611,7 @@
             ],
             "link": "https://arxiv.org/abs/2103.00020",
             "summary": "CLIP 是视觉语言预训练的经典代表，也是今天多模态大模型非常重要的前序工作。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "computer-vision-5",
@@ -655,6 +633,27 @@
             "link": "https://arxiv.org/abs/2304.02643",
             "summary": "SAM 把分割推向基础模型化，是近年视觉领域最有代表性的高影响力工作之一。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "computer-vision-6",
+            "sectionId": "computer-vision",
+            "title": "DINOv2: Learning Robust Visual Features without Supervision",
+            "authors": [
+              "Maxime Oquab",
+              "Timothée Darcet",
+              "Théo Moutakanni",
+              "Huy V. Vo"
+            ],
+            "venue": "arXiv / Meta",
+            "year": 2023,
+            "quality": "高影响力",
+            "categories": [
+              "self-supervised",
+              "representation"
+            ],
+            "link": "https://arxiv.org/abs/2304.07193",
+            "summary": "近年非常强的视觉表示学习工作，实际应用和迁移能力都很突出。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -664,27 +663,6 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "llm-memory-4",
-            "sectionId": "llm-memory",
-            "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
-            "authors": [
-              "Akari Asai",
-              "Zequn Zhang",
-              "Avirup Sil",
-              "Hannaneh Hajishirzi"
-            ],
-            "venue": "ICLR",
-            "year": 2024,
-            "quality": "顶会",
-            "categories": [
-              "RAG",
-              "self-reflection"
-            ],
-            "link": "https://arxiv.org/abs/2310.11511",
-            "summary": "近一代高质量 RAG 代表作，把检索、生成和反思机制串成一个统一流程。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "llm-memory-5",
             "sectionId": "llm-memory",
@@ -704,7 +682,7 @@
             ],
             "link": "https://arxiv.org/abs/2306.07174",
             "summary": "把长期记忆和检索结合起来，比较贴近真正可用的记忆库系统设计。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "llm-memory-6",
@@ -726,6 +704,27 @@
             "link": "https://arxiv.org/abs/2409.05591",
             "summary": "更贴近“记忆库”概念的工作，适合关注长期知识积累与调用策略时轮换展示。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "llm-memory-1",
+            "sectionId": "llm-memory",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "authors": [
+              "Patrick Lewis",
+              "Ethan Perez",
+              "Aleksandra Piktus",
+              "Fabio Petroni"
+            ],
+            "venue": "NeurIPS",
+            "year": 2020,
+            "quality": "顶会",
+            "categories": [
+              "RAG",
+              "retrieval"
+            ],
+            "link": "https://arxiv.org/abs/2005.11401",
+            "summary": "RAG 的奠基论文，今天绝大多数知识增强问答、企业知识库方案都能追溯到这篇。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -735,27 +734,6 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "agents-5",
-            "sectionId": "agents",
-            "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
-            "authors": [
-              "Qingyun Wu",
-              "Gagan Bansal",
-              "Jiaqi Zhang",
-              "Yiran Wu"
-            ],
-            "venue": "COLM",
-            "year": 2024,
-            "quality": "新近代表作",
-            "categories": [
-              "multi-agent",
-              "framework"
-            ],
-            "link": "https://arxiv.org/abs/2308.08155",
-            "summary": "多 Agent 协同框架的代表之一，实际工程里也被很多系统直接借鉴。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "agents-6",
             "sectionId": "agents",
@@ -775,7 +753,7 @@
             ],
             "link": "https://arxiv.org/abs/2405.15793",
             "summary": "软件工程 Agent 的代表性论文之一，影响力和可落地性都很强。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "agents-1",
@@ -797,6 +775,27 @@
             ],
             "link": "https://arxiv.org/abs/2210.03629",
             "summary": "Agent 方向的经典必读，把推理链和行动步骤结合起来，影响极大。",
+            "trackLabel": "轮换精选"
+          },
+          {
+            "id": "agents-2",
+            "sectionId": "agents",
+            "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+            "authors": [
+              "Timo Schick",
+              "Jane Dwivedi-Yu",
+              "Roberta Dessì",
+              "Ari Holtzman"
+            ],
+            "venue": "NeurIPS",
+            "year": 2023,
+            "quality": "顶会",
+            "categories": [
+              "tool use",
+              "agent"
+            ],
+            "link": "https://arxiv.org/abs/2302.04761",
+            "summary": "工具调用主线论文之一，今天很多 function calling 和 agent tool use 都能和它对上脉络。",
             "trackLabel": "轮换精选"
           }
         ]
