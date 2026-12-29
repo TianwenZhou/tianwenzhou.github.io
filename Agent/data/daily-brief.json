@@ -1,29 +1,21 @@
 {
-  "generatedAt": "2026-12-29T12:20:30.714Z",
+  "generatedAt": "2026-12-29T22:10:04.227Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
-      "temperature": -2,
-      "weatherCode": 0,
-      "windSpeed": 5
+      "temperature": -6,
+      "weatherCode": 3,
+      "windSpeed": 3
     },
     "today": {
-      "date": "2026-12-29",
-      "weatherCode": 0,
-      "description": "晴朗",
-      "max": 4,
-      "min": -7,
+      "date": "2026-12-30",
+      "weatherCode": 3,
+      "description": "阴天",
+      "max": 3,
+      "min": -6,
       "precipitationProbability": 0
     },
     "forecast": [
-      {
-        "date": "2026-12-29",
-        "weatherCode": 0,
-        "description": "晴朗",
-        "max": 4,
-        "min": -7,
-        "precipitationProbability": 0
-      },
       {
         "date": "2026-12-30",
         "weatherCode": 3,
@@ -38,7 +30,7 @@
         "description": "阴天",
         "max": 0,
         "min": -11,
-        "precipitationProbability": 4
+        "precipitationProbability": 0
       },
       {
         "date": "2027-01-01",
@@ -50,37 +42,54 @@
       },
       {
         "date": "2027-01-02",
+        "weatherCode": 2,
+        "description": "局部多云",
+        "max": 3,
+        "min": -9,
+        "precipitationProbability": 0
+      },
+      {
+        "date": "2027-01-03",
         "weatherCode": 1,
         "description": "基本晴",
-        "max": 2,
+        "max": 5,
         "min": -8,
         "precipitationProbability": 0
       }
     ]
   },
   "classicQuote": {
-    "id": "mencius-perseverance",
-    "text": "虽千万人，吾往矣。",
-    "source": "《孟子》",
-    "author": "孟子",
-    "note": "认准方向之后，关键是稳稳地往前走。"
+    "id": "records-historical",
+    "text": "桃李不言，下自成蹊。",
+    "source": "《史记》",
+    "author": "司马迁",
+    "note": "真正有分量的作品，本身就会替你说话。"
   },
   "bookExcerpt": {
-    "id": "red-mansion-snow",
-    "text": "只见大地白茫茫一片真干净，山川树木都隐在雪光里，天地像忽然静下来，只余风过回廊的细响。",
-    "book": "《红楼梦》",
-    "author": "曹雪芹"
+    "id": "remembrance-madeleine",
+    "text": "那一点点浸过茶水的点心，忽然把整个旧日时光都唤醒了，仿佛往昔并未消失，只是沉在心底等待一个气味。",
+    "book": "《追忆似水年华》",
+    "author": "马塞尔·普鲁斯特"
   },
   "featuredPlace": {
-    "id": "202612281600",
-    "title": "巧克力山，薄荷岛，菲律宾",
+    "id": "202612291600",
+    "title": "卡拉肖堡，阿布鲁佐大区，意大利",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "初尝巧克力山",
-    "image": "https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E8%8F%B2%E5%BE%8B%E5%AE%BE%E8%96%84%E8%8D%B7%E5%B2%9B%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%B1%B1&form=hpcapt&mkt=zh-cn"
+    "summary": "云端堡垒",
+    "image": "https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E6%84%8F%E5%A4%A7%E5%88%A9%E9%98%BF%E5%B8%83%E9%B2%81%E4%BD%90%E5%A4%A7%E5%8C%BA&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202612291600",
+      "title": "卡拉肖堡，阿布鲁佐大区，意大利",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "云端堡垒",
+      "image": "https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E6%84%8F%E5%A4%A7%E5%88%A9%E9%98%BF%E5%B8%83%E9%B2%81%E4%BD%90%E5%A4%A7%E5%8C%BA&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202612281600",
       "title": "巧克力山，薄荷岛，菲律宾",
@@ -143,175 +152,182 @@
       "summary": "披上璀璨灯饰",
       "image": "https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E7%A9%B9%E9%A1%B6+%E7%88%B1%E4%B8%81%E5%A0%A1+%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202612211600",
-      "title": "七孔桥，昆明湖，颐和园，北京，中国",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "最长之夜的金色光芒",
-      "image": "https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E5%86%AC%E8%87%B3&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2026-12-29",
-    "dateLabel": "12月29日",
+    "dateKey": "2026-12-30",
+    "dateLabel": "12月30日",
     "items": [
       {
-        "year": "2024",
-        "text": "濟州航空一架波音737-800客機在全羅南道務安國際機場降落時衝出跑道撞牆起火，造成179人死亡、2人受傷。",
-        "link": "https://zh.wikipedia.org/wiki/2024%E5%B9%B4"
+        "year": "2020",
+        "text": "也门南部亞丁省亞丁國際機場發生大規模爆炸和槍擊事件大規模爆炸和槍擊事件，造成至少26人死亡及50人受傷。",
+        "link": "https://zh.wikipedia.org/wiki/2020%E5%B9%B4"
       },
       {
-        "year": "2021",
-        "text": "香港警務處國家安全處拘捕民主派網路媒體《立場新聞》6名高層及前高層人員，其後《立場新聞》宣布停止運作。",
-        "link": "https://zh.wikipedia.org/wiki/2021%E5%B9%B4"
+        "year": "2018",
+        "text": "《跨太平洋夥伴全面進展協定》（CPTPP）正式生效。",
+        "link": "https://zh.wikipedia.org/wiki/2018%E5%B9%B4"
       }
     ]
   },
   "news": {
     "chinaTop": [
       {
-        "title": "报告：2026年全国一般公共预算安排职业教育经费超4200亿元",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756804.shtml",
-        "summary": "中新网北京12月29日电 (记者 李京泽 谢雁冰)全国人大常委会执法检查组关于检查《中华人民共和国职业教育法》实施情况的报告29日提请十四届全国人大常委会第二十六次会议审议。报告指出，2026年，全国一般公共预算安排职业教育经费超4200亿元(人民币，下同)，比上年增长6%以上。",
+        "title": "新华解码｜促发展、惠民生，解读2027年关税调整方案",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-30/10756949.shtml",
+        "summary": "新华社北京12月28日电 题：促发展、惠民生，解读2027年关税调整方案",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T12:06:00.000Z",
+        "publishedAt": "2026-12-29T16:35:55.000Z",
         "source": "中新网"
       },
       {
-        "title": "“十四五”期间青藏高原生态系统水源涵养功能增加4.23%",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756815.shtml",
-        "summary": "中新社北京12月29日电 (记者 李京泽 谢雁冰)一份29日提请十四届全国人大常委会第二十六次会议审议的报告指出，与“十三五”相比，“十四五”期间青藏高原生态系统质量为优和良等级的面积占比提高了1.12%，水源涵养和土壤保持功能分别增加了4.23%和1.53%。",
+        "title": "欢迎来中餐馆｜中国味道 融入各国民众烟火日常",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756913.shtml",
+        "summary": "“吃中餐时我们围坐一桌，加深了友谊，也巩固了亲情。”",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T11:56:19.000Z",
+        "publishedAt": "2026-12-29T14:07:19.000Z",
         "source": "中新网"
       },
       {
-        "title": "一年来北京市人大代表共提出建议1045件 均依法按期办结",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756793.shtml",
-        "summary": "中新网北京12月29日电(记者 陈杭)一年来，北京市人大代表依照法定程序共提出建议1045件。截至目前，所有建议均依法按期办结并答复代表。北京市人大常委会优化培育生成，推动建议内容质量不断提升，同时深化专项督办效能，推动建议工作与立法监督贯通融合。",
+        "title": "联合国官员：这些新指数可见证中国绿色发展新进阶",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756911.shtml",
+        "summary": "联合国开发计划署人类发展报告办公室主任佩德罗·孔塞桑、联合国开发计划署驻华代表李司帆(Stefan Liller)12月24日在《中国日报》撰文称，创新政策和国际合作可以推动人类发展与生态可持续性相结合，以此应对全球差距，实现人与自然的共同繁荣。以下为文章全文：",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T11:18:09.000Z",
+        "publishedAt": "2026-12-29T14:04:17.000Z",
         "source": "中新网"
       },
       {
-        "title": "福建试点进口台湾家用电器及微型计算机产品认证结果采信便利化",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756784.shtml",
-        "summary": "中新社福州12月29日电 (记者 闫旭)记者从29日于福州举行的新闻发布会上获悉，福建试点实施进口台湾家用电器及微型计算机产品认证结果采信便利化措施，支持台湾企业在平潭综合实验区对台小额商品交易市场销售优势产品。",
+        "title": "外交部介绍澜沧江－湄公河合作第五次领导人会议相关情况",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756907.shtml",
+        "summary": "12月29日，外交部发言人毛宁主持例行记者会。有记者就澜沧江-湄公河合作第五次领导人会议有关情况提问。",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T11:13:28.000Z",
+        "publishedAt": "2026-12-29T13:56:23.000Z",
         "source": "中新网"
       },
       {
-        "title": "2026年中国航天发射次数达99次 创历史新高",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756760.shtml",
-        "summary": "中新社北京12月29日电 据中国国家航天局29日消息，2026年，中国航天发射99次，发射次数再创新高，其中，商业航天发射66次，占全年航天发射次数的三分之二。",
+        "title": "中方谴责美国对古巴发动打击 专家：中国站在公平正义一边",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756900.shtml",
+        "summary": "中新社北京12月29日电 (记者 郭超凯)美军28日对古巴发动精准打击。事件发生后，中国外交部28日第一时间阐明严正立场，敦促美方立即停止对古巴的军事行动、封锁制裁等任何形式的胁迫施压。",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T10:46:11.000Z",
+        "publishedAt": "2026-12-29T13:50:14.000Z",
         "source": "中新网"
       }
     ],
     "chinaSociety": [
       {
-        "title": "山西高平非遗彩灯绽放北大校园",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756838.shtml",
-        "summary": "中新网北京12月29日电 (记者 应妮)20余盏来自山西高平的非遗彩灯28日晚点亮北京大学的未名湖畔。“燕园灯韵·高平非遗彩灯展”点灯仪式在此举行。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261229/3e8ded3c-1d65-40b6-ae58-c7d34f941941_zsite.jpg",
-        "publishedAt": "2026-12-29T12:08:56.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "福建海警位金门附近海域依法开展常态执法巡查",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756814.shtml",
-        "summary": "中新社北京12月29日电 中国海警局东海分局新闻发言人朱安庆29日表示，当日，福建海警山洲舰编队依据《中华人民共和国海警法》，位金门附近海域开展常态化执法巡查。",
+        "title": "这样的“保险”很有风险！警惕几类骗局→",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756954.shtml",
+        "summary": "今日，中国保险行业协会发布关于警惕冒用保险机构及从业人员名义开展非法金融活动的风险提示。",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T11:57:43.000Z",
+        "publishedAt": "2026-12-29T17:40:01.000Z",
         "source": "中新网"
       },
       {
-        "title": "四川电网12项迎峰度冬重点工程全部进入试运行",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756834.shtml",
-        "summary": "中新网成都12月29日电 (刘忠俊 高珩瑞 谢春艳)12月29日，四川达州市宣汉南220千伏输变电工程成功带电，四川电网2026年12项迎峰度冬重点工程至此全部进入试运行阶段，电网供电保障能力进一步增强。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261229/be0daaf4-c347-47c3-a940-28f4e0181046_zsite.jpg",
-        "publishedAt": "2026-12-29T11:56:31.000Z",
-        "source": "中新网"
-      },
-      {
-        "title": "福建新增两个台胞购物离境退税口岸",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756826.shtml",
-        "summary": "中新网福州12月29日电 (记者 闫旭)福建省29日发布贯彻落实《中共中央 国务院关于支持福建探索海峡两岸融合发展新路 建设两岸融合发展示范区的意见》第六批19条政策措施，其中包括新增台胞购物离境退税口岸。",
+        "title": "“好好吃饭”！饭碗里的新变化：吃饱、吃好、吃放心",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756950.shtml",
+        "summary": "光明网讯中央农村工作会议明确提出“要着力保障粮食等重要农产品稳定供给，统筹保数量、保多样、保质量，做好农资保供稳价，切实抓好农业防灾减灾。”",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T11:56:11.000Z",
+        "publishedAt": "2026-12-29T16:38:41.000Z",
         "source": "中新网"
       },
       {
-        "title": "特写：当青春遇见AI，县域如何作答？",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756830.shtml",
-        "summary": "中新网温州12月29日电(傅飞扬 蔡甜甜)“以前总觉得，世界那么大，我想去看看；现在才发现，脚下这片热土，就有很多值得探索的地方。”近日，在浙江温州乐清市政务服务中心“魔鱼空间”，温州理工学院电子与电气工程学院大一学生陈如涵感慨道。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261229/a175b93f-20e7-4f59-9f7b-fd1dcb2d13d4_zsite.jpg",
-        "publishedAt": "2026-12-29T11:53:05.000Z",
+        "title": "今年这些民生政策直达家门口 呵护“一老一小”更暖心",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756946.shtml",
+        "summary": "今年，国家推出一系列针对性举措，用心用情办好民生实事，让“一老一小”得到更细致、更温暖的呵护。",
+        "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
+        "publishedAt": "2026-12-29T16:23:02.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "江西企业家畅谈社会责任：以实干护民生 以责任促发展",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756942.shtml",
+        "summary": "中新网南昌12月29日电 题：江西企业家畅谈社会责任：以实干护民生 以责任促发展",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261229/a7152e14-c311-437b-a9bf-2dd067d8ea69_zsite.jpg",
+        "publishedAt": "2026-12-29T15:35:05.000Z",
+        "source": "中新网"
+      },
+      {
+        "title": "评论：C919见证9000万人次，广州白云机场写下开放新刻度",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756937.shtml",
+        "summary": "中新网广州12月29日电 (记者 王华)12月29日14时28分，一架身披大美湾区号涂装的国产大飞机C919，降落在广州白云国际机场(简称：白云机场)，见证该机场年旅客吞吐量首次突破9000万人次的历史性时刻。这个数字，标记着该机场作为国际航空枢纽的热度、中国民航跃升的刻度，也彰显中国高水平开放的吸...",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261229/f4d887f5-45e3-4fad-9c07-7b52a7cd898e_zsite.jpg",
+        "publishedAt": "2026-12-29T15:24:32.000Z",
         "source": "中新网"
       }
     ],
     "chinaFinance": [
       {
-        "title": "中国六部门：延续并优化实施财政金融协同促内需政策",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756805.shtml",
-        "summary": "中新社北京12月29日电 (记者 赵建华)中国财政部、国家发改委、工业和信息化部、商务部、中国人民银行、国家金融监管总局等六部门29日宣布，延续并优化实施财政金融协同促内需政策。",
+        "title": "细节里有温度 2026我们这样走过",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-30/10756948.shtml",
+        "summary": "财经老王丨细节里有温度 2026我们这样走过",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T12:05:32.000Z",
+        "publishedAt": "2026-12-29T16:34:04.000Z",
         "source": "中新网"
       },
       {
-        "title": "北京亦庄今年工业总产值预计突破7800亿元、增长超12%",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756798.shtml",
-        "summary": "中新网北京12月29日电 (记者 杜燕)北京经济技术开发区(又称“北京亦庄”)29日召开2027年度工作会。北京经开区有关负责人介绍，初步统计，北京经开区地区生产总值增速预计继续领跑头部国家级经开区；工业总产值预计突破7800亿元、增长超12%。“十五五”开局之年，服务国家战略的成效更实，现代化产业...",
+        "title": "企业利润增长14.8%，电子行业利润翻番",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-30/10756947.shtml",
+        "summary": "1至11月，规模以上工业企业利润同比增长14.8%；营业收入利润率为5.68%，同比提高0.41个百分点……国家统计局最新数据显示，前11月，我国工业生产平稳，新动能加快成长壮大。",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T11:56:11.000Z",
+        "publishedAt": "2026-12-29T16:26:22.000Z",
         "source": "中新网"
       },
       {
-        "title": "北京丰台OPC创新社区连片成势 “一人”力量汇聚发展新动能",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756796.shtml",
-        "summary": "中新网北京12月29日电 在北京市丰台区，从大红门老旧批发市场改造的产业园区到承载科学传播使命的文化综合体，从地铁10号线沿线的青创空间到专业孵化器载体，一批定位各异的OPC（一人公司）创新社区连片成势，为超级个体创业者提供从工位、算力到订单、资本的全链条支撑。记者今天从北京市丰台区了解到，截至20...",
-        "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T11:54:55.000Z",
+        "title": "（经济观察）“运单”变“信用”，郑州外贸企业“有单不敢接”能否破局？",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756940.shtml",
+        "summary": "中新网郑州12月29日电 (陈贵洋)郑州航空港经济综合实验区(以下简称郑州航空港区)近日在全国首发“丝路通达”“丝路通途”两款物流金融产品，尝试将仓单、运单等真实数据转化为银行授信依据。业内认为，此举瞄准的是通道流量持续走高背后的老问题：不少郑州外贸企业长期“有单不敢接”。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261229/1ddf3108-ed58-40a4-8f90-3db4f122c0c6_zsite.jpg",
+        "publishedAt": "2026-12-29T15:31:35.000Z",
         "source": "中新网"
       },
       {
-        "title": "多家支付机构银企直联业务端口遭AI入侵 公安机关提示风险",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
-        "summary": "中新网北京12月29日电 公安部刑侦局29日称，近日，网络黑客借助AI攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2026/12/29/64966fa70cca407c93a99cceb9cd8f77.jpg",
-        "publishedAt": "2026-12-29T11:53:31.000Z",
+        "title": "2026中国跨境电商行业蓝皮书在深首发",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756939.shtml",
+        "summary": "中新网深圳12月29日电 (记者 索有为)由深圳市跨境电子商务协会(简称“深跨协”)主办的2027跨境电商行业数据报告大会29日在深圳举行，《2026年中国跨境电商行业蓝皮书》在会上正式首发，同时深跨协发布2027年度战略规划。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261229/ec8e7b2f-18db-43c9-8099-4f04f0cd38e2_zsite.jpg",
+        "publishedAt": "2026-12-29T15:30:12.000Z",
         "source": "中新网"
       },
       {
-        "title": "天津国资国企前11月增加值、净利润实现双增长",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756808.shtml",
-        "summary": "中新网天津12月29日电 (孙翼飞)记者从天津市政府新闻办29日举行的发布会上获悉，今年1至11月，天津市国资委监管企业实现增加值同比增长1.1%，净利润同比增长1.6%，其中经营类企业净利润实现两位数增速，全员劳动生产率同比增长4.3%，均好于全国平均水平。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261229/cf1fb063-fce9-40c5-abca-7404f7aba67e_zsite.jpg",
-        "publishedAt": "2026-12-29T11:51:55.000Z",
+        "title": "宁夏电网统调装机突破1亿千瓦 新能源装机占比超65%",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756938.shtml",
+        "summary": "中新网银川12月29日电 (记者 于晶)12月29日，随着中衡直流配套龙轩第一风电场第三批35.75万千瓦风电机组并入电网，宁夏电网统调装机达到10002万千瓦，历史性突破1亿千瓦。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2026/261229/9e115cc3-f3f6-4218-83d4-8a8d7390b343_zsite.jpeg",
+        "publishedAt": "2026-12-29T15:24:26.000Z",
         "source": "中新网"
       }
     ],
     "worldTop": [
       {
-        "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-        "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-        "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
-        "publishedAt": "2026-12-29T11:19:52.000Z",
+        "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+        "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+        "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+        "publishedAt": "2026-12-29T21:34:32.000Z",
         "source": "BBC"
       },
       {
-        "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-        "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-        "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
-        "publishedAt": "2026-12-29T09:13:04.000Z",
+        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-29T20:40:58.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+        "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+        "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
+        "publishedAt": "2026-12-29T17:54:00.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "One dead and five injured after California Sikh temple shooting",
+        "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+        "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg",
+        "publishedAt": "2026-12-29T14:27:41.000Z",
         "source": "BBC"
       },
       {
@@ -321,32 +337,24 @@
         "image": "",
         "publishedAt": "2026-12-29T04:50:02.000Z",
         "source": "CNN"
-      },
-      {
-        "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-        "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-        "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
-        "publishedAt": "2026-12-29T01:41:10.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Protests against US strikes on Cuba flare up around the world",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pM0h6cjhMd0s0WjVSX1A5ZTlCV1VIOGxDenRTMENfUjFiLXlCUktfTnJBRnBVTnFXbFFzTEgycmtDeHl6aTM1LWpuOC1JTGxZd2xwRkFscDhpdHZfTWIzY3VKbXJOeHVWSFB3TDVtczdjbGs4SjQweFF0NA?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-29T00:36:00.000Z",
-        "source": "CNN"
       }
     ],
     "worldBusiness": [
       {
-        "title": "Discounter retailer Poundstretcher on brink of administration",
+        "title": "Discount retailer Poundstretcher on brink of administration",
         "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
         "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
-        "publishedAt": "2026-12-29T11:59:19.000Z",
+        "publishedAt": "2026-12-29T16:18:28.000Z",
         "source": "BBC"
+      },
+      {
+        "title": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY1BET1BfMGIybENlSUM4Y2JIUVVOS0ZoOWhfS1pSQ2d6TmIzT09vOUxJbEhocUZ4Y2dSR1AzY2NzOTRHQW9UY3J5dFFiX3dpbC1JRFhxdEZ5NXFveXNCM2s4VnJaM2VjbmtfdkdXTFlERUFYZTBBTTFiUGFLZVJGRTZ3cnFWQQ?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-12-29T12:00:20.000Z",
+        "source": "CNN"
       },
       {
         "title": "The future of data centers is tiny",
@@ -371,17 +379,25 @@
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
         "publishedAt": "2026-12-28T09:25:52.000Z",
         "source": "BBC"
-      },
-      {
-        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-        "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-        "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-        "publishedAt": "2026-12-28T08:29:23.000Z",
-        "source": "BBC"
       }
     ],
     "worldTech": [
+      {
+        "title": "The future of data centers is tiny",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yNDBOY0lOWHc5OEJRSjBRVDFQcTM1LTlWb0wwSG1ySnZZWERPM01RVFBrWlhtTnk0U2lrUXRRNHJWT05fV29Scjd4THp6X0lGbXRvZDhEREJKS1FKb0ZWWXl6WjBoVG50bkNWbVROYw?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-12-29T09:00:22.000Z",
+        "source": "CNN"
+      },
+      {
+        "title": "Trump’s own explanations deepen confusion over Cuba next steps",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2psOE5WaWJUdHZ3X3h3TG5od2JDVXo1ZldRUmhNV0oyUWhfSUtIUEVURV8wU1BZXzJOeGJnTmY1RklGWVNhWFRqeDVNcHVhRGhoNTY5eEZhUUxDeHRxQUxrWEdRa1dqdkFEV0ltdWZ5d2JuQy1iamlGb0N1cDNwcDNiZw?oc=5",
+        "summary": "",
+        "image": "",
+        "publishedAt": "2026-12-29T05:01:20.000Z",
+        "source": "CNN"
+      },
       {
         "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
         "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
@@ -399,87 +415,87 @@
         "source": "CNN"
       },
       {
-        "title": "Jensen Huang forced Washington to get serious on China. Here come the consequences",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dDRJb0lhY2JRTmFiVFYzcWJtYVZWSWJjTkRSLVVuTG1DN0RjeUNmSTVCSHNoUWFzUlZsNHNkaTFKanFtT2NoVUFYNXN0X0IzcGx0d1lyVWVIeDNGaGVJMHNBLUZLX3drWkxadnhRNkhlMU1VT1hJZnB0UHI?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-28T10:00:22.000Z",
-        "source": "CNN"
-      },
-      {
         "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
         "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
         "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
         "publishedAt": "2026-12-28T03:37:58.000Z",
         "source": "BBC"
-      },
-      {
-        "title": "Indian courts have more than 50 million pending cases - can AI help?",
-        "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-        "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
-        "publishedAt": "2026-12-28T00:20:31.000Z",
-        "source": "BBC"
       }
     ],
     "domestic": [
       {
-        "title": "报告：2026年全国一般公共预算安排职业教育经费超4200亿元",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756804.shtml",
-        "summary": "中新网北京12月29日电 (记者 李京泽 谢雁冰)全国人大常委会执法检查组关于检查《中华人民共和国职业教育法》实施情况的报告29日提请十四届全国人大常委会第二十六次会议审议。报告指出，2026年，全国一般公共预算安排职业教育经费超4200亿元(人民币，下同)，比上年增长6%以上。",
+        "title": "新华解码｜促发展、惠民生，解读2027年关税调整方案",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-30/10756949.shtml",
+        "summary": "新华社北京12月28日电 题：促发展、惠民生，解读2027年关税调整方案",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T12:06:00.000Z",
+        "publishedAt": "2026-12-29T16:35:55.000Z",
         "source": "中新网"
       },
       {
-        "title": "“十四五”期间青藏高原生态系统水源涵养功能增加4.23%",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756815.shtml",
-        "summary": "中新社北京12月29日电 (记者 李京泽 谢雁冰)一份29日提请十四届全国人大常委会第二十六次会议审议的报告指出，与“十三五”相比，“十四五”期间青藏高原生态系统质量为优和良等级的面积占比提高了1.12%，水源涵养和土壤保持功能分别增加了4.23%和1.53%。",
+        "title": "欢迎来中餐馆｜中国味道 融入各国民众烟火日常",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756913.shtml",
+        "summary": "“吃中餐时我们围坐一桌，加深了友谊，也巩固了亲情。”",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T11:56:19.000Z",
+        "publishedAt": "2026-12-29T14:07:19.000Z",
         "source": "中新网"
       },
       {
-        "title": "一年来北京市人大代表共提出建议1045件 均依法按期办结",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756793.shtml",
-        "summary": "中新网北京12月29日电(记者 陈杭)一年来，北京市人大代表依照法定程序共提出建议1045件。截至目前，所有建议均依法按期办结并答复代表。北京市人大常委会优化培育生成，推动建议内容质量不断提升，同时深化专项督办效能，推动建议工作与立法监督贯通融合。",
+        "title": "联合国官员：这些新指数可见证中国绿色发展新进阶",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756911.shtml",
+        "summary": "联合国开发计划署人类发展报告办公室主任佩德罗·孔塞桑、联合国开发计划署驻华代表李司帆(Stefan Liller)12月24日在《中国日报》撰文称，创新政策和国际合作可以推动人类发展与生态可持续性相结合，以此应对全球差距，实现人与自然的共同繁荣。以下为文章全文：",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T11:18:09.000Z",
+        "publishedAt": "2026-12-29T14:04:17.000Z",
         "source": "中新网"
       },
       {
-        "title": "福建试点进口台湾家用电器及微型计算机产品认证结果采信便利化",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756784.shtml",
-        "summary": "中新社福州12月29日电 (记者 闫旭)记者从29日于福州举行的新闻发布会上获悉，福建试点实施进口台湾家用电器及微型计算机产品认证结果采信便利化措施，支持台湾企业在平潭综合实验区对台小额商品交易市场销售优势产品。",
+        "title": "外交部介绍澜沧江－湄公河合作第五次领导人会议相关情况",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756907.shtml",
+        "summary": "12月29日，外交部发言人毛宁主持例行记者会。有记者就澜沧江-湄公河合作第五次领导人会议有关情况提问。",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T11:13:28.000Z",
+        "publishedAt": "2026-12-29T13:56:23.000Z",
         "source": "中新网"
       },
       {
-        "title": "2026年中国航天发射次数达99次 创历史新高",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756760.shtml",
-        "summary": "中新社北京12月29日电 据中国国家航天局29日消息，2026年，中国航天发射99次，发射次数再创新高，其中，商业航天发射66次，占全年航天发射次数的三分之二。",
+        "title": "中方谴责美国对古巴发动打击 专家：中国站在公平正义一边",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756900.shtml",
+        "summary": "中新社北京12月29日电 (记者 郭超凯)美军28日对古巴发动精准打击。事件发生后，中国外交部28日第一时间阐明严正立场，敦促美方立即停止对古巴的军事行动、封锁制裁等任何形式的胁迫施压。",
         "image": "https://www.chinanews.com.cn/ad2008/U947P4T175D633F27513DT20261228093822.jpg",
-        "publishedAt": "2026-12-29T10:46:11.000Z",
+        "publishedAt": "2026-12-29T13:50:14.000Z",
         "source": "中新网"
       }
     ],
     "international": [
       {
-        "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-        "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-        "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
-        "publishedAt": "2026-12-29T11:19:52.000Z",
+        "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+        "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+        "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+        "publishedAt": "2026-12-29T21:34:32.000Z",
         "source": "BBC"
       },
       {
-        "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-        "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-        "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
-        "publishedAt": "2026-12-29T09:13:04.000Z",
+        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-29T20:40:58.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+        "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+        "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
+        "publishedAt": "2026-12-29T17:54:00.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "One dead and five injured after California Sikh temple shooting",
+        "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+        "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg",
+        "publishedAt": "2026-12-29T14:27:41.000Z",
         "source": "BBC"
       },
       {
@@ -488,22 +504,6 @@
         "summary": "",
         "image": "",
         "publishedAt": "2026-12-29T04:50:02.000Z",
-        "source": "CNN"
-      },
-      {
-        "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-        "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-        "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
-        "publishedAt": "2026-12-29T01:41:10.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Protests against US strikes on Cuba flare up around the world",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pM0h6cjhMd0s0WjVSX1A5ZTlCV1VIOGxDenRTMENfUjFiLXlCUktfTnJBRnBVTnFXbFFzTEgycmtDeHl6aTM1LWpuOC1JTGxZd2xwRkFscDhpdHZfTWIzY3VKbXJOeHVWSFB3TDVtczdjbGs4SjQweFF0NA?oc=5",
-        "summary": "",
-        "image": "",
-        "publishedAt": "2026-12-29T00:36:00.000Z",
         "source": "CNN"
       }
     ],
@@ -514,7 +514,7 @@
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2026-12-29",
+    "rotationLabel": "Curated Rotation · 2026-12-30",
     "sections": [
       {
         "id": "data-storage",
@@ -522,27 +522,6 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "data-storage-4",
-            "sectionId": "data-storage",
-            "title": "Dremel: Interactive Analysis of Web-Scale Datasets",
-            "authors": [
-              "Sergey Melnik",
-              "Andrey Gubarev",
-              "Jing Jing Long",
-              "Geoffrey Romer"
-            ],
-            "venue": "VLDB",
-            "year": 2010,
-            "quality": "顶会",
-            "categories": [
-              "analytics",
-              "columnar"
-            ],
-            "link": "https://research.google/pubs/pub36632/",
-            "summary": "交互式大数据分析系统代表作，也是现代列式分析引擎思路的重要来源。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "data-storage-5",
             "sectionId": "data-storage",
@@ -561,7 +540,7 @@
             ],
             "link": "https://arxiv.org/abs/2401.08281",
             "summary": "向量检索领域最常用的基础库之一，理解它有助于把握向量数据库背后的核心算法。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "data-storage-6",
@@ -583,6 +562,27 @@
             "link": "https://papers.nips.cc/paper_files/paper/2019/hash/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Abstract.html",
             "summary": "大规模向量检索的代表性工作，兼顾磁盘索引、精度和吞吐，工程价值非常高。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "data-storage-1",
+            "sectionId": "data-storage",
+            "title": "The Log-Structured Merge-Tree (LSM-Tree)",
+            "authors": [
+              "Patrick O'Neil",
+              "Edward Cheng",
+              "Dieter Gawlick",
+              "Elizabeth O'Neil"
+            ],
+            "venue": "Acta Informatica",
+            "year": 1996,
+            "quality": "经典基础",
+            "categories": [
+              "storage",
+              "indexing"
+            ],
+            "link": "https://www.cs.umb.edu/~poneil/lsmtree.pdf",
+            "summary": "现代写优化存储引擎的源头之一，后来的 LevelDB、RocksDB 等系统都深受它影响。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -592,27 +592,6 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "computer-vision-5",
-            "sectionId": "computer-vision",
-            "title": "Segment Anything",
-            "authors": [
-              "Alexander Kirillov",
-              "Eric Mintun",
-              "Nikhila Ravi",
-              "Hanzi Mao"
-            ],
-            "venue": "ICCV",
-            "year": 2023,
-            "quality": "顶会",
-            "categories": [
-              "segmentation",
-              "foundation model"
-            ],
-            "link": "https://arxiv.org/abs/2304.02643",
-            "summary": "SAM 把分割推向基础模型化，是近年视觉领域最有代表性的高影响力工作之一。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "computer-vision-6",
             "sectionId": "computer-vision",
@@ -632,7 +611,7 @@
             ],
             "link": "https://arxiv.org/abs/2304.07193",
             "summary": "近年非常强的视觉表示学习工作，实际应用和迁移能力都很突出。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "computer-vision-1",
@@ -654,6 +633,27 @@
             "link": "https://arxiv.org/abs/1512.03385",
             "summary": "ResNet 是现代视觉 backbone 的里程碑，理解它基本等于理解深层网络训练的拐点。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "computer-vision-2",
+            "sectionId": "computer-vision",
+            "title": "End-to-End Object Detection with Transformers",
+            "authors": [
+              "Nicolas Carion",
+              "Francisco Massa",
+              "Gabriel Synnaeve",
+              "Nicolas Usunier"
+            ],
+            "venue": "ECCV",
+            "year": 2020,
+            "quality": "顶会",
+            "categories": [
+              "detection",
+              "transformer"
+            ],
+            "link": "https://arxiv.org/abs/2005.12872",
+            "summary": "DETR 把 Transformer 正式带入目标检测，后来一系列视觉 transformer 检测器都和它有关。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -663,27 +663,6 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "llm-memory-6",
-            "sectionId": "llm-memory",
-            "title": "MemoRAG: Moving towards Next-Gen RAG Via Memory-Inspired Knowledge Discovery",
-            "authors": [
-              "Rulin Shao",
-              "Yue Liu",
-              "Shuo Wang",
-              "Yichi Zhang"
-            ],
-            "venue": "arXiv",
-            "year": 2024,
-            "quality": "新近代表作",
-            "categories": [
-              "RAG",
-              "memory bank"
-            ],
-            "link": "https://arxiv.org/abs/2409.05591",
-            "summary": "更贴近“记忆库”概念的工作，适合关注长期知识积累与调用策略时轮换展示。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "llm-memory-1",
             "sectionId": "llm-memory",
@@ -703,7 +682,7 @@
             ],
             "link": "https://arxiv.org/abs/2005.11401",
             "summary": "RAG 的奠基论文，今天绝大多数知识增强问答、企业知识库方案都能追溯到这篇。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "llm-memory-2",
@@ -725,6 +704,27 @@
             "link": "https://arxiv.org/abs/2203.08913",
             "summary": "将外部记忆机制引入 Transformer，是长期记忆和可扩展上下文方向的重要代表作。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "llm-memory-3",
+            "sectionId": "llm-memory",
+            "title": "RETRO: Improving Language Models by Retrieving From Trillions of Tokens",
+            "authors": [
+              "Sebastian Borgeaud",
+              "Arthur Mensch",
+              "Jordan Hoffmann",
+              "Trevor Cai"
+            ],
+            "venue": "DeepMind / arXiv",
+            "year": 2022,
+            "quality": "高影响力",
+            "categories": [
+              "retrieval",
+              "language model"
+            ],
+            "link": "https://arxiv.org/abs/2112.04426",
+            "summary": "把检索做成语言模型的一等公民，是大规模检索增强建模的重要路线。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -734,28 +734,6 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "agents-1",
-            "sectionId": "agents",
-            "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
-            "authors": [
-              "Shunyu Yao",
-              "Jeffrey Zhao",
-              "Dian Yu",
-              "Nan Du"
-            ],
-            "venue": "ICLR",
-            "year": 2023,
-            "quality": "顶会",
-            "categories": [
-              "agent",
-              "reasoning",
-              "tool use"
-            ],
-            "link": "https://arxiv.org/abs/2210.03629",
-            "summary": "Agent 方向的经典必读，把推理链和行动步骤结合起来，影响极大。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "agents-2",
             "sectionId": "agents",
@@ -775,7 +753,7 @@
             ],
             "link": "https://arxiv.org/abs/2302.04761",
             "summary": "工具调用主线论文之一，今天很多 function calling 和 agent tool use 都能和它对上脉络。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "agents-3",
@@ -796,6 +774,27 @@
             ],
             "link": "https://arxiv.org/abs/2304.03442",
             "summary": "Agent 社会模拟的代表作，对长期记忆、规划和多主体交互都有直接启发。",
+            "trackLabel": "轮换精选"
+          },
+          {
+            "id": "agents-4",
+            "sectionId": "agents",
+            "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+            "authors": [
+              "Guanzhi Wang",
+              "Yuqi Xie",
+              "Zixiang Zhou",
+              "Yujin Tang"
+            ],
+            "venue": "arXiv",
+            "year": 2023,
+            "quality": "高影响力",
+            "categories": [
+              "embodied agent",
+              "planning"
+            ],
+            "link": "https://arxiv.org/abs/2305.16291",
+            "summary": "把自动课程学习、技能库和持续探索结合起来，是 embodied agent 的代表工作。",
             "trackLabel": "轮换精选"
           }
         ]
