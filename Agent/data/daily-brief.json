@@ -1,86 +1,51 @@
 {
-  "generatedAt": "2027-01-01T12:39:11.719Z",
+  "generatedAt": "2027-01-01T22:11:02.790Z",
   "weather": {
     "location": "北京市海淀区",
     "current": {
-      "temperature": -5,
-      "weatherCode": 1,
-      "windSpeed": 5
+      "temperature": "--",
+      "weatherCode": 0,
+      "windSpeed": "--"
     },
     "today": {
-      "date": "2027-01-01",
-      "weatherCode": 1,
-      "description": "基本晴",
-      "max": -2,
-      "min": -13,
-      "precipitationProbability": 0
+      "max": "--",
+      "min": "--",
+      "precipitationProbability": "--"
     },
-    "forecast": [
-      {
-        "date": "2027-01-01",
-        "weatherCode": 1,
-        "description": "基本晴",
-        "max": -2,
-        "min": -13,
-        "precipitationProbability": 0
-      },
-      {
-        "date": "2027-01-02",
-        "weatherCode": 1,
-        "description": "基本晴",
-        "max": 4,
-        "min": -8,
-        "precipitationProbability": 0
-      },
-      {
-        "date": "2027-01-03",
-        "weatherCode": 1,
-        "description": "基本晴",
-        "max": 5,
-        "min": -8,
-        "precipitationProbability": 0
-      },
-      {
-        "date": "2027-01-04",
-        "weatherCode": 0,
-        "description": "晴朗",
-        "max": 1,
-        "min": -7,
-        "precipitationProbability": 0
-      },
-      {
-        "date": "2027-01-05",
-        "weatherCode": 2,
-        "description": "局部多云",
-        "max": 0,
-        "min": -8,
-        "precipitationProbability": 0
-      }
-    ]
+    "forecast": []
   },
   "classicQuote": {
-    "id": "mencius-perseverance",
-    "text": "虽千万人，吾往矣。",
-    "source": "《孟子》",
-    "author": "孟子",
-    "note": "认准方向之后，关键是稳稳地往前走。"
+    "id": "records-historical",
+    "text": "桃李不言，下自成蹊。",
+    "source": "《史记》",
+    "author": "司马迁",
+    "note": "真正有分量的作品，本身就会替你说话。"
   },
   "bookExcerpt": {
-    "id": "red-mansion-snow",
-    "text": "只见大地白茫茫一片真干净，山川树木都隐在雪光里，天地像忽然静下来，只余风过回廊的细响。",
-    "book": "《红楼梦》",
-    "author": "曹雪芹"
+    "id": "remembrance-madeleine",
+    "text": "那一点点浸过茶水的点心，忽然把整个旧日时光都唤醒了，仿佛往昔并未消失，只是沉在心底等待一个气味。",
+    "book": "《追忆似水年华》",
+    "author": "马塞尔·普鲁斯特"
   },
   "featuredPlace": {
-    "id": "202612311600",
-    "title": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚",
+    "id": "202701011600",
+    "title": "倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国",
     "location": "Bing Daily Image",
     "region": "Daily Scenic",
-    "summary": "新年小憩",
-    "image": "https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-    "link": "https://www.bing.com/search?q=%E5%85%83%E6%97%A6&form=hpcapt&mkt=zh-cn"
+    "summary": "群峰挺立，湖光映照",
+    "image": "https://www.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+    "link": "https://www.bing.com/search?q=%E6%B3%95%E5%9B%BD%E5%8B%83%E6%9C%97%E5%B3%B0%E5%B1%B1%E7%BE%A4&form=hpcapt&mkt=zh-cn"
   },
   "featuredPlaces": [
+    {
+      "id": "202701011600",
+      "title": "倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国",
+      "location": "Bing Daily Image",
+      "region": "Daily Scenic",
+      "summary": "群峰挺立，湖光映照",
+      "image": "https://www.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+      "link": "https://www.bing.com/search?q=%E6%B3%95%E5%9B%BD%E5%8B%83%E6%9C%97%E5%B3%B0%E5%B1%B1%E7%BE%A4&form=hpcapt&mkt=zh-cn"
+    },
     {
       "id": "202612311600",
       "title": "在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚",
@@ -143,199 +108,190 @@
       "summary": "去户外透透气",
       "image": "https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
       "link": "https://www.bing.com/search?q=%E8%8B%B1%E6%A0%BC%E5%85%B0%E5%B3%B0%E5%8C%BA%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn"
-    },
-    {
-      "id": "202612241600",
-      "title": "冬日里的驯鹿，拉普兰大区，芬兰",
-      "location": "Bing Daily Image",
-      "region": "Daily Scenic",
-      "summary": "节日快乐！",
-      "image": "https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
-      "link": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn"
     }
   ],
   "todayInHistory": {
-    "dateKey": "2027-01-01",
-    "dateLabel": "1月1日",
+    "dateKey": "2027-01-02",
+    "dateLabel": "1月2日",
     "items": [
       {
-        "year": "2026",
-        "text": "瑞士瓦萊州一家酒吧發生爆炸並引發火災，造成至少47人死亡、115人受傷。",
-        "link": "https://zh.wikipedia.org/wiki/2026%E5%B9%B4"
+        "year": "2024",
+        "text": "日本航空一架空中巴士A350客機在東京國際機場與海上保安廳公務機相撞起火，導致公務機上5人死亡、1人受傷，客機迫降。",
+        "link": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%88%AA%E7%A9%BA"
       },
       {
-        "year": "2024",
-        "text": "日本石川縣能登半島發生Mj 7.6地震，造成236人死亡、1,279人受傷。",
-        "link": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E7%B8%A3"
+        "year": "2020",
+        "text": "中華民國空軍UH-60M黑鷹直升機於烏來山區墜毀。",
+        "link": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%A9%BA%E8%BB%8D"
       }
     ]
   },
   "news": {
     "chinaTop": [
       {
-        "title": "拥抱时代 共创未来——告别2026，你好2027",
-        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758724.shtml",
-        "summary": "在变局中抓住一切可能",
-        "image": "",
-        "publishedAt": "2027-01-01T12:32:15.000Z",
+        "title": "习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
+        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml",
+        "summary": "中新网1月1日电 题：习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2027/01/01/07743d07ee7d484c8b74728f528f1ec2.jpg",
+        "publishedAt": "2027-01-01T14:27:06.000Z",
         "source": "中新网"
       },
       {
-        "title": "共祝新年好、祖国好 2027年元旦升国旗仪式纪实",
-        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758715.shtml",
-        "summary": "新年第一天",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2027/01/01/f4afe649591a4972a762d05577d47d38.jpg",
-        "publishedAt": "2027-01-01T12:20:40.000Z",
+        "title": "加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响",
+        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758756.shtml",
+        "summary": "中国国际电视台(CGTN)开播10周年之际，习近平总书记致信祝贺，向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候，并对加强国际传播能力建设提出殷切期望。总书记的贺信在中央广播电视总台广大干部职工和外国专家、友人中引发热烈反响。",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2027/01/01/chinanews/MEIZI_YUNSHI/onair/79ED6E5466F04BE58634665C5D41664C.mp4",
+        "publishedAt": "2027-01-01T13:59:30.000Z",
         "source": "中新网"
       },
       {
-        "title": "一起奔赴2027",
-        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758486.shtml",
-        "summary": "在二〇二七年新年贺词中，习近平主席说：“幸福是每个人心中的美好向往，是点亮千家万户的那盏灯，需要大家一起创造和守护。”",
-        "image": "https://poss-videocloud.cns.com.cn/oss/2027/01/01/chinanews/MEIZI_YUNSHI/onair/E12271D86A7B4AC897C32C8C846EB495.mp4",
-        "publishedAt": "2027-01-01T12:13:08.000Z",
+        "title": "足迹·2026",
+        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758746.shtml",
+        "summary": "让我们循着习近平总书记的足迹，回顾2026年“十五五”开局起步的精彩画卷，团结一心、拼搏进取，带着热爱和期许，一起奔赴2027。",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2027/01/01/chinanews/MEIZI_YUNSHI/onair/A4982ECE329E47EB9D3138E494A5AD1C.mp4",
+        "publishedAt": "2027-01-01T13:59:14.000Z",
         "source": "中新网"
       },
       {
-        "title": "拾光纪·新年贺词中，习主席一次次深情寄语台湾同胞",
-        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758487.shtml",
-        "summary": "“常念乡音无改，最是故乡月明。”“谁也无法割断我们的血脉亲情，谁也不能阻挡祖国统一的历史大势！”历年新年贺词中，习近平主席一次次深情寄语台湾同胞。",
-        "image": "https://poss-videocloud.cns.com.cn/oss/2027/01/01/chinanews/MEIZI_YUNSHI/onair/A78B77E7F829481C902AB179D58751AB.mp4",
-        "publishedAt": "2027-01-01T12:13:06.000Z",
+        "title": "学习手记·聆听新年贺词｜“新新三样”擦亮中国名片",
+        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758748.shtml",
+        "summary": "“‘新新三样’擦亮中国名片”，在2027年新年贺词里，习近平总书记点赞以人工智能、机器人、创新药为代表的中国创新产业。",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2027/01/01/b2b8b29a80a14378bc2940a0611c8b40.jpg",
+        "publishedAt": "2027-01-01T13:58:40.000Z",
         "source": "中新网"
       },
       {
-        "title": "2027年1月全国自然灾害风险形势发布 部分地区雪灾风险高",
-        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758687.shtml",
-        "summary": "中新网1月1日电 据应急管理部微信公众号消息，近日，国家防灾减灾救灾委员会办公室、应急管理部会同自然资源部、水利部、农业农村部、中国气象局、国家能源局、国家林草局等部门召开会商会，对2027年1月全国自然灾害风险形势进行会商研判。",
-        "image": "",
-        "publishedAt": "2027-01-01T11:59:51.000Z",
+        "title": "2026年，习近平总书记带领我们开局起步",
+        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758745.shtml",
+        "summary": "时代滚滚向前，正是砥砺实干、勇毅担当，让一个个关键时刻化为镌刻征程的历史坐标。",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2027/01/01/ea33a584ee694a1f970c7a37bbd3c9f1.jpg",
+        "publishedAt": "2027-01-01T13:56:26.000Z",
         "source": "中新网"
       }
     ],
     "chinaSociety": [
       {
-        "title": "会宁5.8级地震灾区群众热热乎乎迎新年",
-        "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758725.shtml",
-        "summary": "2026年最后一天",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2027/01/01/397ad4e002e04a7e8cfcd9af950ffd67.jpg",
-        "publishedAt": "2027-01-01T12:34:01.000Z",
+        "title": "军属电子凭证让优待服务和实惠触手可及",
+        "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758789.shtml",
+        "summary": "为贯彻落实《中华人民共和国军人地位和权益保障法》有关要求，从今天(1月1日)开始，正式启用军人家属证。",
+        "image": "",
+        "publishedAt": "2027-01-01T15:39:40.000Z",
         "source": "中新网"
       },
       {
-        "title": "免签红利持续释放 郑州迎来新年首批入境旅客",
-        "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758702.shtml",
-        "summary": "中新网郑州1月1日电 (张楠 郎玲 刘龙龙)据郑州出入境边防检查站消息，2027年1月1日0时45分，由韩国首尔飞来的ZE853次航班落地郑州新郑国际机场，机上110名旅客成为郑州航空口岸新年首批入境旅客。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2027/270101/0e66dddc-8ee9-464e-be98-821698af12be_zsite.jpg",
-        "publishedAt": "2027-01-01T12:13:46.000Z",
+        "title": "（走进中国乡村）飞天鳌鱼带火古村夜游 安徽唐模留住八方游客",
+        "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758784.shtml",
+        "summary": "中新社安徽黄山1月1日电 题：飞天鳌鱼带火古村夜游 安徽唐模留住八方游客",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2027/270101/5380feec-b07a-48b9-94c7-63e4b994b5f5_zsite.jpeg",
+        "publishedAt": "2027-01-01T14:19:01.000Z",
         "source": "中新网"
       },
       {
-        "title": "河南五市协同立法保护、开发南太行旅游资源",
-        "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758701.shtml",
-        "summary": "中新网安阳1月1日电 (记者 韩章云)2027年1月1日，《安阳市南太行山区旅游发展促进条例》(简称《条例》)正式施行。这是河南省首部以山域生态空间为对象的协同立法实践，由安阳牵头，联合鹤壁、新乡、焦作、济源，统筹保护、开发南太行旅游资源，打破一山多治、分段发展的旧格局。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2027/270101/81123077-d5cf-4124-acdf-14e2b07634ad_zsite.jpg",
-        "publishedAt": "2027-01-01T12:11:31.000Z",
+        "title": "四十载灯火映长安 西安城墙新春灯会启幕",
+        "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758785.shtml",
+        "summary": "中新社西安1月1日电 (记者 杨英琦 梅镱泷)2027年1月1日晚，随着2027长安灯会亮灯仪式举行，西安城墙、西安大唐芙蓉园两处的数十组花灯次第点亮，有600多年历史的西安明城墙迎来第四十届新春灯会。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2027/270101/046c7bb8-4d35-4bf0-8f7a-92480825f0a8_zsite.jpg",
+        "publishedAt": "2027-01-01T14:18:07.000Z",
         "source": "中新网"
       },
       {
-        "title": "元旦国铁广州局预计发送旅客296.7万人次",
-        "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758698.shtml",
-        "summary": "中新网广州1月1日电 (郭军 张晓敏 黄瑜楚)据国铁广州局1日通报，元旦假期首日，国铁广州局迎来客流高峰，预计发送旅客296.7万人次，较去年同期增加2.5万人次，增幅0.8%，将创下历史同期新高。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2027/270101/4ac20e45-c883-4936-9421-564b0dbcbf2e_zsite.jpg",
-        "publishedAt": "2027-01-01T12:06:39.000Z",
+        "title": "广州元旦结婚登记量创历年单日新高",
+        "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758777.shtml",
+        "summary": "中新社广州1月1日电 (记者 蔡敏婕)2027年1月1日，广州各民政局婚姻登记处迎来领证高峰。截至当天19时，广州共办理结婚登记2662对，刷新广州历年单日结婚登记量纪录。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2027/270101/df3c93fb-4ad5-427f-aed8-cbbff8cb8426_zsite.jpg",
+        "publishedAt": "2027-01-01T13:56:34.000Z",
         "source": "中新网"
       },
       {
-        "title": "从毛乌素沙地到万里海疆 海警执法员的元旦值守",
-        "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758697.shtml",
-        "summary": "中新网台州1月1日电 题：从毛乌素沙地到万里海疆 海警执法员的元旦值守",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2027/270101/8268680c-5b28-4caf-909e-220b84f29c85_zsite.jpg",
-        "publishedAt": "2027-01-01T11:54:44.000Z",
+        "title": "“中国早春茶之乡”开采季见闻：好山好水育好茶 多元业态拓市场",
+        "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758763.shtml",
+        "summary": "中新网海南白沙1月1日电 (陈英清)1月1日，中国大部分地方还处于寒冬里，而在位于海南岛中部山区的白沙黎族自治县，茶农已经背起茶篓穿行茶垄间，开始采摘早春茶。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2027/270101/4cc77e66-0dfb-4ce9-a4e5-46be37d9b39c_zsite.jpg",
+        "publishedAt": "2027-01-01T13:27:32.000Z",
         "source": "中新网"
       }
     ],
     "chinaFinance": [
       {
-        "title": "扩容提质——消费蓄能增长的焕新答卷",
-        "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758722.shtml",
-        "summary": "新华社旗下四大财经媒体看“十五五”开局成绩单｜扩容提质——消费蓄能增长的焕新答卷",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2027/01/01/ddad6e69ce3247698a08d3076c36ba5c.jpg",
-        "publishedAt": "2027-01-01T12:23:52.000Z",
+        "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
+        "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
+        "summary": "2026年12月31日收盘，纽商所2027年2月交割的黄金期货价格报每盎司3596.70美元，上涨1.79%。但从全年看，2026年国际金价累计下跌约17%，创2013年以来最大年度跌幅，并终结了自2023年以来连续三年上涨的势头。",
+        "image": "",
+        "publishedAt": "2027-01-01T15:48:13.000Z",
         "source": "中新网"
       },
       {
-        "title": "“六张网”强基赋能 撑起高质量发展“骨架”",
-        "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758717.shtml",
-        "summary": "焦点访谈｜“六张网”强基赋能 撑起高质量发展“骨架”",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2027/01/01/7e0dd3ea851b4462bd1b8d8fbf33c994.jpg",
-        "publishedAt": "2027-01-01T12:22:28.000Z",
+        "title": "福建平潭税收新政实施 首票入区退税货物、保税进口货物通关",
+        "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml",
+        "summary": "中新社平潭1月1日电 (记者 闫旭)2027年1月1日起，平潭主岛实施货物“一线”放开、“二线”管住的税收政策。",
+        "image": "https://i2.chinanews.com.cn/simg/ypt/2027/270101/d319d371-1f2c-444a-9ffe-3341c5b44e94_zsite.jpg",
+        "publishedAt": "2027-01-01T13:31:38.000Z",
         "source": "中新网"
       },
       {
-        "title": "旺市大集华南首展登陆深圳 点亮深港跨年消费",
-        "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758703.shtml",
-        "summary": "中新网深圳1月1日电 (记者 索有为)“旺市大集”华南首展1日在深圳领展中心城启幕，活动为期三天，以“逛旺市，有旺事”为核心，联动广府“行花街、行大运”传统民俗，不仅为深圳市民带来了一场集吃、喝、玩、乐于一体的综合性消费体验，更为粤港澳大湾区注入了浓浓的“旺”气。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2027/270101/ece2010e-a46d-48dc-b8a0-46533332b604_zsite.jpg",
-        "publishedAt": "2027-01-01T12:13:34.000Z",
+        "title": "云南算力聚合平台上线 助力AI产业发展",
+        "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
+        "summary": "中新网昆明1月1日电 (李茜茜 姚鸿杰)云南省昆明市五华区委宣传部1日消息，“算聚五华·词联万千”云枢算力聚合平台暨词元超市上线仪式于2026年12月31日在云南五华跨境数字产业园举行。该平台的正式投用，标志着五华区集约算力供给体系建设取得阶段性成果，也意味着云南省面向南亚东南亚的算力服务、词元交易...",
+        "image": "",
+        "publishedAt": "2027-01-01T13:28:02.000Z",
         "source": "中新网"
       },
       {
-        "title": "珠海机场2026年旅客吞吐量达1323万人次",
-        "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758704.shtml",
-        "summary": "中新网珠海1月1日电 (记者 邓媛雯)珠海机场1日披露的2026年度运行数据显示，珠海机场全年完成旅客吞吐量1323万人次，保障航班起降9.08万架次，全年通达航点增至83个。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2027/270101/8ee23cb3-e138-4d14-a609-ebe598680dcf_zsite.jpg",
-        "publishedAt": "2027-01-01T12:13:12.000Z",
+        "title": "2026年杭州二手房网签约8.79万套",
+        "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758762.shtml",
+        "summary": "中新网杭州1月1日电(奚金燕)据杭州贝壳研究院1月1日发布数据，2026年杭州二手房网签约8.79万套，较2025年的8.8456万套小幅下降约0.6%，整体保持基本稳定，成交量位居近六年第三。",
+        "image": "",
+        "publishedAt": "2027-01-01T13:26:50.000Z",
         "source": "中新网"
       },
       {
-        "title": "平台：大批外国游客将中国选为新年旅行首站",
-        "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758683.shtml",
-        "summary": "中新社北京1月1日电 (记者 刘亮)中国在线旅游平台去哪儿1月1日公布的数据显示，当天，中国各大景区迎来客流高峰；多座举办热门演唱会的城市迎来酒店预订热潮；随着入境政策更加便利，大批外国游客将中国选为新年旅行第一站。",
-        "image": "https://i2.chinanews.com.cn/simg/ypt/2027/270101/c2539b2b-46d7-4c09-967d-328cc8dccefd_zsite.jpg",
-        "publishedAt": "2027-01-01T11:42:50.000Z",
+        "title": "美《2026年网联汽车安全法案》成法 中国机电商会：严重关切、坚决反对",
+        "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758732.shtml",
+        "summary": "12月30日，美方将《2026年网联汽车安全法案》签署成法。该法以“国家安全”为名，行产业保护之实，对中国网联汽车及相关软硬件企业设置系统性市场准入壁垒。中国机电产品进出口商会对此表示严重关切和坚决反对。",
+        "image": "",
+        "publishedAt": "2027-01-01T12:43:31.000Z",
         "source": "中新网"
       }
     ],
     "worldTop": [
       {
-        "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-        "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-        "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
-        "publishedAt": "2027-01-01T11:53:42.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "In pictures: World rings in new year with spectacular celebrations",
-        "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-        "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
-        "publishedAt": "2027-01-01T11:47:07.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
         "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
         "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-        "publishedAt": "2027-01-01T11:03:29.000Z",
+        "publishedAt": "2027-01-01T20:09:27.000Z",
         "source": "BBC"
       },
       {
-        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-        "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
-        "publishedAt": "2027-01-01T10:41:37.000Z",
+        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+        "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+        "publishedAt": "2027-01-01T18:18:02.000Z",
         "source": "BBC"
       },
       {
-        "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-        "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-        "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
-        "publishedAt": "2027-01-01T06:13:43.000Z",
+        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2027-01-01T17:37:50.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Inside Havana shipyard targeted by US strikes",
+        "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+        "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+        "publishedAt": "2027-01-01T17:12:38.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+        "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+        "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
+        "publishedAt": "2027-01-01T15:21:46.000Z",
         "source": "BBC"
       }
     ],
@@ -407,11 +363,11 @@
         "source": "CNN"
       },
       {
-        "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hQWFua0J6M19IZTZ6UklpU0ozQkthWjNQRUJQM3N6UGFBenl0LVl5VkVZWTN4ZVFWTTByWERkZnNuQjM1QVIwWXFCSXNSN0Z2SERJMXpBUmNtY3A1QTJWbGt3TzNfVlZHcEZFbFpSVVh6NzdGV2M4SmNaSFQ?oc=5",
+        "title": "BMNR Stock Quote Price and Forecast",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WNTBTM29WcHRLUHNZdXdMV3p5cklSUkRQYW4yUWxwNy1CYldPdjNzNzJmRzUyR1g3QkR3WGZMMXY1VVhnOGFXSmNYcjNuUFlQ?oc=5",
         "summary": "",
         "image": "",
-        "publishedAt": "2026-12-30T22:23:01.000Z",
+        "publishedAt": "2026-12-30T21:15:21.000Z",
         "source": "CNN"
       },
       {
@@ -425,96 +381,145 @@
     ],
     "domestic": [
       {
-        "title": "拥抱时代 共创未来——告别2026，你好2027",
-        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758724.shtml",
-        "summary": "在变局中抓住一切可能",
-        "image": "",
-        "publishedAt": "2027-01-01T12:32:15.000Z",
+        "title": "习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
+        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml",
+        "summary": "中新网1月1日电 题：习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2027/01/01/07743d07ee7d484c8b74728f528f1ec2.jpg",
+        "publishedAt": "2027-01-01T14:27:06.000Z",
         "source": "中新网"
       },
       {
-        "title": "共祝新年好、祖国好 2027年元旦升国旗仪式纪实",
-        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758715.shtml",
-        "summary": "新年第一天",
-        "image": "https://i2.chinanews.com.cn/simg/cmshd/2027/01/01/f4afe649591a4972a762d05577d47d38.jpg",
-        "publishedAt": "2027-01-01T12:20:40.000Z",
+        "title": "加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响",
+        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758756.shtml",
+        "summary": "中国国际电视台(CGTN)开播10周年之际，习近平总书记致信祝贺，向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候，并对加强国际传播能力建设提出殷切期望。总书记的贺信在中央广播电视总台广大干部职工和外国专家、友人中引发热烈反响。",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2027/01/01/chinanews/MEIZI_YUNSHI/onair/79ED6E5466F04BE58634665C5D41664C.mp4",
+        "publishedAt": "2027-01-01T13:59:30.000Z",
         "source": "中新网"
       },
       {
-        "title": "一起奔赴2027",
-        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758486.shtml",
-        "summary": "在二〇二七年新年贺词中，习近平主席说：“幸福是每个人心中的美好向往，是点亮千家万户的那盏灯，需要大家一起创造和守护。”",
-        "image": "https://poss-videocloud.cns.com.cn/oss/2027/01/01/chinanews/MEIZI_YUNSHI/onair/E12271D86A7B4AC897C32C8C846EB495.mp4",
-        "publishedAt": "2027-01-01T12:13:08.000Z",
+        "title": "足迹·2026",
+        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758746.shtml",
+        "summary": "让我们循着习近平总书记的足迹，回顾2026年“十五五”开局起步的精彩画卷，团结一心、拼搏进取，带着热爱和期许，一起奔赴2027。",
+        "image": "https://poss-videocloud.cns.com.cn/oss/2027/01/01/chinanews/MEIZI_YUNSHI/onair/A4982ECE329E47EB9D3138E494A5AD1C.mp4",
+        "publishedAt": "2027-01-01T13:59:14.000Z",
         "source": "中新网"
       },
       {
-        "title": "拾光纪·新年贺词中，习主席一次次深情寄语台湾同胞",
-        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758487.shtml",
-        "summary": "“常念乡音无改，最是故乡月明。”“谁也无法割断我们的血脉亲情，谁也不能阻挡祖国统一的历史大势！”历年新年贺词中，习近平主席一次次深情寄语台湾同胞。",
-        "image": "https://poss-videocloud.cns.com.cn/oss/2027/01/01/chinanews/MEIZI_YUNSHI/onair/A78B77E7F829481C902AB179D58751AB.mp4",
-        "publishedAt": "2027-01-01T12:13:06.000Z",
+        "title": "学习手记·聆听新年贺词｜“新新三样”擦亮中国名片",
+        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758748.shtml",
+        "summary": "“‘新新三样’擦亮中国名片”，在2027年新年贺词里，习近平总书记点赞以人工智能、机器人、创新药为代表的中国创新产业。",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2027/01/01/b2b8b29a80a14378bc2940a0611c8b40.jpg",
+        "publishedAt": "2027-01-01T13:58:40.000Z",
         "source": "中新网"
       },
       {
-        "title": "2027年1月全国自然灾害风险形势发布 部分地区雪灾风险高",
-        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758687.shtml",
-        "summary": "中新网1月1日电 据应急管理部微信公众号消息，近日，国家防灾减灾救灾委员会办公室、应急管理部会同自然资源部、水利部、农业农村部、中国气象局、国家能源局、国家林草局等部门召开会商会，对2027年1月全国自然灾害风险形势进行会商研判。",
-        "image": "",
-        "publishedAt": "2027-01-01T11:59:51.000Z",
+        "title": "2026年，习近平总书记带领我们开局起步",
+        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758745.shtml",
+        "summary": "时代滚滚向前，正是砥砺实干、勇毅担当，让一个个关键时刻化为镌刻征程的历史坐标。",
+        "image": "https://i2.chinanews.com.cn/simg/cmshd/2027/01/01/ea33a584ee694a1f970c7a37bbd3c9f1.jpg",
+        "publishedAt": "2027-01-01T13:56:26.000Z",
         "source": "中新网"
       }
     ],
     "international": [
       {
-        "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-        "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-        "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
-        "publishedAt": "2027-01-01T11:53:42.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "In pictures: World rings in new year with spectacular celebrations",
-        "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-        "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
-        "publishedAt": "2027-01-01T11:47:07.000Z",
-        "source": "BBC"
-      },
-      {
-        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
         "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
         "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-        "publishedAt": "2027-01-01T11:03:29.000Z",
+        "publishedAt": "2027-01-01T20:09:27.000Z",
         "source": "BBC"
       },
       {
-        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-        "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
-        "publishedAt": "2027-01-01T10:41:37.000Z",
+        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+        "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+        "publishedAt": "2027-01-01T18:18:02.000Z",
         "source": "BBC"
       },
       {
-        "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-        "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-        "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
-        "publishedAt": "2027-01-01T06:13:43.000Z",
+        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+        "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2027-01-01T17:37:50.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "Inside Havana shipyard targeted by US strikes",
+        "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+        "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+        "publishedAt": "2027-01-01T17:12:38.000Z",
+        "source": "BBC"
+      },
+      {
+        "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+        "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+        "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
+        "publishedAt": "2027-01-01T15:21:46.000Z",
         "source": "BBC"
       }
     ],
-    "nba": []
+    "nba": [
+      {
+        "title": "Seven big questions that will shape the NBA season in 2027",
+        "link": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics",
+        "summary": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?",
+        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765648_1296x729_16%2D9.jpg",
+        "publishedAt": "2027-01-01T13:11:58.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Kram: 7 intriguing storylines I'm monitoring, including Kevin Durant's usage",
+        "link": "https://www.espn.com/nba/story/_/id/50849986/nba-biggest-trends-trade-deadline-new-year",
+        "summary": "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race.",
+        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fnba_trade_16x9.jpg",
+        "publishedAt": "2027-01-01T13:11:58.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Sources: Porzingis to forgo nearly $20M in buyout; Green in limbo with Wizards",
+        "link": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
+        "summary": "Kristaps Porzingis is expected to forgo nearly $20 million in a Wizards buyout, sources told ESPN, while several contenders are monitoring Draymond Gr...",
+        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1012%2Fr1729848_1296x729_16%2D9.jpg",
+        "publishedAt": "2027-01-01T21:50:40.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Dunleavy: Porzingis' no-show was 'low-brow move,' put Warriors in tough spot",
+        "link": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
+        "summary": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"low-brow move\" that put the Warriors in a difficult spot.",
+        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0928%2Fr1722984_1296x729_16%2D9.jpg",
+        "publishedAt": "2027-01-01T21:50:40.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Sources: Kushner, Iger sign Lakers purchase agreement for full $12.5 billion",
+        "link": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
+        "summary": "Businessmen Josh Kushner and Bob Iger signed a definitive purchase agreement for the Lakers with outgoing owner Mark Walter, sources told ESPN.",
+        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0527%2Fr1664559_1296x729_16%2D9.jpg",
+        "publishedAt": "2027-01-01T21:50:40.000Z",
+        "source": "ESPN"
+      },
+      {
+        "title": "Sixers' Maxey defends response to flagrant foul against teammate",
+        "link": "https://www.espn.com/nba/story/_/id/50931878/sixers-tyrese-maxey-defends-response-devin-booker-foul",
+        "summary": "Sixers guard Tyrese Maxey took to social media to defend himself after receiving criticism for a lack of response to Devin Booker's flagrant foul on V...",
+        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1224%2Fr1763867_1296x729_16%2D9.jpg",
+        "publishedAt": "2027-01-01T21:50:40.000Z",
+        "source": "ESPN"
+      }
+    ]
   },
   "nbaScoreboard": {
     "date": "2027-01-01",
     "games": []
   },
   "aiPapers": {
-    "rotationLabel": "Curated Rotation · 2027-01-01",
+    "rotationLabel": "Curated Rotation · 2027-01-02",
     "sections": [
       {
         "id": "data-storage",
@@ -522,27 +527,6 @@
         "description": "数据库、分布式存储、向量检索与数据系统方向的经典与高影响力论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "data-storage-2",
-            "sectionId": "data-storage",
-            "title": "Bigtable: A Distributed Storage System for Structured Data",
-            "authors": [
-              "Fay Chang",
-              "Jeffrey Dean",
-              "Sanjay Ghemawat",
-              "Wilson C. Hsieh"
-            ],
-            "venue": "OSDI",
-            "year": 2006,
-            "quality": "顶会",
-            "categories": [
-              "distributed systems",
-              "database"
-            ],
-            "link": "https://research.google/pubs/pub27898/",
-            "summary": "Google 的经典分布式存储系统论文，奠定了大规模结构化数据服务的工程范式。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "data-storage-3",
             "sectionId": "data-storage",
@@ -562,7 +546,7 @@
             ],
             "link": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
             "summary": "高可用键值存储系统的代表作，对后来的 NoSQL 和云数据库设计影响极大。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "data-storage-4",
@@ -584,6 +568,26 @@
             "link": "https://research.google/pubs/pub36632/",
             "summary": "交互式大数据分析系统代表作，也是现代列式分析引擎思路的重要来源。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "data-storage-5",
+            "sectionId": "data-storage",
+            "title": "The FAISS Library",
+            "authors": [
+              "Jeff Johnson",
+              "Matthijs Douze",
+              "Herve Jegou"
+            ],
+            "venue": "IEEE T-BD",
+            "year": 2021,
+            "quality": "高影响力",
+            "categories": [
+              "vector search",
+              "ANN"
+            ],
+            "link": "https://arxiv.org/abs/2401.08281",
+            "summary": "向量检索领域最常用的基础库之一，理解它有助于把握向量数据库背后的核心算法。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -593,27 +597,6 @@
         "description": "视觉基础模型、识别、检测、分割和多模态视觉方向的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "computer-vision-3",
-            "sectionId": "computer-vision",
-            "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
-            "authors": [
-              "Alexey Dosovitskiy",
-              "Lucas Beyer",
-              "Alexander Kolesnikov",
-              "Dirk Weissenborn"
-            ],
-            "venue": "ICLR",
-            "year": 2021,
-            "quality": "顶会",
-            "categories": [
-              "vision transformer",
-              "classification"
-            ],
-            "link": "https://arxiv.org/abs/2010.11929",
-            "summary": "ViT 是视觉 Transformer 主线论文，后续大量视觉基础模型都建立在这条路线之上。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "computer-vision-4",
             "sectionId": "computer-vision",
@@ -633,7 +616,7 @@
             ],
             "link": "https://arxiv.org/abs/2103.00020",
             "summary": "CLIP 是视觉语言预训练的经典代表，也是今天多模态大模型非常重要的前序工作。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "computer-vision-5",
@@ -655,6 +638,27 @@
             "link": "https://arxiv.org/abs/2304.02643",
             "summary": "SAM 把分割推向基础模型化，是近年视觉领域最有代表性的高影响力工作之一。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "computer-vision-6",
+            "sectionId": "computer-vision",
+            "title": "DINOv2: Learning Robust Visual Features without Supervision",
+            "authors": [
+              "Maxime Oquab",
+              "Timothée Darcet",
+              "Théo Moutakanni",
+              "Huy V. Vo"
+            ],
+            "venue": "arXiv / Meta",
+            "year": 2023,
+            "quality": "高影响力",
+            "categories": [
+              "self-supervised",
+              "representation"
+            ],
+            "link": "https://arxiv.org/abs/2304.07193",
+            "summary": "近年非常强的视觉表示学习工作，实际应用和迁移能力都很突出。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -664,27 +668,6 @@
         "description": "RAG、长期记忆、外部记忆和知识增强方向的高质量论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "llm-memory-4",
-            "sectionId": "llm-memory",
-            "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
-            "authors": [
-              "Akari Asai",
-              "Zequn Zhang",
-              "Avirup Sil",
-              "Hannaneh Hajishirzi"
-            ],
-            "venue": "ICLR",
-            "year": 2024,
-            "quality": "顶会",
-            "categories": [
-              "RAG",
-              "self-reflection"
-            ],
-            "link": "https://arxiv.org/abs/2310.11511",
-            "summary": "近一代高质量 RAG 代表作，把检索、生成和反思机制串成一个统一流程。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "llm-memory-5",
             "sectionId": "llm-memory",
@@ -704,7 +687,7 @@
             ],
             "link": "https://arxiv.org/abs/2306.07174",
             "summary": "把长期记忆和检索结合起来，比较贴近真正可用的记忆库系统设计。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "llm-memory-6",
@@ -726,6 +709,27 @@
             "link": "https://arxiv.org/abs/2409.05591",
             "summary": "更贴近“记忆库”概念的工作，适合关注长期知识积累与调用策略时轮换展示。",
             "trackLabel": "轮换精选"
+          },
+          {
+            "id": "llm-memory-1",
+            "sectionId": "llm-memory",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "authors": [
+              "Patrick Lewis",
+              "Ethan Perez",
+              "Aleksandra Piktus",
+              "Fabio Petroni"
+            ],
+            "venue": "NeurIPS",
+            "year": 2020,
+            "quality": "顶会",
+            "categories": [
+              "RAG",
+              "retrieval"
+            ],
+            "link": "https://arxiv.org/abs/2005.11401",
+            "summary": "RAG 的奠基论文，今天绝大多数知识增强问答、企业知识库方案都能追溯到这篇。",
+            "trackLabel": "轮换精选"
           }
         ]
       },
@@ -735,27 +739,6 @@
         "description": "自主智能体、工具调用、多 Agent 协同与软件 Agent 的代表论文。",
         "rotationHint": "每日轮换 3 篇",
         "items": [
-          {
-            "id": "agents-5",
-            "sectionId": "agents",
-            "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
-            "authors": [
-              "Qingyun Wu",
-              "Gagan Bansal",
-              "Jiaqi Zhang",
-              "Yiran Wu"
-            ],
-            "venue": "COLM",
-            "year": 2024,
-            "quality": "新近代表作",
-            "categories": [
-              "multi-agent",
-              "framework"
-            ],
-            "link": "https://arxiv.org/abs/2308.08155",
-            "summary": "多 Agent 协同框架的代表之一，实际工程里也被很多系统直接借鉴。",
-            "trackLabel": "今日主推"
-          },
           {
             "id": "agents-6",
             "sectionId": "agents",
@@ -775,7 +758,7 @@
             ],
             "link": "https://arxiv.org/abs/2405.15793",
             "summary": "软件工程 Agent 的代表性论文之一，影响力和可落地性都很强。",
-            "trackLabel": "轮换精选"
+            "trackLabel": "今日主推"
           },
           {
             "id": "agents-1",
@@ -797,6 +780,27 @@
             ],
             "link": "https://arxiv.org/abs/2210.03629",
             "summary": "Agent 方向的经典必读，把推理链和行动步骤结合起来，影响极大。",
+            "trackLabel": "轮换精选"
+          },
+          {
+            "id": "agents-2",
+            "sectionId": "agents",
+            "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+            "authors": [
+              "Timo Schick",
+              "Jane Dwivedi-Yu",
+              "Roberta Dessì",
+              "Ari Holtzman"
+            ],
+            "venue": "NeurIPS",
+            "year": 2023,
+            "quality": "顶会",
+            "categories": [
+              "tool use",
+              "agent"
+            ],
+            "link": "https://arxiv.org/abs/2302.04761",
+            "summary": "工具调用主线论文之一，今天很多 function calling 和 agent tool use 都能和它对上脉络。",
             "trackLabel": "轮换精选"
           }
         ]
